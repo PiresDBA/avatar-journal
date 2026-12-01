@@ -81,3 +81,8 @@ Thumbs.db
 desktop.ini
 *.tmp
 *.swp
+
+# QA local (evidencias, clientes MCP do BrowserOS neo) e cache AST do graphify
+qa/
+graphify-out/cache/ast/
+

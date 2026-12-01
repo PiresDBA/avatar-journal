@@ -1,3 +1,6 @@
+> [!WARNING]
+> **DOCUMENTO HISTÓRICO (LEGADO V1/V2.3 — DESCONTINUADO):** As métricas de `Wav2Lip` + `LivePortrait` abaixo são arquivo histórico do protótipo inicial. A produção atual utiliza **MuseTalk 1.5 (V17C) com `verify_lip_sync_gate` nativo** e pool expressivo `1080×432` (zero Wav2Lip). Consulte [../AGENTS.md](../AGENTS.md) e [ANIMATION_CONTRACT.md](ANIMATION_CONTRACT.md).
+
 # Auditoria de sincronia e nitidez
 
 Relatório executável: `python tools/audit_lipsync.py --project ./project`

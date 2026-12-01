@@ -32,7 +32,10 @@ Sempre execute com o interpretador do Docling (possui `sentence_transformers` em
 # 1. Inicializar SQLite e migrar data/published_history.json (idempotente)
 C:\Docling\venv\Scripts\python.exe tools\editorial_chief.py init
 
-# 2. Descoberta ao vivo para o dia (ou auto) salvando candidatos em 'pesquisado'
+# 2. Radar diario de criadores de IA (@dr_cintas, @bencord, @ohenriquedaia, FacelessHype)
+C:\Docling\venv\Scripts\python.exe tools\editorial_chief.py radar --days 14 --limit 12
+
+# 3. Descoberta ao vivo para o dia (ou auto) ja integrando fontes primarias + creator_radar
 C:\Docling\venv\Scripts\python.exe tools\editorial_chief.py discover --program auto --limit 6 --save
 
 # 3. Verificar duplicata semantica em 3 camadas
@@ -58,6 +61,9 @@ C:\Docling\venv\Scripts\python.exe tools\editorial_chief.py insight --category v
 - **Anti-repeticao em 3 camadas:** Layer 1 (entidade/slug exato), Layer 2 (`transformers` CPU + fallback TF-IDF), Layer 3 (`--allow-update --supersedes-id <ID>` apenas quando houver salto real de versao/capacidade).
 - **Entradas oficiais de Avatar V17C (`short_github_10_v2` / `8vCg2RN5Ucg`):** todo brief e pauta exportada adota entradas do avatar **apenas na abertura (`0–3 s`) e fechamento (`ultimos 4–5 s`)** na faixa inferior nativa `1080×576` (`top:1344px; z-index:27`), com overlap `-0.08 s` de `avatar_hold_bar.mp4` (`z-index:28`), `#av-divider` em `1341px` ativo somente com `avActive` e `#captions` dinamico (`1188px` com avatar / `1512px` em tela cheia, `>= 80–85%` de tela cheia na noticia).
 - **Brief Visual em 7 Campos (Parte 11 E):** todo projeto deve consultar `opus5-reference`, `lemo-opuscar` e `OpenMontage`, evitar os estilos dos ultimos videos e obedecer o acabamento 3D fino (iluminacao 3 pontos, HDRI procedural, `Shade Smooth` e zero espaco morto).
+- **Benchmark Criativo, Radar Multi-Criador & 3 Formatos de Duracao (teto rigido `<= 175 s < 3 min`):** use `editorial_chief.py radar` diariamente como gatilho de tendencia cruzando sinais de `@dr_cintas`, `@bencord`, `@ohenriquedaia` e `FacelessHype` (sempre validando os fatos na fonte primaria oficial e escrevendo roteiro 100% original em PT-BR). Priorize ferramentas gratuitas, modelos open-source/locais, avatares, agentes e automacoes Claude/Gemini com gancho imediato (`0–2.5 s`), beat visual a cada `1.5–3 s`, Telas Retina 3D com demos reais, voz natural sem pitch-shift agressivo e `>= 2,20 s` de respiro pos-CTA, escolhendo entre **Dica Rapida (`35–55 s`)**, **Short Estendido / Radar (`65–95 s`: Gancho -> 60s Cronometrado -> Fechamento pos-60s)** e **How-To Pratico de Repositorio / Modelo (`90–150 s`, `< 3 min`)**.
+- **Regra Zero-Propaganda Paga (100% Gratis & Local Primeiro):** nunca recomende nem produza How-To focado em ferramenta/API paga (mesmo que barata) sem pedido explicito do usuario. Priorize o que tem hype e e **100% gratuito / open-source para rodar na propria maquina** (ou com tier gratuito real, ex.: OpenCode + free cloud), ensinando o uso pratico real.
+- **Regra de Video Real para Temas de Video:** sempre que o assunto for gerador/editor de video ou animacao, o brief visual deve exigir **clipes de video reais em movimento** dentro de Telas Retina 3D — proibido usar fotos paradas com Ken Burns (`zoompan`).
 - **Graphify atualizado:** sempre que houver alteracoes em ferramentas, skills ou contratos editoriais, atualize o grafo com `C:\Users\Pires\.local\bin\graphify.exe update .`.
 - **Descricao e links oficiais obrigatorios no upload:** sempre que publicar via `tools/youtube_publish.py`, escreva a descricao completa coerente com o roteiro falado e inclua todas as URLs oficiais verificadas citadas no video.
 - **Fronteira de Escopo (Parte 13):** este sistema termina na entrega de `pauta.json` valido para `tools/pauta_to_plan.py` e no registro pos-publicacao via `tools/editorial_memory.py` -> `data/editorial_memory.db`. Nunca modifique motores de TTS, Avatar V17C ou renderizadores ao atuar apenas na curadoria editorial.

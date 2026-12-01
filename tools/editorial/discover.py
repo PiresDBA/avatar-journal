@@ -10,6 +10,7 @@ from typing import Any
 
 import requests
 
+from .creator_radar import fetch_creator_radar_items
 from .env_loader import load_project_env, token_status
 from .memory_store import EditorialMemoryStore, slugify
 from .programs import EditorialProgram, get_program
@@ -297,6 +298,7 @@ def discover_candidates(
 
     all_raw: list[dict[str, Any]] = []
     source_health: dict[str, Any] = {}
+    cr_clusters: list[dict[str, Any]] = []
 
     if "github" in program.preferred_sources:
         gh_items, gh_meta = _fetch_github(program, limit=limit, days=days)
@@ -314,6 +316,18 @@ def discover_candidates(
         hn_items, hn_meta = _fetch_hackernews(program, limit=limit, days=days)
         all_raw.extend(hn_items)
         source_health["hackernews"] = hn_meta
+    if "creator_radar" in program.preferred_sources:
+        cr_items, cr_meta = fetch_creator_radar_items(
+            days=min(days, 21),
+            max_per_source=4,
+            include_format_benchmarks=False,
+        )
+        for item in cr_items:
+            item["program"] = program.key
+            item["category"] = program.category_label
+        all_raw.extend(cr_items)
+        source_health["creator_radar"] = cr_meta
+        cr_clusters = cr_meta.get("clusters", [])
 
     # Deduplicate intra-run by source_url / slug
     seen_urls: set[str] = set()
@@ -387,6 +401,7 @@ def discover_candidates(
         "program": program.to_dict(),
         "github_token": token_status("GITHUB_TOKEN"),
         "source_health": source_health,
+        "creator_clusters": cr_clusters,
         "total_fetched": len(unique_raw),
         "blocked_duplicates": blocked_count,
         "saved_ids": saved_ids,

@@ -139,7 +139,21 @@
             "embedded"
           ]
         }
-      ]
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVXMxOqzH2/",
+          "posted_at": "2026-11-29T17:27:01.817994+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713682659569847583",
+          "posted_at": "2026-11-29T19:49:05.901600+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127137036301914585",
+          "posted_at": "2026-11-29T20:43:07.885912+00:00"
+        }
+      }
     },
     {
       "video_id": "8vCg2RN5Ucg",
@@ -279,7 +293,21 @@
             "llm do zero"
           ]
         }
-      ]
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVVJ6IohUj/",
+          "posted_at": "2026-11-29T17:09:03.417275+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713686900250381598",
+          "posted_at": "2026-11-29T20:05:36.133194+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127138311181361369",
+          "posted_at": "2026-11-29T20:43:06.992309+00:00"
+        }
+      }
     },
     {
       "video_id": "IpibpCkqm60",
@@ -328,7 +356,583 @@
             "agpl-3.0"
           ]
         }
-      ]
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVXe2mMaor/",
+          "posted_at": "2026-11-29T17:29:23.641920+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713687284922600734",
+          "posted_at": "2026-11-29T20:07:09.165431+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127138556942635359",
+          "posted_at": "2026-11-29T20:43:06.250152+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "tDK21Aebxbw",
+      "published_at": "2026-11-27",
+      "url": "https://youtube.com/shorts/tDK21Aebxbw",
+      "title": "LTX-2.5: IA aberta que gera vídeo e áudio juntos (+3M downloads) #Shorts",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-26\\short_01_seg_ltx25\\final_short_01_seg_ltx25.mp4",
+      "visual_style": {
+        "name": "Kino-Montage + Living Screencast Retina 3D",
+        "family": "kino-montage-retina-3d",
+        "engines": [
+          "hyperframes",
+          "canvas",
+          "gsap",
+          "avatar-v17c",
+          "voicestudio"
+        ],
+        "materials": [
+          "beveled-aluminum-retina",
+          "frosted-glass-blade",
+          "official-ltx-demo-mp4",
+          "svg-logos"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "V17C opening+closing, phonetic /z/ fix, official LTX-2.5 video inside Retina display + arXiv/HF glass blades.",
+      "topics": [
+        {
+          "slug": "lightricks-ltx-2-5",
+          "title": "LTX-2.5: IA aberta que gera vídeo e áudio juntos (+3M downloads)",
+          "entity": "Lightricks/LTX-2.5",
+          "keywords": [
+            "ltx-2.5",
+            "lightricks",
+            "dit",
+            "audio-video",
+            "arXiv:2601.03233"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVXus7BMC3/",
+          "posted_at": "2026-11-29T17:31:20.629544+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713687698640276766",
+          "posted_at": "2026-11-29T20:08:35.413368+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127138780649799928",
+          "posted_at": "2026-11-29T20:43:05.512105+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "E4OtX2iFsL8",
+      "published_at": "2026-11-27",
+      "url": "https://youtube.com/shorts/E4OtX2iFsL8",
+      "title": "Estudo da Meta e Princeton: gerar imagem de apoio PIOROU o raciocínio da IA #Shorts",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-26\\short_02_ter_visual_reasoning\\final_short_02_ter_visual_reasoning.mp4",
+      "visual_style": {
+        "name": "iPad Sketchpad + Telestrator Científico",
+        "family": "ipad-sketch-telestrator",
+        "engines": [
+          "hyperframes",
+          "canvas",
+          "gsap",
+          "avatar-v17c",
+          "voicestudio"
+        ],
+        "materials": [
+          "parchment-sketchpad",
+          "retina-ipad-bezel",
+          "frosted-glass-blade",
+          "official-arxiv-figures",
+          "svg-logos"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "",
+      "topics": [
+        {
+          "slug": "arxiv-2611-34935-visual-reasoning",
+          "title": "Estudo da Meta e Princeton: gerar imagem de apoio piorou o raciocínio da IA",
+          "entity": "arXiv:2611.34935",
+          "keywords": [
+            "arxiv:2611.34935",
+            "princeton",
+            "meta ai",
+            "bagel",
+            "janus-pro",
+            "vstar",
+            "erqa"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVYGXLC_3M/",
+          "posted_at": "2026-11-29T17:34:34.581085+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713688138849324318",
+          "posted_at": "2026-11-29T20:10:29.045046+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127139006710473059",
+          "posted_at": "2026-11-29T20:43:04.771583+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "m6sCd9HVIsE",
+      "published_at": "2026-11-27",
+      "url": "https://youtube.com/shorts/m6sCd9HVIsE",
+      "title": "Batalha Local 27B: Ternary-Bonsai (5,93 GB) vs Inkling-2-Mini MoE (Apache-2.0) #Shorts",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-26\\short_03_qua_batalha_local\\final_short_03_qua_batalha_local.mp4",
+      "visual_style": {
+        "name": "Teardown + Blueprint Arena Local 27B",
+        "family": "teardown-blueprint-arena",
+        "engines": [
+          "hyperframes",
+          "canvas",
+          "gsap",
+          "avatar-v17c",
+          "voicestudio"
+        ],
+        "materials": [
+          "matte-blueprint-slate",
+          "exploded-quantization-cards",
+          "frosted-glass-blade",
+          "svg-logos"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "",
+      "topics": [
+        {
+          "slug": "ternary-bonsai-2-5-vs-inkling-2-mini",
+          "title": "Batalha Local 27B: Ternary-Bonsai 1,76-bit vs Inkling-2-Mini MoE",
+          "entity": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "keywords": [
+            "ternary-bonsai",
+            "prismml",
+            "inkling-2-mini",
+            "thinkingmachines",
+            "unsloth",
+            "gguf"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVYgHbl_Dq/",
+          "posted_at": "2026-11-29T17:38:02.762158+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713688536712580366",
+          "posted_at": "2026-11-29T20:12:02.738483+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127139272973242455",
+          "posted_at": "2026-11-29T20:43:03.899207+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "FzD8v5NHL-o",
+      "published_at": "2026-11-27",
+      "url": "https://youtube.com/shorts/FzD8v5NHL-o",
+      "title": "O perigo oculto em plugins MCP: 2 falhas reais furaram o 'somente leitura' #Shorts",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-26\\short_05_sab_lado_b_mcp\\final_short_05_sab_lado_b_mcp.mp4",
+      "visual_style": {
+        "name": "ASCII CRT + Security X-Ray Terminal",
+        "family": "ascii-crt-security-xray",
+        "engines": [
+          "hyperframes",
+          "canvas",
+          "gsap",
+          "avatar-v17c",
+          "voicestudio"
+        ],
+        "materials": [
+          "amber-crt-glass",
+          "scanline-terminal",
+          "ghsa-advisory-blade",
+          "svg-logos"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "",
+      "topics": [
+        {
+          "slug": "mcp-readonly-bypass-cve-2026-130008-ssrf-45609",
+          "title": "Falhas reais em servidores MCP: sqlite-mcp e Spring AI mcp-security",
+          "entity": "CVE-2026-130008",
+          "keywords": [
+            "cve-2026-130008",
+            "sqlite-mcp",
+            "cve-2026-45609",
+            "mcp-security",
+            "ssrf",
+            "ghsa"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVknEQqpbL/",
+          "posted_at": "2026-11-29T19:26:52.251657+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713689008064318750",
+          "posted_at": "2026-11-29T20:13:46.600591+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127139523523928314",
+          "posted_at": "2026-11-29T20:43:03.115351+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "DybjMusk3d4",
+      "published_at": "2026-11-27",
+      "url": "https://youtube.com/shorts/DybjMusk3d4",
+      "title": "Quando a IA escreveu código demais e a Anthropic precisou trocar o Git pelo Scion #Shorts",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-26\\short_04_sex_anthropic_scion\\final_short_04_sex_anthropic_scion.mp4",
+      "visual_style": {
+        "name": "Visual Investigation + Transit Map Editorial",
+        "family": "visual-investigation-transit-map",
+        "engines": [
+          "hyperframes",
+          "canvas",
+          "gsap",
+          "avatar-v17c",
+          "voicestudio"
+        ],
+        "materials": [
+          "warm-archival-paper",
+          "transit-circuit-rails",
+          "frosted-glass-blade",
+          "svg-logos"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "",
+      "topics": [
+        {
+          "slug": "anthropic-scion-antique-source-control",
+          "title": "Anthropic Redesigning Source Control: Scion e Antique além do Git",
+          "entity": "Anthropic/Scion",
+          "keywords": [
+            "anthropic",
+            "scion",
+            "antique",
+            "git",
+            "mononoke",
+            "sapling"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVjconCqN0/",
+          "posted_at": "2026-11-29T19:13:46.524922+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713689404740472078",
+          "posted_at": "2026-11-29T20:15:14.975389+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127139764386005084",
+          "posted_at": "2026-11-29T20:41:31.241047+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "CPGaYq-bPHg",
+      "published_at": "2026-11-27",
+      "url": "https://youtube.com/shorts/CPGaYq-bPHg",
+      "title": "A nova fronteira depois dos chats: Modelos de Mundo que entendem física 3D #Shorts",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-26\\short_06_dom_world_models\\final_short_06_dom_world_models.mp4",
+      "visual_style": {
+        "name": "Blueprint Editorial + Malha 3D + MEMO Retina",
+        "family": "blueprint-mesh-3d",
+        "engines": [
+          "hyperframes",
+          "canvas",
+          "gsap",
+          "avatar-v17c",
+          "voicestudio"
+        ],
+        "materials": [
+          "blueprint-grid",
+          "frosted-glass-blade",
+          "beveled-aluminum-retina",
+          "memo-teaser-mp4",
+          "svg-logos"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "",
+      "topics": [
+        {
+          "slug": "world-models-embodied-ai-memo-4d-security",
+          "title": "Modelos de Mundo 3D (Plausible, Controllable, Actionable), MEMO 4D e Segurança Física",
+          "entity": "arXiv:2609.16697",
+          "keywords": [
+            "world-models",
+            "arxiv:2609.16697",
+            "memo-4d",
+            "arxiv:2611.34939",
+            "arxiv:2607.28226",
+            "embodied-ai"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVjomTKgsO/",
+          "posted_at": "2026-11-29T19:15:28.098732+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713689769699511582",
+          "posted_at": "2026-11-29T20:16:37.504851+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127139985241391301",
+          "posted_at": "2026-11-29T20:41:30.460381+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "UQkVQxSZMOQ",
+      "published_at": "2026-11-28",
+      "url": "https://youtube.com/shorts/UQkVQxSZMOQ",
+      "title": "BrowserOS neo: Automatize seu Chrome com Agentes de IA via MCP Local (4 Passos)",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-27\\howto_01_browseros_neo\\final_howto_01_browseros_neo.mp4",
+      "visual_style": {
+        "name": "Cyber-Blueprint How-To",
+        "family": "blueprint-hud",
+        "engines": [
+          "HyperFrames",
+          "Canvas2D",
+          "GSAP",
+          "VoiceStudio-OmniVoice",
+          "MuseTalk-1.5-V17C"
+        ],
+        "materials": [
+          "glass-cards",
+          "neon-cyan-borders",
+          "retina-mockup"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "Avatar 768x432 centralizado sem esticar + laterais desfocadas; parada calma pos-pergunta sem cacoete; raw_lip_masks preserva barba; sem sheen branco em cartoes escuros; fillText com maxWidth.",
+      "topics": [
+        {
+          "slug": "browseros-neo",
+          "title": "BrowserOS neo",
+          "entity": "BrowserOS neo",
+          "keywords": [
+            "browseros",
+            "neo"
+          ]
+        },
+        {
+          "slug": "browseros-ai-browseros",
+          "title": "browseros-ai/BrowserOS",
+          "entity": "browseros-ai/BrowserOS",
+          "keywords": [
+            "browseros",
+            "browseros-ai"
+          ]
+        },
+        {
+          "slug": "mcp-local",
+          "title": "MCP local",
+          "entity": "MCP local",
+          "keywords": [
+            "local",
+            "mcp"
+          ]
+        },
+        {
+          "slug": "agentes-no-navegador",
+          "title": "agentes no navegador",
+          "entity": "agentes no navegador",
+          "keywords": [
+            "navegador"
+          ]
+        },
+        {
+          "slug": "chrome-devtools-mcp",
+          "title": "Chrome DevTools MCP",
+          "entity": "Chrome DevTools MCP",
+          "keywords": [
+            "chrome",
+            "devtools",
+            "mcp"
+          ]
+        },
+        {
+          "slug": "automacao-browser",
+          "title": "automacao browser",
+          "entity": "automacao browser",
+          "keywords": [
+            "automacao",
+            "browser"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVksHKzdiE/",
+          "posted_at": "2026-11-29T19:26:52.880848+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713690202312690975",
+          "posted_at": "2026-11-29T20:18:26.647634+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127140302037385651",
+          "posted_at": "2026-11-29T20:41:29.710317+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "X6dJZ3HxBp4",
+      "published_at": "2026-11-28",
+      "url": "https://youtube.com/shorts/X6dJZ3HxBp4",
+      "title": "MAGI-2 (Sand.ai): Vídeo 1080p + Áudio Por Centavos Sem Mensalidade",
+      "file": "d:\\Utilitarios\\avatar-journal\\output\\2026-11-28\\howto_02_magi2\\final_howto_02_magi2.mp4",
+      "visual_style": {
+        "name": "Vidro Optico + Telas Retina 3D",
+        "family": "optical-glass-glsl-cinema",
+        "engines": [
+          "HyperFrames",
+          "GSAP",
+          "Canvas2D",
+          "VoiceStudio-OmniVoice",
+          "MuseTalk-1.5-V17C"
+        ],
+        "materials": [
+          "optical-glass",
+          "retina-3d-screens",
+          "real-motion-clips"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "Telas Retina 3D com clipes de video reais em movimento (sem Ken Burns); pronuncia numerica ajustada; estetica inedita optical-glass-glsl-cinema.",
+      "topics": [
+        {
+          "slug": "magi-2",
+          "title": "MAGI-2",
+          "entity": "MAGI-2",
+          "keywords": [
+            "magi-2"
+          ]
+        },
+        {
+          "slug": "sand-ai",
+          "title": "Sand.ai",
+          "entity": "Sand.ai",
+          "keywords": [
+            "sand.ai"
+          ]
+        },
+        {
+          "slug": "sand-ai-magi-2-preview",
+          "title": "sand-ai/MAGI-2-preview",
+          "entity": "sand-ai/MAGI-2-preview",
+          "keywords": [
+            "magi-2-preview",
+            "sand-ai"
+          ]
+        },
+        {
+          "slug": "sandai-org-magi-1",
+          "title": "SandAI-org/MAGI-1",
+          "entity": "SandAI-org/MAGI-1",
+          "keywords": [
+            "magi-1",
+            "sandai-org"
+          ]
+        },
+        {
+          "slug": "geracao-de-video-com-audio",
+          "title": "geracao de video com audio",
+          "entity": "geracao de video com audio",
+          "keywords": [
+            "audio",
+            "geracao",
+            "video"
+          ]
+        },
+        {
+          "slug": "pay-per-second",
+          "title": "pay-per-second",
+          "entity": "pay-per-second",
+          "keywords": [
+            "pay-per-second"
+          ]
+        }
+      ],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgVPmlEBoe7/",
+          "posted_at": "2026-11-29T16:22:17.611646+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7713690667796516127",
+          "posted_at": "2026-11-29T20:20:11.574110+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127140715310498130",
+          "posted_at": "2026-11-29T20:42:18.733582+00:00"
+        }
+      }
+    },
+    {
+      "video_id": "NJawXp7ESvs",
+      "published_at": "2026-11-30",
+      "url": "https://youtube.com/shorts/NJawXp7ESvs",
+      "title": "Top 5 da Semana: 4 Pesos Abertos + 1 Alerta de Malware",
+      "file": "D:\\Utilitarios\\avatar-journal\\output\\2026-11-29\\short_top5_semana\\final_short_top5_semana.mp4",
+      "visual_style": {
+        "name": "Placar de LED / Grafica de Jornal",
+        "family": "led-press-ticker",
+        "engines": [
+          "hyperframes-html",
+          "gsap",
+          "dom+css-3d-transform",
+          "avatar-v17c-musetalk",
+          "blender-5.3"
+        ],
+        "materials": [
+          "obsidian-card",
+          "warm-paper",
+          "metallic-bars",
+          "3d-retina-aluminum",
+          "glass-blades"
+        ],
+        "opus5_refs": []
+      },
+      "lessons_learned": "Beats por frase com canvas deterministico; avatar V17C com fonte sem mao-no-rosto (V17C-mod5); loudnorm 2-passadas no master -> -14,0 LUFS + LRA 2,8 (caixa IG Reels); hyperframes inspect 0 issues em 9 amostras; boca perioral 64-70% de pele em todos os 8 timestamps.",
+      "topics": [],
+      "social_posts": {
+        "instagram": {
+          "url": "https://www.instagram.com/reel/DgY-CevB8ws/",
+          "posted_at": "2026-12-01T03:09:34.194602+00:00"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@alexandrepiresia/video/7714168645009624350",
+          "posted_at": "2026-12-01T03:15:04.687423+00:00"
+        },
+        "x": {
+          "url": "https://x.com/AlexandreLuisPi/status/2127602726951608365",
+          "posted_at": "2026-12-01T03:17:49.646869+00:00"
+        }
+      }
     }
   ]
 }

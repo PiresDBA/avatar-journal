@@ -1,3 +1,6 @@
+> [!WARNING]
+> **DOCUMENTO HISTÓRICO (LEGADO V1/V2.3 — DESCONTINUADO):** O fluxo descrito abaixo (`Wav2Lip` + `LivePortrait` + `VoiceCraft :8090` + `18s` estático) pertence ao protótipo inicial e **não é mais usado em produção**. A arquitetura vigente opera com **MuseTalk 1.5 (`D:\Utilitarios\gerador-avatar\generate_avatar.py` V17C, zero Wav2Lip) + Pool Expressivo Rotativo `1080×432` + VoiceStudio (`voicestudio.exe`) + HyperFrames `--strict` (`Full-Stage Flex`) + `editorial_chief.py`**, conforme [AGENTS.md](AGENTS.md) e [docs/ANIMATION_CONTRACT.md](docs/ANIMATION_CONTRACT.md).
+
 # avatar-journal
 
 Pipeline local de **boletim vertical 9:16 com avatar falante**, voz clonada e lip-sync de

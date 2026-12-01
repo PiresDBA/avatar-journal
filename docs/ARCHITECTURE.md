@@ -1,3 +1,6 @@
+> [!WARNING]
+> **DOCUMENTO HISTÓRICO (LEGADO V1/V2.3 — DESCONTINUADO):** A arquitetura `Wav2Lip + LivePortrait + VoiceCraft :8090` descrita abaixo foi substituída em produção por **MuseTalk 1.5 (`D:\Utilitarios\gerador-avatar\generate_avatar.py` V17C, zero Wav2Lip) + Pool Expressivo Rotativo `1080×432` + VoiceStudio (`voicestudio.exe`) + HyperFrames `--strict`**. Consulte [../AGENTS.md](../AGENTS.md) e [ANIMATION_CONTRACT.md](ANIMATION_CONTRACT.md) para o contrato vigente.
+
 # Arquitetura e decisões
 
 ## 1. Objetivo

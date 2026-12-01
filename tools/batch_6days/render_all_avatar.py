@@ -85,7 +85,9 @@ def main() -> int:
     flush_res = flush_memory()
     print("[Avatar Batch] VoiceStudio VRAM flush:", flush_res, flush=True)
 
-    only = {a.strip() for a in sys.argv[1:] if a.strip()}
+    raw_args = [a.strip() for a in sys.argv[1:] if a.strip()]
+    force = "--force" in raw_args
+    only = {a for a in raw_args if a != "--force"}
     pending: list[dict] = []
     for spec in SHORTS_6DAYS:
         slug = spec["slug"]
@@ -95,7 +97,7 @@ def main() -> int:
         av_dir = sdir / "avatar_out"
         needed = [av_dir / "avatar_seg_01.mp4", av_dir / "avatar_seg_02.mp4", av_dir / "avatar_hold_bar.mp4"]
         audit_png = av_dir / "avatar_v17c_audit.png"
-        if all(p.is_file() and p.stat().st_size > 20000 for p in needed) and audit_png.is_file():
+        if not force and all(p.is_file() and p.stat().st_size > 20000 for p in needed) and audit_png.is_file():
             print(f"[{slug}] REUSE avatar_out", flush=True)
             continue
         pending.append(spec)

@@ -1,3 +1,6 @@
+> [!WARNING]
+> **DOCUMENTO HISTÓRICO (LEGADO V1/V2.3 — DESCONTINUADO):** Este manual descreve o protótipo inicial com **Wav2Lip + LivePortrait**. O sistema atual usa exclusivamente **MuseTalk 1.5 (V17C `D:\Utilitarios\gerador-avatar\generate_avatar.py`, sem Wav2Lip) + Pool Expressivo `1080×432` + VoiceStudio (`voicestudio.exe`) + HyperFrames `--strict`**. Veja [../AGENTS.md](../AGENTS.md) e [ANIMATION_CONTRACT.md](ANIMATION_CONTRACT.md).
+
 # Manual — boletim com avatar falante (PT-BR)
 
 Este manual explica, sem jargão, **o que foi construído**, **como funciona** e **o que fazer**

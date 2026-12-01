@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "mode": "browseros_neo",
+  "require_review_before_post": true,
+  "platforms": {
+    "instagram": {
+      "enabled": true,
+      "name": "Instagram Reels (Meta Business Suite / Graph API)",
+      "studio_url": "https://business.facebook.com/latest/reels_composer",
+      "fallback_url": "https://www.instagram.com/",
+      "api_env_user_id": "IG_USER_ID",
+      "api_env_token": "META_ACCESS_TOKEN",
+      "max_duration_s": 180.0,
+      "max_size_mb": 1024,
+      "max_caption_chars": 2200,
+      "recommended_aspect": "9:16",
+      "handle": "@alexandre.pires.dba.ai",
+      "account_verified": true
+    },
+    "tiktok": {
+      "enabled": true,
+      "name": "TikTok Studio",
+      "studio_url": "https://www.tiktok.com/tiktokstudio/upload?from=webapp",
+      "max_duration_s": 600.0,
+      "max_size_mb": 4096,
+      "max_caption_chars": 2200,
+      "recommended_aspect": "9:16",
+      "handle": "@alexandrepiresia",
+      "account_verified": true
+    },
+    "x": {
+      "enabled": true,
+      "name": "X (Twitter)",
+      "studio_url": "https://x.com/compose/post",
+      "max_duration_s": 140.0,
+      "max_size_mb": 512,
+      "max_caption_chars": 280,
+      "recommended_aspect": "9:16",
+      "handle": "@AlexandreLuisPi",
+      "account_verified": true
+    }
+  }
+}

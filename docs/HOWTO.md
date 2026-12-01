@@ -1,3 +1,6 @@
+> [!WARNING]
+> **DOCUMENTO HISTÓRICO (LEGADO V1/V2.3 — DESCONTINUADO):** Os comandos com `Wav2Lip`, `LivePortrait`, `VoiceCraft :8090` e `avatar_plan.json` 18s abaixo são legado histórico. O pipeline oficial vigente usa **MuseTalk 1.5 (V17C `D:\Utilitarios\gerador-avatar\generate_avatar.py`, zero Wav2Lip) + Pool `1080×432` + `voicestudio.exe` + `tools/editorial_chief.py` + HyperFrames `--strict`**, documentado em [../AGENTS.md](../AGENTS.md) e [ANIMATION_CONTRACT.md](ANIMATION_CONTRACT.md).
+
 # HOWTO — operar e diagnosticar
 
 ## Pré-requisitos

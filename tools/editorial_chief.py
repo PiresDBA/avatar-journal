@@ -12,6 +12,7 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from editorial.creative_brief import build_creative_brief
+from editorial.creator_radar import run_creator_radar_report
 from editorial.discover import discover_candidates
 from editorial.env_loader import token_status
 from editorial.export_pauta import export_pauta_json
@@ -34,6 +35,13 @@ def main() -> int:
 
     # programs
     sub.add_parser("programs", help="List all 7 weekly editorial program identities")
+
+    # radar
+    sp_rad = sub.add_parser("radar", help="Run live Daily Creator Radar across trusted AI creators")
+    sp_rad.add_argument("--days", type=int, default=14, help="Lookback window in days")
+    sp_rad.add_argument("--limit", type=int, default=15, help="Max ranked radar items to return")
+    sp_rad.add_argument("--include-benchmarks", action="store_true", help="Include format benchmark feeds")
+    sp_rad.add_argument("--save", action="store_true", help="Save non-blocked radar triggers as 'pesquisado'")
 
     # discover
     sp_disc = sub.add_parser("discover", help="Run live discovery across GitHub, arXiv, HuggingFace, and HN")
@@ -103,6 +111,17 @@ def main() -> int:
 
     if args.cmd == "programs":
         _print({"count": len(VALID_PROGRAMS), "programs": list_programs()})
+        return 0
+
+    if args.cmd == "radar":
+        res = run_creator_radar_report(
+            days=args.days,
+            limit=args.limit,
+            include_benchmarks=args.include_benchmarks,
+            save=args.save,
+            store=store,
+        )
+        _print(res)
         return 0
 
     if args.cmd == "discover":

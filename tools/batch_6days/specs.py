@@ -39,7 +39,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 "Ele aceita texto, imagem de referência e até áudio para guiar a cena, rodando o código oficial em Linux, Windows e Mac. "
                 "Só atenção a um detalhe: apesar dos pesos abertos, ele usa licença comunitária própria, não é licença Ême Í Tê irrestrita.",
             ),
-            ("seg_04_fechamento", "O código e o modelo oficial estão na descrição. Qual cena você testaria nele hoje?"),
+            ("seg_04_fechamento", "O código e o modelo oficial estão na descrição. E você, qual cena testaria nele hoje?"),
         ],
         "scenes": [
             {
@@ -163,7 +163,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 "No benchmark Vê-Star, a queda foi de dez vírgula quarenta e sete pontos, e modelos unificados como Béigol e Jânus Pró também perderam desempenho. "
                 "A única exceção citada foi o Ê Érre Quê Á, subindo três pontos após dez edições seguidas.",
             ),
-            ("seg_04_fechamento", "O link desse preprint tá na descrição. Você já usou rascunho visual com modelos de visão?"),
+            ("seg_04_fechamento", "O link desse preprint tá na descrição. E você, já usou rascunho visual com modelos de visão?"),
         ],
         "scenes": [
             {
@@ -278,7 +278,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 "Do outro lado, o Ínkling dois Míni da Fínking Machínes aposta em vinte e quatro camadas M ó É multimodais, onde as doze do meio rodam três vezes em loop, "
                 "em vinte gigas nativos ou dezesseis vírgula seis no Gê Gê Ú Éfe da Ãnslóf.",
             ),
-            ("seg_04_fechamento", "Ambos são Apátche dois ponto zero e todos os links estão na descrição. Qual você rodaria no seu Pê Cê?"),
+            ("seg_04_fechamento", "Ambos são Apátche dois ponto zero e todos os links estão na descrição. E você, qual rodaria no seu Pê Cê?"),
         ],
         "scenes": [
             {
@@ -402,7 +402,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 "Em cinco meses eles criaram o Sáion, um controle de versão no servidor feito para máquinas sempre online, usando o próprio Claude no desenvolvimento. "
                 "Depois do debate de engenheiros citando o sistema Mononóke da Meta, a Antrópik atualizou as referências.",
             ),
-            ("seg_04_fechamento", "Os dois artigos oficiais da Antrópik estão na descrição. Seu time já sentiu esse gargalo com I Á?"),
+            ("seg_04_fechamento", "Os dois artigos oficiais da Antrópik estão na descrição. E aí, seu time já sentiu esse gargalo com I Á?"),
         ],
         "scenes": [
             {
@@ -521,7 +521,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 "Já na falha quarenta e cinco seiscentos e nove do Spríng Êi Ái ême cê pê security, nota sete vírgula dois, links de login sem validação abriam brecha Ésse Ésse Érre Éfe na rede interna. "
                 "Ambas já têm correção: atualize e nunca dê permissão aberta só confiando no rótulo.",
             ),
-            ("seg_04_fechamento", "Os dois avisos oficiais estão na descrição. Você audita as permissões dos seus plugins Ême Cê Pê?"),
+            ("seg_04_fechamento", "Os dois avisos oficiais estão na descrição. E você, audita as permissões dos seus plugins Ême Cê Pê?"),
         ],
         "scenes": [
             {
@@ -647,7 +647,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 "Já o sistema Mêmo, publicado em vinte e cinco de novembro, extrai malhas três D dinâmicas quadro a quadro em cenas velozes, testado inclusive em cenários do Blênder. "
                 "Só que um terceiro artigo alerta: sensores enganados podem gerar ilusões preditivas de segurança.",
             ),
-            ("seg_04_fechamento", "Os três artigos no ar-káiv e a página do Mêmo estão na descrição. Em qual setor isso chega primeiro?"),
+            ("seg_04_fechamento", "Os três artigos no ar-káiv e a página do Mêmo estão na descrição. E você, acha que isso chega primeiro em qual setor?"),
         ],
         "scenes": [
             {
@@ -712,7 +712,7 @@ SHORTS_6DAYS: list[dict[str, Any]] = [
                 ("MEMO (25/11)", True), (" extrai malha 3D real em cada quadro (testado no Blender)", False),
                 ("Mas ", False), ("arXiv:2607.28226", True), (" alerta: sensor enganado gera ", False), ("ilusão de segurança", True),
             ],
-            [("Os 3 links no arXiv + MEMO estão na descrição. ", False), ("Onde isso chega primeiro?", True)],
+            [("Os 3 links no arXiv + MEMO estão na descrição. ", False), ("E você, chega primeiro em qual setor?", True)],
         ],
         "youtube": {
             "title": "A nova fronteira depois dos chats: Modelos de Mundo que entendem física 3D #Shorts",

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-11-27",
+  "notes": "UCRh7r1_ex7XiKokQM4nscXA (OA AASHISH) foi auditado via YouTube RSS em 2026-11-27 e excluido do radar de IA por publicar Shorts de gameplay (Garena Free Fire), nao conteudo de IA.",
+  "sources": [
+    {
+      "id": "dr_cintas_yt",
+      "name": "Dr. Alvaro Cintas (@dr_cintas)",
+      "type": "youtube_rss",
+      "channel_id": "UCtYq4dDrF2yIrkLKkAdsy6w",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtYq4dDrF2yIrkLKkAdsy6w",
+      "role": "creator_radar",
+      "lang": "en",
+      "focus": ["ai-weekly-60s", "open-source", "claude", "agents", "security"],
+      "enabled": true
+    },
+    {
+      "id": "dr_cintas_blog",
+      "name": "Dr. Alvaro Cintas Blog",
+      "type": "rss",
+      "url": "https://alvarocintas.com/feed/",
+      "role": "creator_radar",
+      "lang": "en",
+      "focus": ["cybersecurity", "ai-engineering"],
+      "enabled": true
+    },
+    {
+      "id": "bencord_yt",
+      "name": "Benjamín Cordero (@bencord)",
+      "type": "youtube_rss",
+      "channel_id": "UCpq8lHHliCS3oBt-gfL0bKQ",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpq8lHHliCS3oBt-gfL0bKQ",
+      "role": "creator_radar",
+      "lang": "es",
+      "focus": ["claude", "agents", "automations", "github-top-tools", "ai-launches"],
+      "enabled": true
+    },
+    {
+      "id": "ohenriquedaia_site",
+      "name": "Henrique da IA (@ohenriquedaia)",
+      "type": "html_guides",
+      "url": "https://ohenriquedaia.com/",
+      "role": "creator_radar",
+      "lang": "pt",
+      "focus": ["ferramentas-gratuitas", "open-source", "avatares", "claude-gemini"],
+      "enabled": true
+    },
+    {
+      "id": "facelesshype_blog",
+      "name": "FacelessHype Blog",
+      "type": "rss",
+      "url": "https://facelesshype.com/blog/rss.xml",
+      "role": "format_benchmark",
+      "lang": "en",
+      "focus": ["short-form-retention", "hooks", "viral-formats"],
+      "enabled": true
+    }
+  ]
+}
