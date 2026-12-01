@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo visual — estilos para Shorts</title>
+<style>
+:root{--w:1;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:transparent;color:var(--foreground);font-family:var(--font-sans,system-ui,-apple-system,Segoe UI,Roboto,sans-serif);}
+.wrap{max-width:1120px;margin:0 auto;padding:8px 4px 40px;}
+header.hero{padding:28px 0 18px;border-bottom:1px solid var(--border);}
+.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-foreground);}
+h1{font-size:clamp(26px,4.4vw,44px);line-height:1.04;margin:10px 0 12px;letter-spacing:-.02em;font-weight:650;}
+.lead{max-width:66ch;font-size:15.5px;line-height:1.55;color:var(--muted-foreground);margin:0 0 20px;}
+.stats{display:flex;flex-wrap:wrap;gap:10px;}
+.stat{border:1px solid var(--border);border-radius:var(--radius,12px);padding:10px 14px;background:var(--card);min-width:120px;}
+.stat b{display:block;font-size:19px;letter-spacing:-.01em;}
+.stat span{font-size:11.5px;color:var(--muted-foreground);}
+h2{font-size:20px;margin:38px 0 6px;letter-spacing:-.01em;}
+.sub{font-size:13.5px;color:var(--muted-foreground);margin:0 0 18px;line-height:1.5;max-width:78ch;}
+.toolbar{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 18px;}
+.chip{font:inherit;font-size:12.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--muted-foreground);cursor:pointer;transition:.15s;}
+.chip:hover{color:var(--foreground);border-color:var(--muted-foreground);}
+.chip[aria-pressed="true"]{background:var(--accent-surface,var(--accent));color:var(--accent-surface-foreground,var(--accent-foreground));border-color:transparent;}
+input[type="search"]{margin-left:auto;font:inherit;font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--foreground);min-width:190px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:14px;}
+.card{border:1px solid var(--border);border-radius:var(--radius,12px);overflow:hidden;background:var(--card);display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease;}
+.card:hover{transform:translateY(-2px);border-color:var(--muted-foreground);}
+.thumb{position:relative;aspect-ratio:4/5;background:var(--muted);}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+.num{position:absolute;top:8px;left:8px;font-family:var(--font-mono,ui-monospace,monospace);font-size:11px;padding:2px 7px;border-radius:6px;background:rgba(0,0,0,.62);color:#fff;letter-spacing:.04em;}
+.meta{padding:9px 11px 11px;}
+.name{font-size:13.5px;font-weight:600;letter-spacing:-.01em;}
+.fam{font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted-foreground);margin-top:2px;}
+.look{font-size:12px;line-height:1.42;color:var(--muted-foreground);margin-top:6px;}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:14px;}
+.prod{border:1px solid var(--border);border-radius:var(--radius,12px);padding:15px 16px;background:var(--card);display:flex;flex-direction:column;gap:7px;}
+.prod h3{margin:0;font-size:14.5px;letter-spacing:-.01em;}
+.prod .cover{height:150px;border-radius:8px;margin:0 0 8px;background-size:cover;background-position:center;background-repeat:no-repeat;background-color:var(--muted);}
+.prod p{margin:0;font-size:12.5px;line-height:1.5;color:var(--muted-foreground);}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;}
+.b{font-size:10.5px;padding:3px 8px;border-radius:999px;border:1px solid var(--border);color:var(--muted-foreground);}
+.b.ok{border-color:var(--success,#3a9);color:var(--success,#3a9);}
+.b.miss{border-color:var(--warning,#c93);color:var(--warning,#c93);}
+.b.acc{border-color:transparent;background:var(--accent-surface,var(--accent));color:var(--accent-surface-foreground,var(--accent-foreground));}
+table{width:100%;border-collapse:collapse;font-size:13px;}
+table{table-layout:fixed;}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
+th:nth-child(1),td:nth-child(1){width:31%;}
+th:nth-child(3),td:nth-child(3){width:88px;text-align:right;}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted-foreground);font-weight:600;}
+td code,code.k{font-family:var(--font-mono,ui-monospace,monospace);font-size:11.5px;background:var(--code-background,var(--muted));padding:1px 5px;border-radius:5px;}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(470px,1fr));gap:14px;}
+.route{border:1px solid var(--border);border-radius:var(--radius,12px);padding:16px;background:var(--card);}
+.route h3{margin:0 0 4px;font-size:15px;}
+.route .sub{font-size:12px;margin:10px 0 0;}
+.route .eff{font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted-foreground);}
+.route ul{margin:10px 0 0;padding-left:16px;font-size:12.5px;line-height:1.5;color:var(--muted-foreground);}
+.route li{margin-bottom:3px;}
+.cmd{font-family:var(--font-mono,ui-monospace,monospace);font-size:12px;line-height:1.9;background:var(--code-background,var(--muted));color:var(--code-foreground,var(--foreground));padding:12px 14px;border-radius:10px;overflow:auto;margin:0 0 14px;}
+.next{border:1px solid var(--border);border-radius:var(--radius,12px);padding:14px 16px;background:var(--card);font-size:13px;line-height:1.55;}
+.next b{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted-foreground);margin-bottom:4px;font-weight:600;}
+.note{font-size:12.5px;color:var(--muted-foreground);line-height:1.55;border-left:2px solid var(--border);padding-left:12px;margin-top:16px;}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--border);font-size:12px;color:var(--muted-foreground);line-height:1.55;}
+.hidden{display:none !important;}
+/* camada de fallback: mantem a pagina legivel se for aberta fora do app (sem as variaveis de tema) */
+body{color:var(--foreground,#14181d);background:var(--background,#fff);}
+.lead,.sub,.look,.prod p,.route ul,.note,footer,.stat span,.kicker,.route .eff,.next b,.fam{color:var(--muted-foreground,#5b6672);}
+header.hero{border-bottom:1px solid var(--border,#dfe3e8);}footer{border-top:1px solid var(--border,#dfe3e8);}.note{border-left:2px solid var(--border,#dfe3e8);}
+.stat,.card,.prod,.route,.next{background:var(--card,#fff);border:1px solid var(--border,#dfe3e8);}
+.thumb,.prod .cover{background:var(--muted,#eef1f4);}
+.chip{border:1px solid var(--border,#dfe3e8);color:var(--muted-foreground,#5b6672);}
+.chip[aria-pressed="true"],.b.acc{background:var(--accent-surface,#dbeafe);color:var(--accent-surface-foreground,#1e3a8a);}
+input[type="search"]{background:var(--card,#fff);border:1px solid var(--border,#dfe3e8);color:var(--foreground,#14181d);}
+.b{border:1px solid var(--border,#dfe3e8);color:var(--muted-foreground,#5b6672);}
+.b.ok{border:1px solid var(--success,#0f8a5f);color:var(--success,#0f8a5f);}
+.b.miss{border:1px solid var(--warning,#b45309);color:var(--warning,#b45309);}
+th,td{border-bottom:1px solid var(--border,#dfe3e8);}
+td code,code.k{background:var(--code-background,#f2f4f7);color:var(--code-foreground,#1b2026);}
+.cmd{background:var(--code-background,#f2f4f7);color:var(--code-foreground,#1b2026);}
+@media(max-width:520px){.stats{display:grid;grid-template-columns:1fr 1fr;}input[type="search"]{margin-left:0;width:100%;}}
+</style></head><body>
+<div class="wrap">
+<header class="hero">
+<div class="kicker">menu de estilos · verificado na máquina</div>
+<h1>Catálogo visual para Shorts</h1>
+<p class="lead">Tudo o que já está instalado aqui, com preview real de cada estilo. Use como menu: escolha a família, veja o resultado e peça a troca pelo nome — o mesmo assunto pode ser refeito em qualquer estilo.</p>
+<div class="stats">
+<div class="stat"><b>39</b><span>estilos prontos (preview incluso)</span></div>
+<div class="stat"><b>16</b><span>famílias de produção</span></div>
+<div class="stat"><b>703</b><span>referências Opus</span></div>
+<div class="stat"><b>807</b><span>skills na máquina</span></div>
+</div></header>
+<h2>1 · Os 39 estilos prontos</h2>
+<p class="sub">Cada card é um estilo do pacote <code class="k">animation-styles</code>: todos desenham a mesma cena de teste (bule servindo chá), então dá para comparar lado a lado. Renderizam em segundos a minutos, sem modelo de imagem — o resultado é reprodutível e original. O preview abaixo é a imagem real do estilo.</p>
+<div class="toolbar" id="chips">
+<button class="chip" data-fam="all" aria-pressed="true">Todos (39)</button>
+<button class="chip" data-fam="board" aria-pressed="false">Quadro</button>
+<button class="chip" data-fam="hand" aria-pressed="false">Desenhado</button>
+<button class="chip" data-fam="cartoon" aria-pressed="false">Cartoon</button>
+<button class="chip" data-fam="paper" aria-pressed="false">Papel</button>
+<button class="chip" data-fam="print" aria-pressed="false">Gravura</button>
+<button class="chip" data-fam="explainer" aria-pressed="false">Gráfico</button>
+<button class="chip" data-fam="3d" aria-pressed="false">3D</button>
+<button class="chip" data-fam="cinema" aria-pressed="false">Cinema</button>
+<button class="chip" data-fam="screens" aria-pressed="false">Tela/Ciência</button>
+<button class="chip" data-fam="abstract" aria-pressed="false">Abstrato</button>
+<input type="search" id="q" placeholder="filtrar por nome…" aria-label="filtrar por nome">
+</div>
+<div class="grid" id="grid">
+<article class="card" data-fam="board" data-name="quadro branco whiteboard quadro"><div class="thumb"><img src="catalogo/01_whiteboard.jpg" alt="preview do estilo Quadro branco"><span class="num">01</span></div><div class="meta"><div class="name">Quadro branco</div><div class="fam">Quadro · whiteboard</div><p class="look">Marcador que se desenha sozinho, mão com caneta, preenchimento com hachura.</p></div></article>
+<article class="card" data-fam="board" data-name="lousa e giz chalkboard quadro"><div class="thumb"><img src="catalogo/02_chalkboard.jpg" alt="preview do estilo Lousa e giz"><span class="num">02</span></div><div class="meta"><div class="name">Lousa e giz</div><div class="fam">Quadro · chalkboard</div><p class="look">Giz branco em lousa verde, pó, traço quebradiço, borrão de apagador.</p></div></article>
+<article class="card" data-fam="board" data-name="rabisco em caderno notepad-doodle quadro"><div class="thumb"><img src="catalogo/05_notepad_doodle.jpg" alt="preview do estilo Rabisco em caderno"><span class="num">05</span></div><div class="meta"><div class="name">Rabisco em caderno</div><div class="fam">Quadro · notepad-doodle</div><p class="look">Caneta esferográfica em papel pautado, rabisco rápido, sublinhados.</p></div></article>
+<article class="card" data-fam="board" data-name="planta técnica blueprint quadro"><div class="thumb"><img src="catalogo/06_blueprint.jpg" alt="preview do estilo Planta técnica"><span class="num">06</span></div><div class="meta"><div class="name">Planta técnica</div><div class="fam">Quadro · blueprint</div><p class="look">Papel azul, linhas brancas, cotas e grid de engenharia.</p></div></article>
+<article class="card" data-fam="hand" data-name="desenho à mão hand-drawn desenhado"><div class="thumb"><img src="catalogo/08_hand_drawn.jpg" alt="preview do estilo Desenho à mão"><span class="num">08</span></div><div class="meta"><div class="name">Desenho à mão</div><div class="fam">Desenhado · hand-drawn</div><p class="look">Traço tremido de lápis, sombreamento manual, imperfeição proposital.</p></div></article>
+<article class="card" data-fam="hand" data-name="croqui urbano urban-sketch desenhado"><div class="thumb"><img src="catalogo/09_urban_sketch.jpg" alt="preview do estilo Croqui urbano"><span class="num">09</span></div><div class="meta"><div class="name">Croqui urbano</div><div class="fam">Desenhado · urban-sketch</div><p class="look">Tinta + aquarela rápida, rua/cidade, perspectiva solta.</p></div></article>
+<article class="card" data-fam="hand" data-name="giz de cera crayon-book desenhado"><div class="thumb"><img src="catalogo/10_crayon_book.jpg" alt="preview do estilo Giz de cera"><span class="num">10</span></div><div class="meta"><div class="name">Giz de cera</div><div class="fam">Desenhado · crayon-book</div><p class="look">Papel cremoso, textura de cera, contorno de lápis de cor — livro infantil.</p></div></article>
+<article class="card" data-fam="hand" data-name="aquarela watercolour desenhado"><div class="thumb"><img src="catalogo/11_watercolour.jpg" alt="preview do estilo Aquarela"><span class="num">11</span></div><div class="meta"><div class="name">Aquarela</div><div class="fam">Desenhado · watercolour</div><p class="look">Manchas que sangram, bordas molhadas, papel com grão.</p></div></article>
+<article class="card" data-fam="hand" data-name="linha única one-line desenhado"><div class="thumb"><img src="catalogo/13_one_line.jpg" alt="preview do estilo Linha única"><span class="num">13</span></div><div class="meta"><div class="name">Linha única</div><div class="fam">Desenhado · one-line</div><p class="look">Um traço contínuo só, minimalista, ótimo para conceito.</p></div></article>
+<article class="card" data-fam="hand" data-name="2d tradicional cel-line-boil desenhado"><div class="thumb"><img src="catalogo/16_cel_line_boil.jpg" alt="preview do estilo 2D tradicional"><span class="num">16</span></div><div class="meta"><div class="name">2D tradicional</div><div class="fam">Desenhado · cel-line-boil</div><p class="look">Cel pintado com "line boil", desenho que ferve quadro a quadro.</p></div></article>
+<article class="card" data-fam="cartoon" data-name="vetor flat flat-vector cartoon"><div class="thumb"><img src="catalogo/17_flat_vector.jpg" alt="preview do estilo Vetor flat"><span class="num">17</span></div><div class="meta"><div class="name">Vetor flat</div><div class="fam">Cartoon · flat-vector</div><p class="look">Cores chapadas, bordas limpas, geometria simples — visual de app.</p></div></article>
+<article class="card" data-fam="cartoon" data-name="anime anos 80 cel-anime-80s cartoon"><div class="thumb"><img src="catalogo/21_cel_anime_80s.jpg" alt="preview do estilo Anime anos 80"><span class="num">21</span></div><div class="meta"><div class="name">Anime anos 80</div><div class="fam">Cartoon · cel-anime-80s</div><p class="look">Cel anime clássico: olhos grandes, cor saturada, cabelo em blocos.</p></div></article>
+<article class="card" data-fam="cartoon" data-name="palito stick-figure cartoon"><div class="thumb"><img src="catalogo/22_stick_figure.jpg" alt="preview do estilo Palito"><span class="num">22</span></div><div class="meta"><div class="name">Palito</div><div class="fam">Cartoon · stick-figure</div><p class="look">Boneco de palito, expressivo pelo gesto, barato de animar.</p></div></article>
+<article class="card" data-fam="paper" data-name="colagem cut-out papel"><div class="thumb"><img src="catalogo/23_cut_out.jpg" alt="preview do estilo Colagem"><span class="num">23</span></div><div class="meta"><div class="name">Colagem</div><div class="fam">Papel · cut-out</div><p class="look">Recortes de revista, papel rasgado, sombra suave, movimento aos saltos.</p></div></article>
+<article class="card" data-fam="paper" data-name="papercut vermelho red-papercut papel"><div class="thumb"><img src="catalogo/24_red_papercut.jpg" alt="preview do estilo Papercut vermelho"><span class="num">24</span></div><div class="meta"><div class="name">Papercut vermelho</div><div class="fam">Papel · red-papercut</div><p class="look">Camadas de papel vermelho, sombra dura, profundidade teatral.</p></div></article>
+<article class="card" data-fam="paper" data-name="pop-up paper-pop-up papel"><div class="thumb"><img src="catalogo/25_paper_pop_up.jpg" alt="preview do estilo Pop-up"><span class="num">25</span></div><div class="meta"><div class="name">Pop-up</div><div class="fam">Papel · paper-pop-up</div><p class="look">Livro pop-up: camadas que sobem em dobra, perspectiva de palco.</p></div></article>
+<article class="card" data-fam="paper" data-name="teatro de sombras shadow-puppet papel"><div class="thumb"><img src="catalogo/27_shadow_puppet.jpg" alt="preview do estilo Teatro de sombras"><span class="num">27</span></div><div class="meta"><div class="name">Teatro de sombras</div><div class="fam">Papel · shadow-puppet</div><p class="look">Silhuetas atrás de tela iluminada, varas, luz âmbar.</p></div></article>
+<article class="card" data-fam="print" data-name="xilogravura woodcut gravura"><div class="thumb"><img src="catalogo/28_woodcut.jpg" alt="preview do estilo Xilogravura"><span class="num">28</span></div><div class="meta"><div class="name">Xilogravura</div><div class="fam">Gravura · woodcut</div><p class="look">Hachura grossa, tinta preta, textura de madeira entalhada.</p></div></article>
+<article class="card" data-fam="print" data-name="gravura fina engraving gravura"><div class="thumb"><img src="catalogo/29_engraving.jpg" alt="preview do estilo Gravura fina"><span class="num">29</span></div><div class="meta"><div class="name">Gravura fina</div><div class="fam">Gravura · engraving</div><p class="look">Buril: linhas cruzadas, sombreado denso, ar de documento antigo.</p></div></article>
+<article class="card" data-fam="print" data-name="serigrafia silkscreen-poster gravura"><div class="thumb"><img src="catalogo/31_silkscreen_poster.jpg" alt="preview do estilo Serigrafia"><span class="num">31</span></div><div class="meta"><div class="name">Serigrafia</div><div class="fam">Gravura · silkscreen-poster</div><p class="look">Cartaz de protesto: 2–3 tintas chapadas, registro levemente fora.</p></div></article>
+<article class="card" data-fam="print" data-name="ukiyo-e ukiyo-e gravura"><div class="thumb"><img src="catalogo/33_ukiyo_e.jpg" alt="preview do estilo Ukiyo-e"><span class="num">33</span></div><div class="meta"><div class="name">Ukiyo-e</div><div class="fam">Gravura · ukiyo-e</div><p class="look">Gravura japonesa: céu chapado, ondas, contorno de tinta.</p></div></article>
+<article class="card" data-fam="print" data-name="art déco art-deco gravura"><div class="thumb"><img src="catalogo/34_art_deco.jpg" alt="preview do estilo Art déco"><span class="num">34</span></div><div class="meta"><div class="name">Art déco</div><div class="fam">Gravura · art-deco</div><p class="look">Geometria dourada, simetria, luxury dos anos 20.</p></div></article>
+<article class="card" data-fam="print" data-name="vitral stained-glass gravura"><div class="thumb"><img src="catalogo/35_stained_glass.jpg" alt="preview do estilo Vitral"><span class="num">35</span></div><div class="meta"><div class="name">Vitral</div><div class="fam">Gravura · stained-glass</div><p class="look">Chumbo preto separando vidro colorido, luz atravessando.</p></div></article>
+<article class="card" data-fam="explainer" data-name="memphis memphis-diorama gráfico"><div class="thumb"><img src="catalogo/39_memphis_diorama.jpg" alt="preview do estilo Memphis"><span class="num">39</span></div><div class="meta"><div class="name">Memphis</div><div class="fam">Gráfico · memphis-diorama</div><p class="look">Formas geométricas anos 80, pastel + preto, diorama em camadas.</p></div></article>
+<article class="card" data-fam="explainer" data-name="sticker sticker-explainer gráfico"><div class="thumb"><img src="catalogo/51_sticker_explainer.jpg" alt="preview do estilo Sticker"><span class="num">51</span></div><div class="meta"><div class="name">Sticker</div><div class="fam">Gráfico · sticker-explainer</div><p class="look">Adesivos e badges entram com "pop", contorno branco, sombra.</p></div></article>
+<article class="card" data-fam="explainer" data-name="diagrama math-diagram gráfico"><div class="thumb"><img src="catalogo/52_math_diagram.jpg" alt="preview do estilo Diagrama"><span class="num">52</span></div><div class="meta"><div class="name">Diagrama</div><div class="fam">Gráfico · math-diagram</div><p class="look">Construção matemática no quadro: eixos, setas, equações surgindo.</p></div></article>
+<article class="card" data-fam="3d" data-name="low-poly 3d low-poly-island 3d"><div class="thumb"><img src="catalogo/57_low_poly_island.jpg" alt="preview do estilo Low-poly 3D"><span class="num">57</span></div><div class="meta"><div class="name">Low-poly 3D</div><div class="fam">3D · low-poly-island</div><p class="look">Malha 3D facetada, ilha/paisagem, luz plana — jogo indie.</p></div></article>
+<article class="card" data-fam="3d" data-name="boneco de bloco brick-toy 3d"><div class="thumb"><img src="catalogo/58_brick_toy.jpg" alt="preview do estilo Boneco de bloco"><span class="num">58</span></div><div class="meta"><div class="name">Boneco de bloco</div><div class="fam">3D · brick-toy</div><p class="look">Minifigura de bloco em cenário montável (nunca escrever a marca na tela).</p></div></article>
+<article class="card" data-fam="3d" data-name="produto em vidro glass-product 3d"><div class="thumb"><img src="catalogo/59_glass_product.jpg" alt="preview do estilo Produto em vidro"><span class="num">59</span></div><div class="meta"><div class="name">Produto em vidro</div><div class="fam">3D · glass-product</div><p class="look">Objeto translúcido, refração, fundo escuro, luz de estúdio.</p></div></article>
+<article class="card" data-fam="3d" data-name="massinha claymation 3d"><div class="thumb"><img src="catalogo/62_claymation.jpg" alt="preview do estilo Massinha"><span class="num">62</span></div><div class="meta"><div class="name">Massinha</div><div class="fam">3D · claymation</div><p class="look">Argila com impressão digital, 12 fps, cenário de mesa.</p></div></article>
+<article class="card" data-fam="3d" data-name="pixel art pixel-art-rpg 3d"><div class="thumb"><img src="catalogo/64_pixel_art_rpg.jpg" alt="preview do estilo Pixel art"><span class="num">64</span></div><div class="meta"><div class="name">Pixel art</div><div class="fam">3D · pixel-art-rpg</div><p class="look">16-bit com dithering, parallax, personagem com expressões.</p></div></article>
+<article class="card" data-fam="cinema" data-name="cinema mudo silent-film cinema"><div class="thumb"><img src="catalogo/70_silent_film.jpg" alt="preview do estilo Cinema mudo"><span class="num">70</span></div><div class="meta"><div class="name">Cinema mudo</div><div class="fam">Cinema · silent-film</div><p class="look">Preto e branco, grão, vinheta, intertítulos.</p></div></article>
+<article class="card" data-fam="cinema" data-name="cinejornal newsreel cinema"><div class="thumb"><img src="catalogo/71_newsreel.jpg" alt="preview do estilo Cinejornal"><span class="num">71</span></div><div class="meta"><div class="name">Cinejornal</div><div class="fam">Cinema · newsreel</div><p class="look">Riscos e emendas de película, locução de época, moldura 4:3.</p></div></article>
+<article class="card" data-fam="3d" data-name="scan lidar lidar-survey 3d"><div class="thumb"><img src="catalogo/80_lidar_survey.jpg" alt="preview do estilo Scan LiDAR"><span class="num">80</span></div><div class="meta"><div class="name">Scan LiDAR</div><div class="fam">3D · lidar-survey</div><p class="look">Nuvem de pontos colorida, varredura, ambiente escaneado.</p></div></article>
+<article class="card" data-fam="screens" data-name="microscópio microscope tela/ciência"><div class="thumb"><img src="catalogo/81_microscope.jpg" alt="preview do estilo Microscópio"><span class="num">81</span></div><div class="meta"><div class="name">Microscópio</div><div class="fam">Tela/Ciência · microscope</div><p class="look">Lente, profundidade rasa, campo escuro, partículas flutuando.</p></div></article>
+<article class="card" data-fam="screens" data-name="hud holográfico hologram-hud tela/ciência"><div class="thumb"><img src="catalogo/84_hologram_hud.jpg" alt="preview do estilo HUD holográfico"><span class="num">84</span></div><div class="meta"><div class="name">HUD holográfico</div><div class="fam">Tela/Ciência · hologram-hud</div><p class="look">Linhas finas azuis, dados flutuando, sci-fi corporativo.</p></div></article>
+<article class="card" data-fam="screens" data-name="placa de circuito circuit-board tela/ciência"><div class="thumb"><img src="catalogo/85_circuit_board.jpg" alt="preview do estilo Placa de circuito"><span class="num">85</span></div><div class="meta"><div class="name">Placa de circuito</div><div class="fam">Tela/Ciência · circuit-board</div><p class="look">Trilhas de cobre, chips, sinal percorrendo — tech.</p></div></article>
+<article class="card" data-fam="abstract" data-name="líquido liquid-motion abstrato"><div class="thumb"><img src="catalogo/87_liquid_motion.jpg" alt="preview do estilo Líquido"><span class="num">87</span></div><div class="meta"><div class="name">Líquido</div><div class="fam">Abstrato · liquid-motion</div><p class="look">Fluido com refração e tensão superficial, macro.</p></div></article>
+<article class="card" data-fam="abstract" data-name="abstrato generativo generative-abstract abstrato"><div class="thumb"><img src="catalogo/89_generative_abstract.jpg" alt="preview do estilo Abstrato generativo"><span class="num">89</span></div><div class="meta"><div class="name">Abstrato generativo</div><div class="fam">Abstrato · generative-abstract</div><p class="look">Partículas/campos em movimento contínuo, sem figura.</p></div></article>
+</div>
+<h2>2 · Famílias de produção (fora dos 39)</h2>
+<p class="sub">Estes não são “um estilo”: são motores que produzem vídeo inteiro, com mídia de exemplo própria. São os candidatos naturais para trocar a formatação do jornal.</p>
+<div class="prods">
+<div class="prod"><div class="cover" role="img" aria-label="amostra de Anime de TV" style="background-image:url(catalogo/fam_anime.jpg)"></div><h3>Anime de TV</h3><p>Personagem recorrente em estilo anime: olhos grandes, céus pintados, reações cômicas, enquadramentos dramáticos. Renderizado em código (Canvas + Chrome + ffmpeg).</p><div class="badges"><span class="b acc">anime-cel</span><span class="b ok">9 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><div class="cover" role="img" aria-label="amostra de Aquarela e tinta" style="background-image:url(catalogo/fam_painted.jpg)"></div><h3>Aquarela e tinta</h3><p>Pintura à mão de verdade: p5.brush quadro a quadro, sangramento de tinta, papel com grão. Ótimo para história e marca.</p><div class="badges"><span class="b acc">painted-animation</span><span class="b ok">4 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><div class="cover" role="img" aria-label="amostra de Livro infantil (giz de cera)" style="background-image:url(catalogo/fam_crayon.jpg)"></div><h3>Livro infantil (giz de cera)</h3><p>Giz de cera e lápis de cor em papel cremoso, virada de página, lettering manuscrito.</p><div class="badges"><span class="b acc">crayon-storybook</span><span class="b ok">3 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><div class="cover" role="img" aria-label="amostra de Papel recortado" style="background-image:url(catalogo/fam_paper.jpg)"></div><h3>Papel recortado</h3><p>Stop-motion de papel: bonecos com juntas de latão, 12 fps, luz de mesa, sombra real.</p><div class="badges"><span class="b acc">paper-cutout</span><span class="b ok">3 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><div class="cover" role="img" aria-label="amostra de Quadro branco com mão" style="background-image:url(catalogo/fam_whiteboard.jpg)"></div><h3>Quadro branco com mão</h3><p>Caneta que se desenha sozinha e mão segurando o marcador; personagens Bo e Mochi; vídeos longos.</p><div class="badges"><span class="b acc">whiteboard</span><span class="b ok">4 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><div class="cover" role="img" aria-label="amostra de Pixel art RPG" style="background-image:url(catalogo/fam_pixel.jpg)"></div><h3>Pixel art RPG</h3><p>480×270 com upscale nearest ×4, paletas dia/noite com dithering, parallax, personagem com 16 expressões.</p><div class="badges"><span class="b acc">pixel-art</span><span class="b ok">4 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Palito narrado</h3><p>Boneco de palito com kit de poses; modo filme narrado. Precisa gerar os stills do personagem uma vez.</p><div class="badges"><span class="b acc">stick-film</span><span class="b ok">kit próprio</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><div class="cover" role="img" aria-label="amostra de 2D em mundo 3D" style="background-image:url(catalogo/fam_cartoon3d.jpg)"></div><h3>2D em mundo 3D</h3><p>Personagens chapados com contorno de tinta num cenário 3D pintado, câmera deslizando, narração — 55 a 70 s verticais (three.js dentro do Remotion).</p><div class="badges"><span class="b acc">cartoon-3d-short</span><span class="b ok">58 previews</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Opus (Lemo-Opuscar)</h3><p>Biblioteca de estilos autorais: Impasto (tinta a óleo), Watercolor Brush, Ukiyo-e, Satellite Briefing, Exploded Teardown. Filme inteiro em código, a partir da referência.</p><div class="badges"><span class="b acc">lemo-opuscar</span><span class="b ok">703 refs</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>3D fotorreal no Blender</h3><p>Blender 5.3 headless com GPU: vidro, líquido, metal, luz de estúdio, macro e órbita, depois títulos e som na edição. É o caminho para produto/cena 3D de verdade.</p><div class="badges"><span class="b acc">blender-product-film</span><span class="b ok">Blender 5.3</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Motion graphics</h3><p>Tipografia cinética, contador de números, gráfico entrando, lower third, logo sting — curto, sem narração, motion é a mensagem.</p><div class="badges"><span class="b acc">motion-graphics</span><span class="b ok">< 10 s</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Matemática (3b1b)</h3><p>Explicação matemática/científica estilo 3Blue1Brown, com planejamento de cena antes do código.</p><div class="badges"><span class="b acc">manim-composer</span><span class="b miss">manim falta</span><span class="b ok">instalar</span></div></div>
+<div class="prod"><h3>Explainer tipográfico</h3><p>Texto vira vídeo: tipografia grande, diagramas e dados inventados por cena, sem locução de palco.</p><div class="badges"><span class="b acc">faceless-explainer</span><span class="b ok">HyperFrames</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Clonar referência</h3><p>Você manda um vídeo que gostou e ele é reconstruído como projeto editável, comparado quadro a quadro. É o atalho para "quero esse visual".</p><div class="badges"><span class="b acc">reverse-any-video</span><span class="b ok">video-clone</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Avatar falante (atual)</h3><p>O formato de hoje: rosto real falando em 1080p local, US$ 0,00. É a linha de base que você quer substituir — vale manter como opção de credibilidade.</p><div class="badges"><span class="b acc">gerador-avatar-v17b</span><span class="b ok">local</span><span class="b ok">pronto</span></div></div>
+<div class="prod"><h3>Gráfico animado</h3><p>Graph motion de verdade: barras, linhas, mapas e redes animados com d3/canvas/three.js, legendas e eixos controlados.</p><div class="badges"><span class="b acc">d3-data-visualization</span><span class="b ok">d3</span><span class="b ok">pronto</span></div></div>
+</div>
+<h2>3 · Ferramentas instaladas nesta máquina</h2>
+<p class="sub">Checado agora, não é suposição. O que estiver em falta está marcado — nada aqui depende de 3ds Max.</p>
+<table><thead><tr><th>Ferramenta</th><th>Onde</th><th>Estado</th></tr></thead><tbody>
+<tr><td>Blender 5.3.0</td><td><code class="k">D:\Blender\blender.exe</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>FFmpeg 7</td><td><code class="k">D:\Utilitarios\ffmpeg7\bin</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>Node + Remotion</td><td><code class="k">animation-styles/node_modules</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>Chrome headless</td><td><code class="k">renderer dos skills de canvas</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>Python + Pillow</td><td><code class="k">C:\Docling\venv</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>Opus (Lemo-Opuscar)</td><td><code class="k">D:\Utilitarios\opus5-reference · 703 refs</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>Pacote de skills</td><td><code class="k">D:\Utilitarios\skills · 807 pastas</code></td><td><span class="b ok">ok</span></td></tr>
+<tr><td>3ds Max</td><td><code class="k">nenhum 3dsmax.exe em C: ou D:</code></td><td><span class="b miss">falta</span></td></tr>
+<tr><td>Manim</td><td><code class="k">não está no PATH</code></td><td><span class="b miss">falta</span></td></tr>
+</tbody></table>
+<p class="note">Sobre 3ds Max: não há instalação nesta máquina, então o 3D do catálogo é Blender (5.3, headless com GPU). Se você quiser 3ds Max especificamente, é instalação separada da Autodesk — o pipeline atual não depende dele, e o Blender cobre modelagem, câmera e render dos mesmos estilos.</p>
+<h2>4 · Rotas para trocar a formatação do jornal</h2>
+<p class="sub">Quatro caminhos testáveis. Todos aceitam o mesmo roteiro; muda o desenho.</p>
+<div class="routes">
+<div class="route"><div class="eff">esforço baixo</div><h3>A · Editorial desenhado</h3><ul><li>Quadro: whiteboard, notepad-doodle, blueprint</li><li>Desenhado: urban-sketch, hand-drawn, one-line</li><li>Gravura: woodcut, engraving, silkscreen, ukiyo-e</li><li>Dá para misturar: notícia em quadro + número em motion graphics</li></ul><p class="sub" style="margin:10px 0 0;font-size:12px">Primeiro passo: renderizar 3 previews do mesmo assunto e comparar.</p></div>
+<div class="route"><div class="eff">esforço médio-alto</div><h3>B · Personagem fixo</h3><ul><li>Bloco (brick-toy), massinha (claymation), low-poly</li><li>2D em mundo 3D (cartoon-3d-short)</li><li>Anime (anime-cel) para história</li><li>Cria um mascote: o canal passa a ter identidade, não só informação</li></ul><p class="sub" style="margin:10px 0 0;font-size:12px">Primeiro passo: definir o mascote e testar em 2 estilos 3D.</p></div>
+<div class="route"><div class="eff">esforço baixo</div><h3>C · Dados e gráficos</h3><ul><li>Motion graphics para manchete e número</li><li>d3/canvas para gráfico animado</li><li>Combina com qualquer estilo de fundo</li><li>Ideal para benchmark, preço, adoção de modelo</li></ul><p class="sub" style="margin:10px 0 0;font-size:12px">Primeiro passo: escolher uma notícia com número forte e montar 15 s.</p></div>
+<div class="route"><div class="eff">esforço médio</div><h3>D · Pintura autoral (Opus)</h3><ul><li>Impasto (óleo), Watercolor Brush, Ukiyo-e</li><li>Satellite Briefing e Exploded Teardown para produto</li><li>Alto valor percebido, ciclo mais longo</li><li>Bom para peça de marca, não para o diário</li></ul><p class="sub" style="margin:10px 0 0;font-size:12px">Primeiro passo: escolher uma referência do índice e rodar um piloto.</p></div>
+</div>
+<h2>5 · Como pedir na prática</h2>
+<p class="sub">O nome do estilo é o comando. Basta trocar a palavra: <em>“refaz esse short em woodcut”</em>, <em>“agora em aquarela”</em>, <em>“mesmo roteiro em brick toy”</em>. O motor mantém o assunto, o tempo e o texto, e redesenha tudo no novo estilo.</p>
+<div class="cmd">cd D:\Utilitarios\skills\animation-styles<br>npm run list<br>npm run render -- 33 --final</div>
+<div class="next"><b>próximo passo</b>Escolha uma rota (A–D) e 1–3 estilos do catálogo. Eu renderizo o mesmo roteiro em cada um, você compara lado a lado e a gente fecha o novo formato do jornal — sem refazer o resto do pipeline.</div>
+<footer>Fonte: <code class="k">D:\Utilitarios\skills</code> (807 skills) e <code class="k">animation-styles/media/thumbs</code> (39 previews reais). Catálogo gerado a partir da máquina, sem imagens de banco. Os estilos marcados “pronto” rodam localmente; “instalar” precisa de um passo extra.</footer>
+</div>
+<script>
+const grid = document.getElementById("grid");
+const q = document.getElementById("q");
+const chips = document.getElementById("chips");
+let fam = "all";
+function apply(){
+  const term = q.value.trim().toLowerCase();
+  Array.prototype.forEach.call(grid.children, function(c){
+    const okFam = fam === "all" || c.dataset.fam === fam;
+    const okTerm = term === "" || c.dataset.name.indexOf(term) >= 0;
+    c.classList.toggle("hidden", !(okFam && okTerm));
+  });
+}
+chips.addEventListener("click", function(e){
+  const b = e.target.closest(".chip"); if(!b) return;
+  fam = b.dataset.fam;
+  Array.prototype.forEach.call(document.querySelectorAll(".chip"), function(c){ c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+  apply();
+});
+q.addEventListener("input", apply);
+apply();
+</script></body></html>

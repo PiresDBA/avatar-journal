@@ -161,6 +161,11 @@ Detalhes, diagnóstico e comparação de motores: **[docs/HOWTO.md](docs/HOWTO.m
 Arquitetura, orçamento de VRAM e decisões: **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 Manual em português, sem jargão: **[docs/MANUAL_PT.md](docs/MANUAL_PT.md)**.
 
+Catálogo visual de estilos para Shorts (o menu de opções: 39 estilos do pacote `animation-styles`,
+16 famílias de produção e a matriz do que já está instalado):
+**[docs/catalogo-visual-shorts.html](docs/catalogo-visual-shorts.html)** — abre no navegador;
+as miniaturas ficam em `docs/catalogo/` (fora do versionamento, por `*.jpg` no `.gitignore`).
+
 ---
 
 ## Estrutura
