@@ -1,17 +1,17 @@
 # Graph Report - avatar-journal  (2026-12-01)
 
 ## Corpus Check
-- 211 files · ~206,916 words
+- 171 files · ~205,701 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .db 1)
 
 ## Summary
-- 1755 nodes · 3618 edges · 130 communities (109 shown, 21 thin omitted)
+- 1757 nodes · 3620 edges · 135 communities (110 shown, 25 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 93 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `af4cf403`
+- Built from commit: `e5084c77`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -27,12 +27,12 @@
 - HOWTO — operar e diagnosticar
 - jornalismo-ia-shorts-pro (Unificada ao `avatar-journal`)
 - Arquitetura e decisões
-- re
+- editorial_memory.py
 - avatar_slot.py
 - DESIGN.md — Boletim IA Dev (Protótipo 18s · 9:16)
 - base_tool.py
 - EditorialMemoryStore
-- youtube_publish.py
+- howto_magi2/build_audio.py
 - avatar-journal
 - build_short_06_world_models.py
 - Manual — boletim com avatar falante (PT-BR)
@@ -109,7 +109,7 @@
 - Sound
 - Troubleshooting
 - Writing narration for the ear
-- Data in Motion
+- howto_browseros/build_audio.py
 - Light
 - Radial / Shape
 - gait.js
@@ -129,10 +129,12 @@
 - Other
 - post_avatar.py
 - howto_browseros/build_hyperframes.py
-- .cache_key
+- Any
 - measure.py
-- estimate.py
-- ResourceProfile
+- sys
+- short_top5/build_audio.py
+- build_all_audio.py
+- _load_dotenv
 
 ## God Nodes (most connected - your core abstractions)
 1. `EditorialMemoryStore` - 41 edges
@@ -144,7 +146,7 @@
 7. `slugify()` - 18 edges
 8. `spec_filter()` - 17 edges
 9. `BaseTool` - 16 edges
-10. `record_published_video()` - 16 edges
+10. `flush_memory()` - 16 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `4. Direção de Avatar V17C ("Notícia Protagonista — Padrão `short_github_10_v2`") & Áudio PT-BR` --references--> `normalize_ptbr_for_tts()`  [INFERRED]
@@ -161,39 +163,39 @@
 ## Import Cycles
 - None detected.
 
-## Communities (130 total, 21 thin omitted)
+## Communities (135 total, 25 thin omitted)
 
 ### Community 0 - "voicestudio_tts.py"
-Cohesion: 0.05
-Nodes (55): ToolResult, build_short_audio(), concat_wavs(), main(), make_silence(), split_question_clauses(), _synth_clause_wav(), synthesize_segment() (+47 more)
+Cohesion: 0.14
+Nodes (14): ToolResult, analyze_expression(), append_decision(), _cli(), _find_ffprobe(), find_voicestudio_cli(), health_check(), _normalize_engine() (+6 more)
 
 ### Community 1 - "calibrate_lipsync.py"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (16): _audio_envelope(), audit(), _FaceDetector, _lag(), _landmark_session(), _landmarks(), _lip_series(), main() (+8 more)
 
 ### Community 3 - "avatar_lipsync.py"
-Cohesion: 0.13
-Nodes (19): build_parser(), conform_clip(), _find_ffmpeg(), _find_python(), lip_sync_project(), main(), _overlaps(), prepare_block() (+11 more)
+Cohesion: 0.14
+Nodes (18): build_parser(), conform_clip(), _find_ffmpeg(), _find_python(), lip_sync_project(), main(), _overlaps(), prepare_block() (+10 more)
 
 ### Community 4 - "Auditoria de sincronia e nitidez"
 Cohesion: 0.22
 Nodes (9): Auditoria de sincronia e nitidez, Cinco regras de aceitação, Método, O que ainda pode ser melhorado, O que continua fora de alcance, O que substitui, Por que o shift por quadros é o elo fraco, Protocolo de sincronia (o orçamento de erro) (+1 more)
 
 ### Community 5 - "numpy"
-Cohesion: 0.07
-Nodes (55): add(), bass(), bell(), env_ar(), f_boing(), f_breath(), f_clink(), f_cloth() (+47 more)
+Cohesion: 0.06
+Nodes (59): add(), bass(), bell(), env_ar(), f_boing(), f_breath(), f_clink(), f_cloth() (+51 more)
 
 ### Community 6 - "pathlib"
-Cohesion: 0.11
-Nodes (9): _print(), build_creative_brief(), _query_opus5_references(), _build_short_entry(), export_pauta_json(), _list_lemo_styles(), _load_opus_sample(), suggest_styles() (+1 more)
+Cohesion: 0.16
+Nodes (5): _print(), build_creative_brief(), _query_opus5_references(), _build_short_entry(), export_pauta_json()
 
 ### Community 7 - "pauta_to_plan.py"
 Cohesion: 0.06
 Nodes (21): _blender_main(), floor(), lights(), make_mats(), mat(), setup_hdri(), setup_scene(), build_all6_qa() (+13 more)
 
 ### Community 8 - "HOWTO — operar e diagnosticar"
-Cohesion: 0.20
-Nodes (10): Calibração (diagnóstico, não auto-tuner), Checklist antes de publicar, Como comparar motores (A/B), Custos e tempo (GTX 1060), Expressividade da voz (tags), HOWTO — operar e diagnosticar, Modo rápido a partir do `pauta.json` (skill `jornalismo-ia-shorts-pro`), Ordem de execução (+2 more)
+Cohesion: 0.18
+Nodes (11): Calibração (diagnóstico, não auto-tuner), Checklist antes de publicar, Como comparar motores (A/B), Custos e tempo (GTX 1060), Expressividade da voz (tags), HOWTO — operar e diagnosticar, Modo rápido a partir do `pauta.json` (skill `jornalismo-ia-shorts-pro`), Ordem de execução (+3 more)
 
 ### Community 9 - "jornalismo-ia-shorts-pro (Unificada ao `avatar-journal`)"
 Cohesion: 0.17
@@ -203,9 +205,9 @@ Nodes (11): Camada de produção local (`avatar-journal` — fora do Git), Camad
 Cohesion: 0.17
 Nodes (12): 1. Objetivo, 2. Cadeia de execução, 3. Por que dois estágios, 4. Encerramento, 5. Orçamento de VRAM (GTX 1060, 6144 MB), 6. Gates de qualidade (não-regressão), 7. Decisões registradas, 8. Estrutura dos artefatos (+4 more)
 
-### Community 11 - "re"
-Cohesion: 0.17
-Nodes (15): check_candidate(), cmd_check(), cmd_list(), cmd_record(), cmd_suggest_styles(), _extract_candidates_from_pauta(), load_history(), main() (+7 more)
+### Community 11 - "editorial_memory.py"
+Cohesion: 0.07
+Nodes (25): check_candidate(), cmd_check(), cmd_list(), cmd_record(), cmd_suggest_styles(), _extract_candidates_from_pauta(), _list_lemo_styles(), load_history() (+17 more)
 
 ### Community 12 - "avatar_slot.py"
 Cohesion: 0.17
@@ -217,15 +219,15 @@ Nodes (5): DESIGN.md — Boletim IA Dev (Protótipo 18s · 9:16), Direção de A
 
 ### Community 14 - "base_tool.py"
 Cohesion: 0.17
-Nodes (9): Determinism, ExecutionMode, _load_dotenv(), ResumeSupport, RetryPolicy, ToolRuntime, ToolStability, ToolStatus (+1 more)
+Nodes (9): Determinism, ExecutionMode, ResourceProfile, ResumeSupport, RetryPolicy, ToolRuntime, ToolStability, ToolStatus (+1 more)
 
 ### Community 15 - "EditorialMemoryStore"
-Cohesion: 0.18
+Cohesion: 0.20
 Nodes (5): main(), EditorialMemoryStore, _json_loads(), _utc_now(), main()
 
-### Community 16 - "youtube_publish.py"
-Cohesion: 0.13
-Nodes (7): authenticate(), main(), _norm_handle(), _norm_title(), parse_args(), upload_video(), verify_channel()
+### Community 16 - "howto_magi2/build_audio.py"
+Cohesion: 0.19
+Nodes (12): concat_wavs(), main(), make_silence(), split_question_clauses(), synth_tts(), trim_and_resample(), wav_duration(), main() (+4 more)
 
 ### Community 18 - "avatar-journal"
 Cohesion: 0.20
@@ -236,8 +238,8 @@ Cohesion: 0.29
 Nodes (9): build_ov_01(), build_ov_02(), build_ov_03(), build_ov_04(), build_root_index(), format_caption_html(), link_or_copy(), main() (+1 more)
 
 ### Community 20 - "Manual — boletim com avatar falante (PT-BR)"
-Cohesion: 0.25
-Nodes (8): 1. O que é, 2. Por que a primeira versão ficou ruim (e o que mudou), 3. Como o vídeo é montado, passo a passo, 4.1 Deixar a fala mais natural (pausas, risada, suspiro), 4. O que você pode ajustar, 5. Problemas comuns, 6. Números da entrega, Manual — boletim com avatar falante (PT-BR)
+Cohesion: 0.22
+Nodes (9): 1. O que é, 2. Por que a primeira versão ficou ruim (e o que mudou), 3. Como o vídeo é montado, passo a passo, 4.1 Deixar a fala mais natural (pausas, risada, suspiro), 4. O que você pode ajustar, 5. Problemas comuns, 6. Publicação nas quatro redes (o que já foi feito), 7. Números da entrega (+1 more)
 
 ### Community 24 - "Guardrails de Produção — `avatar-journal` (Windows · GTX 1060 6 GB)"
 Cohesion: 0.33
@@ -252,11 +254,11 @@ Cohesion: 0.25
 Nodes (8): “A boca abre demais / caretas”, “A boca continua mexendo depois que ele para de falar”, Catálogo de erros e o que fazer, “LivePortrait falhou com UnicodeEncodeError / charmap”, “Not enough free VRAM”, “O rosto fica liso/plástico quando fala e nítido quando cala”, “O vídeo ficou com ghost / rosto duplicado”, “Wav2Lip falhou com FileNotFoundError (WinError 2)”
 
 ### Community 27 - "os"
-Cohesion: 0.23
+Cohesion: 0.29
 Nodes (9): build_ov_01(), build_ov_02(), build_ov_03(), build_ov_04(), build_root_index(), format_caption_html(), link_or_copy(), main() (+1 more)
 
 ### Community 28 - "build_short_02_visual_reasoning.py"
-Cohesion: 0.29
+Cohesion: 0.23
 Nodes (9): build_ov_01(), build_ov_02(), build_ov_03(), build_ov_04(), build_root_index(), format_caption_html(), link_or_copy(), main() (+1 more)
 
 ### Community 29 - "build_short_03_batalha_local.py"
@@ -272,8 +274,8 @@ Cohesion: 0.29
 Nodes (9): build_ov_01(), build_ov_02(), build_ov_03(), build_ov_04(), build_root_index(), format_caption_html(), link_or_copy(), main() (+1 more)
 
 ### Community 32 - "fact_checker.py"
-Cohesion: 0.48
-Nodes (3): _check_url_live(), _inspect_github_repo(), verify_item()
+Cohesion: 0.21
+Nodes (5): load_project_env(), token_status(), _check_url_live(), _inspect_github_repo(), verify_item()
 
 ### Community 33 - "short_top5/build_hyperframes.py"
 Cohesion: 0.26
@@ -283,17 +285,13 @@ Nodes (11): _beats(), _copy_if_exists(), _definicao_comp(), _fechamento_comp(), 
 Cohesion: 0.32
 Nodes (3): _cache_execute(), _instrument_execute(), wrapper()
 
-### Community 35 - ".run_command"
-Cohesion: 0.17
-Nodes (3): _fingerprint_value(), _hash_file(), ToolCommandError
-
 ### Community 36 - "P"
 Cohesion: 0.10
 Nodes (3): P, raise(), stand()
 
 ### Community 37 - "json"
-Cohesion: 0.05
-Nodes (10): main(), main(), rpc(), call(), _parse_sse(), _post(), render(), session() (+2 more)
+Cohesion: 0.10
+Nodes (8): rpc(), call(), _parse_sse(), _post(), render(), session(), load_videos(), main()
 
 ### Community 38 - "character.js"
 Cohesion: 0.11
@@ -328,8 +326,8 @@ Cohesion: 0.18
 Nodes (6): create(), build(), grain(), mottle(), TH, vignette()
 
 ### Community 46 - "discover.py"
-Cohesion: 0.19
-Nodes (11): discover_candidates(), _fetch_arxiv(), _fetch_github(), _fetch_hackernews(), _fetch_huggingface(), _github_headers(), load_project_env(), token_status() (+3 more)
+Cohesion: 0.17
+Nodes (10): discover_candidates(), _fetch_arxiv(), _fetch_github(), _fetch_hackernews(), _fetch_huggingface(), _github_headers(), slugify(), EditorialProgram (+2 more)
 
 ### Community 47 - "house-style.md"
 Cohesion: 0.11
@@ -352,8 +350,8 @@ Cohesion: 0.20
 Nodes (8): hex(), kf(), kfo(), mix(), rgba(), rnd(), srnd(), vnoise()
 
 ### Community 54 - "shutil"
-Cohesion: 0.18
-Nodes (6): main(), _build_commands(), build_parser(), main(), _resolve_npx(), _step_slice()
+Cohesion: 0.16
+Nodes (7): main(), run_liveportrait(), _build_commands(), build_parser(), main(), _resolve_npx(), _step_slice()
 
 ### Community 55 - "Visual Style Library"
 Cohesion: 0.15
@@ -400,8 +398,8 @@ Cohesion: 0.18
 Nodes (10): `## Colors`, `## Components`, `## Do's and Don'ts`, `## Elevation`, Example, `## Overview`, Rules, Step 2: Write DESIGN.md (+2 more)
 
 ### Community 66 - "hyperframes/SKILL.md"
-Cohesion: 0.27
-Nodes (5): Audio-Reactive Captions (Mandatory for Music), Available Tools, Combining Techniques, Dynamic Caption Techniques, Technique Selection by Energy
+Cohesion: 0.16
+Nodes (9): Avoid Web Patterns, Data in Motion, Numbers Need Visual Weight, Visual Continuity, Audio-Reactive Captions (Mandatory for Music), Available Tools, Combining Techniques, Dynamic Caption Techniques (+1 more)
 
 ### Community 67 - "create"
 Cohesion: 0.29
@@ -412,16 +410,16 @@ Cohesion: 0.20
 Nodes (9): 1. Idea ✋, 2. Script ✋, 3. Voice, which becomes the clock ✋, 4. Beat sheet ✋, 5. Build and review, 6. Sound ✋, 7. Deliver, Mode 2: making a film (+1 more)
 
 ### Community 69 - "os"
-Cohesion: 0.15
-Nodes (19): budget(), ffmpeg(), home(), kokoro_dir(), load_json(), save_json(), script(), sentences() (+11 more)
+Cohesion: 0.19
+Nodes (17): budget(), ffmpeg(), home(), kokoro_dir(), load_json(), save_json(), script(), sentences() (+9 more)
 
 ### Community 70 - "Per-Beat Direction"
 Cohesion: 0.20
 Nodes (10): Animation choreography, Assets, Concept, Depth layers, Mood direction, Per-Beat Direction, SFX cues, Transition (+2 more)
 
 ### Community 71 - "subprocess"
-Cohesion: 0.21
-Nodes (8): run(), run(), check_video(), main(), build_qa_for_short(), extract_frame(), main(), probe_mp4()
+Cohesion: 0.24
+Nodes (5): run(), run(), build_combined_avatar_qa(), main(), make_per_short_audit_grid()
 
 ### Community 72 - "Audio-Reactive Animation"
 Cohesion: 0.22
@@ -527,9 +525,9 @@ Nodes (5): Audio, Engine and rendering, flow-mcp, Story and look (seen in real f
 Cohesion: 0.33
 Nodes (5): Presenting options, Robotic vs natural, Rules, Shapes that work for short films, Writing narration for the ear
 
-### Community 99 - "Data in Motion"
-Cohesion: 0.40
-Nodes (4): Avoid Web Patterns, Data in Motion, Numbers Need Visual Weight, Visual Continuity
+### Community 99 - "howto_browseros/build_audio.py"
+Cohesion: 0.22
+Nodes (10): concat_wavs(), main(), make_silence(), split_question_clauses(), _synth_clause(), trim_and_resample(), wav_duration(), apply_question_lift() (+2 more)
 
 ### Community 100 - "Light"
 Cohesion: 0.40
@@ -568,7 +566,7 @@ Cohesion: 0.40
 Nodes (4): Cover, Horizontal Blinds, Staggered Color Blocks, Vertical Blinds
 
 ### Community 119 - "fetch_source_media_01_05.py"
-Cohesion: 0.10
+Cohesion: 0.09
 Nodes (23): main(), download_first(), fetch_short_01(), fetch_short_02(), fetch_short_03(), fetch_short_04(), fetch_short_05(), fetch_text() (+15 more)
 
 ### Community 121 - "Mechanical"
@@ -587,37 +585,45 @@ Nodes (6): _calm_tail(), _dur(), _face_center(), main(), _run(), _use_band()
 Cohesion: 0.28
 Nodes (11): build_ov_01(), build_ov_02(), build_ov_03(), build_ov_04(), build_ov_05(), build_ov_06(), build_root_index(), format_caption_html() (+3 more)
 
-### Community 126 - ".cache_key"
-Cohesion: 0.29
-Nodes (3): wrapper(), _is_cacheable(), _result_from_cache()
+### Community 126 - "Any"
+Cohesion: 0.18
+Nodes (4): wrapper(), _fingerprint_value(), _is_cacheable(), _result_from_cache()
 
 ### Community 127 - "measure.py"
 Cohesion: 0.43
 Nodes (3): hexc(), main(), runs()
 
-### Community 128 - "estimate.py"
-Cohesion: 0.60
-Nodes (3): main(), rate(), words()
+### Community 128 - "sys"
+Cohesion: 0.14
+Nodes (6): main(), main(), rate(), words(), main(), main()
+
+### Community 129 - "short_top5/build_audio.py"
+Cohesion: 0.31
+Nodes (9): concat_wavs(), _loudnorm_two_pass(), main(), make_silence(), measure_lufs(), _run(), synth_tts(), trim_lead_and_fade() (+1 more)
+
+### Community 130 - "build_all_audio.py"
+Cohesion: 0.38
+Nodes (10): build_short_audio(), concat_wavs(), main(), make_silence(), split_question_clauses(), _synth_clause_wav(), synthesize_segment(), trim_and_resample() (+2 more)
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `STICKFILM_HOME`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 772 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **21 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 774 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **25 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `HOWTO — operar e diagnosticar` connect `HOWTO — operar e diagnosticar` to `Catálogo de erros e o que fazer`, `README.md`?**
-  _High betweenness centrality (0.018) - this node is a cross-community bridge._
+- **Why does `BaseTool` connect `BaseTool` to `voicestudio_tts.py`, `_cache_execute`, `.run_command`, `build_all_audio.py`, `base_tool.py`, `Any`?**
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **What connects `STICKFILM_HOME` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `voicestudio_tts.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.05313131313131313 - nodes in this community are weakly interconnected._
-- **Why does `EditorialMemoryStore` connect `EditorialMemoryStore` to `fact_checker.py`, `pathlib`, `re`, `creator_radar.py`, `semantic_dedup.py`, `discover.py`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+  _Cohesion score 0.14112903225806453 - nodes in this community are weakly interconnected._
+- **Why does `HOWTO — operar e diagnosticar` connect `HOWTO — operar e diagnosticar` to `Catálogo de erros e o que fazer`, `README.md`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **Should `calibrate_lipsync.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.12612612612612611 - nodes in this community are weakly interconnected._
-- **Why does `BaseTool` connect `BaseTool` to `voicestudio_tts.py`, `_cache_execute`, `.run_command`, `DependencyError`, `base_tool.py`, `.cache_key`?**
-  _High betweenness centrality (0.010) - this node is a cross-community bridge._
+  _Cohesion score 0.12380952380952381 - nodes in this community are weakly interconnected._
+- **Why does `EditorialMemoryStore` connect `EditorialMemoryStore` to `fact_checker.py`, `pathlib`, `editorial_memory.py`, `creator_radar.py`, `semantic_dedup.py`, `discover.py`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **Should `avatar_lipsync.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.13277310924369748 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13825757575757575 - nodes in this community are weakly interconnected._

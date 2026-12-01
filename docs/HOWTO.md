@@ -183,6 +183,57 @@ ffmpeg -ss 1.2 -i <clipe>.mp4 -frames:v 1 frame.png
 - [ ] `render_report.json` e `final_review.json` atualizados com o md5/tamanho novos
 - [ ] nada gerado foi adicionado ao Git (`git status` limpo de mídia/relatórios)
 
+## Publicação nas 4 redes (ordem, comandos e armadilhas)
+
+Ordem obrigatória: **YouTube → Instagram → TikTok → X** (a ordem está no `AGENTS.md` § 5 e
+existe porque o Short do YouTube vira o link usado nas outras três).
+
+```powershell
+# 1) YouTube (API v3; grava data/published_history.json)
+$py = 'C:\Docling\venv\Scripts\python.exe'
+& $py tools\youtube_publish.py --video output\<ep>\final_<ep>.mp4 `
+    --title "<titulo>" --description-file output\<ep>\youtube_description.txt `
+    --tags "<tags>" --privacy public --category-id 28 --record-history
+
+# 2) Bundle social (legendas IG/TikTok/X + corte <=140 s para o X)
+& $py tools\social_publish.py prepare --video output\<ep>\final_<ep>.mp4 `
+    --title "<titulo>" --description-file output\<ep>\youtube_description.txt `
+    --tags "<tags>" --youtube-url https://youtu.be/<YT_ID> --auto-trim-x `
+    --out output\<ep>\social_bundle.json
+
+# 3) Instagram: normaliza com ffmpeg (30 fps CFR, GOP 60, AAC 48k, +faststart)
+& 'D:\Utilitarios\ffmpeg7\bin\ffmpeg.exe' -y -i output\<ep>\final_<ep>.mp4 -c:v h264_nvenc -rc vbr -cq 24 `
+    -g 60 -c:a aac -ar 48000 -ac 2 -movflags +faststart output\<ep>\final_<ep>_ig_reel.mp4
+# depois publique com URL HTTPS publica (litterbox, ou asset de release do GitHub no fallback)
+& $py tools\social_publish.py publish-ig --video-url "<URL publica do _ig_reel.mp4>" `
+    --bundle output\<ep>\social_bundle.json
+
+# 4) TikTok e 5) X: BrowserOS neo (MCP 127.0.0.1:9210) — args sempre por arquivo
+& $py qa\neo.py navigate "@qa/a1.json"     # {"action":"url","page":2,"url":"https://www.tiktok.com/tiktokstudio/upload"}
+& $py qa\neo.py act "@qa/a2.json"          # upload do MP4, depois fill da descrição, depois click em Publicar
+& $py qa\neo.py act "@qa/a3.json"          # X: file chooser -> texto -> Post
+
+# 6) Registro + editorial
+& $py tools\social_publish.py record --video-id <YT_ID> --platform tiktok --post-url "<url>"
+& $py tools\editorial_chief.py transition --item-id <id> --to publicado --video-id <YT_ID> --reason "..."
+& $py tools\editorial_chief.py insight --category distribution --summary "..." --action-rule "..."
+```
+
+O que já deu errado (e a correção):
+
+| Sintoma | Causa | Correção |
+|---|---|---|
+| Instagram `400`/`500` ao buscar a URL do vídeo | `litterbox.catbox.moe` fora do ar | staging como asset de release pública (`gh release create temp-ig-stage ...`), publicar com `--video-url`, **apagar o release** depois |
+| TikTok publica **sem legenda** | a descrição é Draft.js e `act kind="type"` não grava | usar `act kind="fill"` com o texto inteiro (≤ 2.200 ch) e conferir |
+| TikTok aparece como “Somente eu” | estado inicial do Studio | aguardar o processamento e trocar para “Todos”; reabrir `/tiktokstudio/content` e confirmar |
+| X recusa o vídeo | arquivo > 140 s | `social_publish.py prepare --auto-trim-x` e conferir `duration` do MP4 |
+| X “parece” ter falhado | redirect para `x.com/i/premium_sign_up` | é promoção; confirmar pelo toast “Your post was sent.” e pelo `<video>` com `readyState === 4` |
+| `neo.py` recusa `page` | `page` é `u32` | passar inteiro (`"page":2`), nunca `"2"` |
+| `navigate` com `action:"load"` | enum não tem `load` | usar `"url"` |
+| `evaluate_in_page` devolve `undefined` | código sem `return` | sempre `return <valor>;` |
+
+No fim: `git status` limpo (mídia é ignorada), `graphify update .` e o grupo de abas do neo fechado.
+
 ## Custos e tempo (GTX 1060)
 
 | Etapa | Tempo aproximado |

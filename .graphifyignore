@@ -1,0 +1,3 @@
+# Fora do grafo: evidencias locais de QA e cache AST (mesmas regras do .gitignore).
+qa/
+graphify-out/cache/ast/

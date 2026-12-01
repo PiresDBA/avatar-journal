@@ -129,7 +129,24 @@ mantém o clipe anterior em vez de gerar um vídeo quebrado.
 
 ---
 
-## 6. Números da entrega
+## 6. Publicação nas quatro redes (o que já foi feito)
+
+O vídeo pronto vai para **YouTube, Instagram, TikTok e X**, nessa ordem — o link do YouTube é
+usado nas outras três. Cada rede tem uma exigência própria:
+
+| Rede | O que muda | O que já deu errado |
+|---|---|---|
+| YouTube | nada (sobe o MP4 completo, 2m21s) | — |
+| Instagram | precisa de arquivo normalizado (30 fps, `faststart`) e de um **link HTTPS público** | o serviço de hospedagem gratuita (litterbox) caiu com erro 500; resolvido subindo o arquivo como *release* temporária no GitHub e apagando depois |
+| TikTok | descrição de até 2.200 caracteres digitada no Studio | a digitação automática “passa” mas **não escreve** no editor; só funciona colando o texto de uma vez. O vídeo nasce “Somente eu” e só vira “Todos” depois de processar |
+| X | no máximo **140 segundos** e 280 caracteres | o vídeo original tem 140,9 s, então foi gerado um corte de 139,5 s; depois de publicar o site abre uma tela de assinatura — isso não é erro |
+
+Todas as quatro URLs ficam em `data/published_history.json` (campo `social_posts`) e cada item da
+pauta vira `publicado` no banco editorial, com o ID do vídeo do YouTube.
+
+---
+
+## 7. Números da entrega
 
 | Item | Valor |
 |---|---|
