@@ -90,9 +90,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795827088.3693173,
-    "seen": 1795851816.1691678,
-    "ast_hash": "3d0c6be3c0afc966ffbf5ebb9262a603",
+    "mtime": 1796130907.473956,
+    "seen": 1796141394.3969564,
+    "ast_hash": "8d7d2c57e201c200223561195147813a",
     "semantic_hash": ""
   },
   "docs/ANIMATION_CONTRACT.md": {
@@ -1071,6 +1071,96 @@
     "mtime": 1796047261.101187,
     "seen": 1796059240.6589324,
     "ast_hash": "5c0957d4a337aac2fce0c77b451fa107",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/app.js": {
+    "mtime": 1796141137.7485204,
+    "seen": 1796141394.3965516,
+    "ast_hash": "c8ee5b1505127e9267e94819551853a0",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/build.mjs": {
+    "mtime": 1796140908.4964876,
+    "seen": 1796141394.3965602,
+    "ast_hash": "249935f74f87e6769bb2193d0bf4c52b",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/lemo-catalog.json": {
+    "mtime": 1796139207.5530565,
+    "seen": 1796141394.396565,
+    "ast_hash": "75444b4a0b44551bb16d39854164d73d",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/local-fetch.mjs": {
+    "mtime": 1796137116.4223678,
+    "seen": 1796141394.396568,
+    "ast_hash": "6c18ef574aef74a9db121eb86ac176c0",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/local.json": {
+    "mtime": 1796137189.2313447,
+    "seen": 1796141394.3965707,
+    "ast_hash": "71997f37a533781dedf377f683b30447",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/opus-fetch.mjs": {
+    "mtime": 1796136277.5787177,
+    "seen": 1796141394.396573,
+    "ast_hash": "8ee5215ffe14d26c120606e23da4b347",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/opus-posters.mjs": {
+    "mtime": 1796136755.1535847,
+    "seen": 1796141394.3965757,
+    "ast_hash": "08e15b0cf9c6455b23af99773894358d",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/stick-build.mjs": {
+    "mtime": 1796140252.3032882,
+    "seen": 1796141394.3965783,
+    "ast_hash": "a0171b67ca20a7b6def00696bf7f2ff9",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/stick.json": {
+    "mtime": 1796140256.6036348,
+    "seen": 1796141394.396581,
+    "ast_hash": "ee0206c59d735ffc0d9f4a5cda35b5b1",
+    "semantic_hash": ""
+  },
+  "demos/shorts-amostras/build.mjs": {
+    "mtime": 1796135507.8814962,
+    "seen": 1796141394.3965833,
+    "ast_hash": "a4c89ab3c520d28902e3f34d512a7f49",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/README.md": {
+    "mtime": 1796140997.9668965,
+    "seen": 1796141394.3969588,
+    "ast_hash": "58d0489654cbec8f55a4639e46adcbe8",
+    "semantic_hash": ""
+  },
+  "demos/biblioteca-visual/index.html": {
+    "mtime": 1796141140.652424,
+    "seen": 1796141394.3969612,
+    "ast_hash": "a78449d30e2bb0ea13661649d8041a76",
+    "semantic_hash": ""
+  },
+  "demos/shorts-amostras/README.md": {
+    "mtime": 1796135563.6697743,
+    "seen": 1796141394.3969636,
+    "ast_hash": "d21b738d2d0007d69c298e41934774e4",
+    "semantic_hash": ""
+  },
+  "demos/shorts-amostras/index.html": {
+    "mtime": 1796135513.0765898,
+    "seen": 1796141394.396966,
+    "ast_hash": "2849743720bcbe69d7a46a2838d4591c",
+    "semantic_hash": ""
+  },
+  "docs/catalogo-visual-shorts.html": {
+    "mtime": 1796130847.7669652,
+    "seen": 1796141394.396982,
+    "ast_hash": "c353b1c778dfedf8e284bdd51b1a2c13",
     "semantic_hash": ""
   }
 }

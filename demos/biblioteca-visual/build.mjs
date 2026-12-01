@@ -164,6 +164,16 @@ if (fs.existsSync(stickJson)) {
   });
 }
 
+// ---------- Skills (inventário de D:\Utilitarios\skills) ----------
+let skills = [];
+const skillsJson = path.join(HERE, "skills.json");
+if (fs.existsSync(skillsJson)) {
+  skills = JSON.parse(fs.readFileSync(skillsJson, "utf8")).map((s) => ({
+    ...s,
+    poster: s.sample || null,
+  }));
+}
+
 const stats = {
   opus: opus.length,
   opusVideo: opus.filter((o) => o.video).length,
@@ -177,13 +187,15 @@ const stats = {
   lemoCats: new Set(lemo.map((l) => l.cat)).size,
   stick: stick.length,
   stickFilms: stick.filter((s) => s.kind === "film").length,
+  skills: skills.length,
+  skillsSample: skills.filter((s) => s.sample).length,
   total: opus.length + styles.length + local.length + lemo.length + stick.length,
 };
 
 const html = `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biblioteca visual — ${stats.total} peças, ${stats.styles + stats.lemo} estilos</title>
+<title>Biblioteca visual — ${stats.total} peças, ${stats.styles + stats.lemo} estilos e ${stats.skills} skills</title>
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;background:#06070a;color:#f2f3f5;font-family:ui-sans-serif,system-ui,"Segoe UI",Inter,sans-serif}
@@ -238,11 +250,26 @@ dialog::backdrop{background:rgba(3,4,7,.86);backdrop-filter:blur(6px)}
 .dlg-body{display:grid;grid-template-columns:minmax(240px,40%) 1fr;gap:18px;padding:14px 18px 18px}
 .dlg-body video,.dlg-body #d-poster{width:100%;max-height:70vh;background:#000;border-radius:10px;object-fit:contain;display:block}
 .prompt{background:#0a0c11;border:1px solid #1d2129;border-radius:10px;padding:12px;color:#c7cfda;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;line-height:1.55;white-space:pre-wrap;max-height:320px;overflow:auto}
+.dlg-body.nomedia{grid-template-columns:1fr}
+.dlg-body.nomedia>div:first-child{display:none}
 .dlg-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .dlg-actions a,.dlg-actions button{border:1px solid #2a2f38;background:#12161d;color:#cfd7e2;border-radius:8px;padding:7px 11px;font:inherit;font-size:12px;text-decoration:none;cursor:pointer}
 .dlg-actions a:hover,.dlg-actions button:hover{border-color:#6ee7d8;color:#6ee7d8}
 footer{max-width:1560px;margin:0 auto;padding:0 26px 60px;color:#6f7783;font-size:12px;line-height:1.7}
 footer code{background:#12151b;padding:1px 5px;border-radius:4px;color:#a9b0bb}
+.tools{display:flex;flex-direction:column;gap:10px;max-width:1180px}
+.tool{display:grid;grid-template-columns:118px minmax(0,1fr) 320px;gap:16px;align-items:center;background:#0d0f14;border:1px solid #23262d;border-radius:14px;padding:10px 14px 10px 10px;cursor:pointer}
+.tool:hover,.tool:focus-visible{border-color:#3a4150;background:#101319;outline:none}
+.tool .thumb{width:118px;height:76px;border-radius:9px;overflow:hidden;background:#12151b;border:1px solid #1d2129;display:flex;align-items:center;justify-content:center}
+.tool .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.tool .thumb span{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;color:#7c8492;text-align:center;line-height:1.35;padding:0 6px}
+.tool .txt h3{margin:0 0 5px;font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+.tool .txt p{margin:0;color:#8f97a4;font-size:12.5px;line-height:1.5}
+.tool .txt p b{color:#c9d2dd;font-weight:600}
+.tool .tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.tool .tags i{font-style:normal;font-size:11px;color:#93a0ae;border:1px solid #242932;background:#0a0d12;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.tool .tags i.hot{color:#6ee7d8;border-color:#1f4a45}
+.tool .tags i.cost{color:#e8c46e;border-color:#463a1f}
 @media(max-width:760px){
   header,main,footer{padding-left:16px;padding-right:16px}
   .grid{columns:2;column-gap:10px}
@@ -252,12 +279,15 @@ footer code{background:#12151b;padding:1px 5px;border-radius:4px;color:#a9b0bb}
   .dlg-body{grid-template-columns:1fr}
   .stat{min-width:88px}
   .tabs{flex-wrap:wrap;width:auto}
+  .tool{grid-template-columns:60px minmax(0,1fr);padding:10px}
+  .tool .thumb{width:60px;height:60px}
+  .tool .tags{grid-column:1 / -1;justify-content:flex-start}
 }
 </style></head><body>
 <header>
-<h1>Biblioteca visual: <b>${stats.total} peças</b>, ${stats.styles + stats.lemo} estilos</h1>
-<p class="lede">Tudo que existe hoje para escolher o visual da série: os <b>${stats.opus} prompts do Opus 5.5</b>, os <b>${stats.lemo} estilos da Lemo-Opuscar</b>, os <b>${stats.styles} estilos do Remotion</b>, os <b>${stats.stickFilms} filmes de boneco palito</b> e os <b>${stats.local} renders locais</b> (${stats.shorts} shorts + ${stats.blender} cenas Blender).</p>
-<p class="note">Quatro prateleiras de origens diferentes, e a página diz qual é qual. As <b>${stats.opus} referências Opus</b> são de terceiros (posts no X) e vieram com o prompt que as gerou. Os <b>${stats.lemo} estilos da Lemo-Opuscar</b> também são de terceiros: uma biblioteca aberta de filmes feitos em código, com 15 famílias e pôster de cada estilo (98 dos 99 — um não tem imagem no repositório) — não renderizamos nenhum deles aqui, mas cada ficha mostra o que o estilo pede e o link do original. Os <b>${stats.styles} estilos do Remotion</b> e os <b>${stats.stickFilms} filmes de boneco palito</b> (narração em PT-BR, som e trilha) são nossos, renderizados por nós. Os <b>${stats.local} renders locais</b> também: ${stats.shorts} shorts finalizados e ${stats.blender} cenas 3D feitas no Blender.</p>
+<h1>Biblioteca visual: <b>${stats.total} peças</b>, ${stats.styles + stats.lemo} estilos e ${stats.skills} skills</h1>
+<p class="lede">Tudo que existe hoje para escolher o visual da série: os <b>${stats.opus} prompts do Opus 5.5</b>, os <b>${stats.lemo} estilos da Lemo-Opuscar</b>, os <b>${stats.styles} estilos do Remotion</b>, os <b>${stats.stickFilms} filmes de boneco palito</b> e os <b>${stats.local} renders locais</b> (${stats.shorts} shorts + ${stats.blender} cenas Blender) e as <b>${stats.skills} skills</b> de produção que já estão na máquina.</p>
+<p class="note">Cinco prateleiras de origens diferentes, e a página diz qual é qual — a última é inventário de ferramentas, não de vídeos: só 3 das <b>${stats.skills} skills</b> têm amostra visual (cartoon 3D, giz de cera e um estilo Remotion); as outras 19 são ficha técnica com formato, som, custo e o que falta para rodar. As <b>${stats.opus} referências Opus</b> são de terceiros (posts no X) e vieram com o prompt que as gerou. Os <b>${stats.lemo} estilos da Lemo-Opuscar</b> também são de terceiros: uma biblioteca aberta de filmes feitos em código, com 15 famílias e pôster de cada estilo (98 dos 99 — um não tem imagem no repositório) — não renderizamos nenhum deles aqui, mas cada ficha mostra o que o estilo pede e o link do original. Os <b>${stats.styles} estilos do Remotion</b> e os <b>${stats.stickFilms} filmes de boneco palito</b> (narração em PT-BR, som e trilha) são nossos, renderizados por nós. Os <b>${stats.local} renders locais</b> também: ${stats.shorts} shorts finalizados e ${stats.blender} cenas 3D feitas no Blender.</p>
 <div class="stats">
   <div class="stat"><b>${stats.total}</b><span>peças na estante</span></div>
   <div class="stat"><b>${stats.opus}</b><span>referências Opus</span></div>
@@ -265,6 +295,7 @@ footer code{background:#12151b;padding:1px 5px;border-radius:4px;color:#a9b0bb}
   <div class="stat"><b>${stats.styles}</b><span>estilos Remotion</span></div>
   <div class="stat"><b>${stats.stickFilms}</b><span>filmes palito</span></div>
   <div class="stat"><b>${stats.local}</b><span>renders locais</span></div>
+  <div class="stat"><b>${stats.skills}</b><span>skills mapeadas</span></div>
 </div>
 </header>
 <div class="bar"><div class="bar-in">
@@ -274,6 +305,7 @@ footer code{background:#12151b;padding:1px 5px;border-radius:4px;color:#a9b0bb}
       <button data-tab="lemo">Lemo-Opuscar · ${stats.lemo}</button>
       <button data-tab="styles">Remotion · ${stats.styles}</button>
       <button data-tab="stick">Boneco palito · ${stats.stickFilms}</button>
+      <button data-tab="skills">Skills · ${stats.skills}</button>
       <button data-tab="local">Renders locais · ${stats.local}</button>
     </div>
     <input id="q" placeholder="buscar por cena, autor, tecnologia, prompt...">
@@ -285,7 +317,7 @@ footer code{background:#12151b;padding:1px 5px;border-radius:4px;color:#a9b0bb}
 <dialog id="dlg"><div class="dlg">
   <div class="dlg-box">
     <div class="dlg-head"><div><h2 id="d-title"></h2><p id="d-sub"></p></div><button id="d-close">fechar</button></div>
-    <div class="dlg-body">
+    <div class="dlg-body" id="d-body">
       <div><video id="d-video" controls playsinline preload="metadata"></video><img id="d-poster" alt=""></div>
       <div>
         <div class="prompt" id="d-prompt"></div>
@@ -296,12 +328,12 @@ footer code{background:#12151b;padding:1px 5px;border-radius:4px;color:#a9b0bb}
 </div></dialog>
 <footer>
 <p>Clique em qualquer cartão para ver o vídeo grande, o prompt inteiro e o link da fonte. Os filtros de categoria e técnica valem como busca: dá para combinar, por exemplo, <b>Movimento</b> + <b>Shader</b> + "produto".</p>
-<p>Atalhos: <code>index.html#opus</code>, <code>index.html#lemo</code>, <code>index.html#styles</code>, <code>index.html#stick</code>, <code>index.html#local</code> abrem direto cada aba, e <code>index.html#card=slug</code> abre um cartão (bom para mandar uma referência específica para alguém).</p>
-<p>Gerado por <code>node build.mjs</code> a partir de <code>opus5-reference/videos.json</code>, <code>lemo-catalog.json</code> (clone da Lemo-Opuscar), <code>skills/animation-styles/src/catalog.ts</code>, <code>stick.json</code> e <code>local.json</code>. Previews: <code>opus-fetch.mjs</code>, <code>opus-posters.mjs</code>, <code>local-fetch.mjs</code> (6 s, 404 px, sem áudio) e <code>stick-build.mjs</code> (6 s, 480 px, sem áudio; o filme inteiro fica em <code>media/stick/full/</code>, com som).</p>
+<p>Atalhos: <code>index.html#opus</code>, <code>index.html#lemo</code>, <code>index.html#styles</code>, <code>index.html#stick</code>, <code>index.html#skills</code>, <code>index.html#local</code> abrem direto cada aba, e <code>index.html#card=slug</code> abre um cartão (bom para mandar uma referência específica para alguém).</p>
+<p>Gerado por <code>node build.mjs</code> a partir de <code>opus5-reference/videos.json</code>, <code>lemo-catalog.json</code> (clone da Lemo-Opuscar), <code>skills/animation-styles/src/catalog.ts</code>, <code>stick.json</code>, <code>skills.json</code> e <code>local.json</code>. Amostras da aba Skills: <code>skills-build.mjs</code>. Previews: <code>opus-fetch.mjs</code>, <code>opus-posters.mjs</code>, <code>local-fetch.mjs</code> (6 s, 404 px, sem áudio) e <code>stick-build.mjs</code> (6 s, 480 px, sem áudio; o filme inteiro fica em <code>media/stick/full/</code>, com som).</p>
 <p>Abra por duplo clique neste <code>index.html</code>. Se o navegador reclamar do <code>file://</code>, sirva a pasta: <code>npx serve .</code></p>
 </footer>
 <script>
-const DATA = ${JSON.stringify({ opus, lemo, styles, stick, local })};
+const DATA = ${JSON.stringify({ opus, lemo, styles, stick, skills, local })};
 const CAT_PT = ${JSON.stringify(CAT_PT)};
 const TECH_PT = ${JSON.stringify(TECH_PT)};
 </script>
@@ -309,4 +341,4 @@ const TECH_PT = ${JSON.stringify(TECH_PT)};
 </body></html>`;
 
 fs.writeFileSync(path.join(HERE, "index.html"), html, "utf8");
-console.log("index.html: total=" + stats.total + " | opus=" + stats.opus + " (video " + stats.opusVideo + ") | lemo=" + stats.lemo + " (poster " + stats.lemoPosters + ") | styles=" + stats.styles + " | stick=" + stats.stick + " (filmes " + stats.stickFilms + ") | local=" + stats.local + " | " + Math.round(html.length / 1024) + " KB");
+console.log("index.html: skills=" + stats.skills + " (amostra " + stats.skillsSample + ") | total=" + stats.total + " | opus=" + stats.opus + " (video " + stats.opusVideo + ") | lemo=" + stats.lemo + " (poster " + stats.lemoPosters + ") | styles=" + stats.styles + " | stick=" + stats.stick + " (filmes " + stats.stickFilms + ") | local=" + stats.local + " | " + Math.round(html.length / 1024) + " KB");

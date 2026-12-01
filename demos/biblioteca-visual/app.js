@@ -6,7 +6,7 @@ const countEl = $("#count");
 const qEl = $("#q");
 const dlg = $("#dlg");
 
-const state = { tab: "opus", q: "", cat: null, tech: null, family: null, kind: null, lcat: null };
+const state = { tab: "opus", q: "", cat: null, tech: null, family: null, kind: null, lcat: null, skillRole: null };
 
 const SECTIONS = {
   opus: {
@@ -32,6 +32,12 @@ const SECTIONS = {
     title: (s) => s.title,
     sub: (s) => (s.kind === "film" ? "filme" : s.kind === "look" ? "estilos" : s.kind === "scene" ? "cenário" : "personagem") + (s.dur ? " - " + s.dur + " s" : ""),
     badge: (s) => (s.kind === "film" ? "palito" : s.kind === "look" ? "4 looks" : "kit"),
+  },
+  skills: {
+    items: () => DATA.skills,
+    title: (s) => s.makes,
+    sub: (s) => s.name + "  -  " + s.rolePt,
+    badge: (s) => s.format,
   },
   local: {
     items: () => DATA.local,
@@ -59,8 +65,9 @@ function matches(o) {
   if (state.tab === "stick" && state.kind && o.kind !== state.kind) return false;
   if (state.tab === "styles" && state.family && o.family !== state.family) return false;
   if (state.tab === "local" && state.kind && o.kind !== state.kind) return false;
+  if (state.tab === "skills" && state.skillRole && o.role !== state.skillRole) return false;
   if (!q) return true;
-  const hay = [o.slug, o.author, o.cat, o.catPt, o.cn, o.name, o.family, o.look, o.prompt, o.title, o.date, o.folder, o.film, o.line, o.note, (o.uses || []).join(" "), (o.lines || []).join(" "), (o.techs || []).join(" ")]
+  const hay = [o.slug, o.author, o.cat, o.catPt, o.cn, o.name, o.family, o.look, o.prompt, o.title, o.date, o.folder, o.film, o.line, o.note, o.makes, o.detail, o.engine, o.rolePt, o.cost, o.needs, o.body, (o.uses || []).join(" "), (o.lines || []).join(" "), (o.techs || []).join(" ")]
     .filter(Boolean).join(" ").toLowerCase();
   return hay.includes(q);
 }
@@ -122,6 +129,16 @@ function renderChips() {
       if (!n) continue;
       chipsBox.appendChild(chip(label, n, state.kind === k, () => {
         state.kind = state.kind === k ? null : k; render();
+      }));
+    }
+  } else if (state.tab === "skills") {
+    const roles = [["identidade", "Identidade visual"], ["canal", "Canal narrado"], ["montagem", "Montagem"], ["gerador", "Gera com IA"], ["fora", "Fora do escopo"]];
+    chipsBox.appendChild(chip("Todas", items.length, !state.skillRole, () => { state.skillRole = null; render(); }));
+    for (const [k, label] of roles) {
+      const n = items.filter((o) => o.role === k).length;
+      if (!n) continue;
+      chipsBox.appendChild(chip(label, n, state.skillRole === k, () => {
+        state.skillRole = state.skillRole === k ? null : k; render();
       }));
     }
   } else if (state.tab === "styles") {
@@ -217,6 +234,56 @@ function makeCard(it, sec) {
   return card;
 }
 
+function makeTool(it, sec) {
+  const row = document.createElement("div");
+  row.className = "tool";
+  row.tabIndex = 0;
+
+  const thumb = document.createElement("div");
+  thumb.className = "thumb";
+  if (it.poster) {
+    const img = document.createElement("img");
+    img.src = encodeURI(it.poster);
+    img.alt = "";
+    img.loading = "lazy";
+    thumb.appendChild(img);
+  } else {
+    const span = document.createElement("span");
+    span.textContent = it.engine;
+    thumb.appendChild(span);
+  }
+
+  const txt = document.createElement("div");
+  txt.className = "txt";
+  const h3 = document.createElement("h3");
+  h3.textContent = it.makes;
+  const p = document.createElement("p");
+  const name = document.createElement("b");
+  name.textContent = it.name;
+  p.appendChild(name);
+  p.appendChild(document.createTextNode(" · " + it.detail));
+  txt.appendChild(h3);
+  txt.appendChild(p);
+
+  const tags = document.createElement("div");
+  tags.className = "tags";
+  for (const [t, cls] of [[it.format, ""], [it.sound, ""], [it.cost, it.cost.indexOf("paga") >= 0 ? "cost" : ""], [it.rolePt, it.role === "identidade" ? "hot" : ""]]) {
+    const i = document.createElement("i");
+    i.textContent = t;
+    if (cls) i.className = cls;
+    tags.appendChild(i);
+  }
+
+  row.appendChild(thumb);
+  row.appendChild(txt);
+  row.appendChild(tags);
+
+  const open = () => openDialog(it, sec);
+  row.addEventListener("click", open);
+  row.addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  return row;
+}
+
 function render() {
   const sec = SECTIONS[state.tab];
   const all = sec.items();
@@ -224,13 +291,13 @@ function render() {
 
   for (const b of document.querySelectorAll("#tabs button")) b.classList.toggle("on", b.dataset.tab === state.tab);
   document.body.dataset.tab = state.tab;
-  grid.className = state.tab === "styles" ? "grid art" : (state.tab === "lemo" || state.tab === "stick") ? "grid wide" : "grid";
+  grid.className = state.tab === "skills" ? "tools" : state.tab === "styles" ? "grid art" : (state.tab === "lemo" || state.tab === "stick") ? "grid wide" : "grid";
   renderChips();
 
   countEl.textContent = shown.length + " de " + all.length;
   grid.textContent = "";
   const frag = document.createDocumentFragment();
-  for (const it of shown) frag.appendChild(makeCard(it, sec));
+  for (const it of shown) frag.appendChild(state.tab === "skills" ? makeTool(it, sec) : makeCard(it, sec));
   if (!shown.length) {
     const empty = document.createElement("p");
     empty.style.color = "#8a929e";
@@ -291,6 +358,7 @@ function openDialog(it, sec) {
   if (it.family) sub.push(it.family);
   if (it.date) sub.push(it.date);
   if (it.techs && it.techs.length) sub.push(it.techs.map((t) => TECH_PT[t] || t).join(" / "));
+  if (it.role && it.engine) { sub.push(it.name + " · " + it.engine); sub.push(it.rolePt); sub.push(it.format); sub.push(it.cost); }
   $("#d-sub").textContent = sub.join("  -  ");
 
   const v = $("#d-video");
@@ -314,7 +382,8 @@ function openDialog(it, sec) {
     }
   }
 
-  const body = it.prompt || it.look || cardText(it) || "Sem descrição registrada para este item.";
+  $("#d-body").classList.toggle("nomedia", !src && !it.poster);
+  const body = it.prompt || it.look || (it.body ? it.body + "\n\nPrecisa: " + it.needs + "\nOnde: " + it.path : "") || cardText(it) || "Sem descrição registrada para este item.";
   $("#d-prompt").textContent = body;
 
   const acts = $("#d-actions");
@@ -328,7 +397,7 @@ function openDialog(it, sec) {
     });
     acts.appendChild(copy);
   }
-  const links = [["post no X", it.post], ["abrir no Skillry", it.skillry], ["estilo no GitHub", it.cat && !it.prompt ? "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/" + it.slug : ""]];
+  const links = [["post no X", it.post], ["abrir no Skillry", it.skillry], ["abrir SKILL.md", it.mdUrl], ["estilo no GitHub", it.cat && !it.prompt ? "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/" + it.slug : ""]];
   for (const pair of links) {
     if (!pair[1]) continue;
     const a = document.createElement("a");
@@ -353,7 +422,7 @@ dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 for (const b of document.querySelectorAll("#tabs button")) {
   b.addEventListener("click", () => {
     state.tab = b.dataset.tab;
-    state.cat = null; state.tech = null; state.family = null; state.kind = null; state.lcat = null;
+    state.cat = null; state.tech = null; state.family = null; state.kind = null; state.lcat = null; state.skillRole = null;
     render();
   });
 }
