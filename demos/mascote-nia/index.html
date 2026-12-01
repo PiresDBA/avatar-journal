@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIA — a cadela-núcleo</title>
+<style>
+:root{--navy:#101b30;--navy2:#1b2a45;--ink:#070d18;--mint:#5af2b4;--mintdim:#1e6b52;--cream:#efe3cb;--coral:#ff6b5a;--line:#24344f}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif}
+.sheet{background:radial-gradient(1200px 600px at 15% -10%,#16294a 0%,#0a1322 55%,#070d18 100%);background-color:#070d18;color:#e8eef8;border-radius:18px;padding:34px 38px 30px;max-width:1180px;margin:0 auto}
+.top{display:flex;gap:26px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.lock{display:flex;align-items:center;gap:18px}
+.mark{font-weight:900;letter-spacing:-.06em;font-size:86px;line-height:.85;color:#fff}
+.tag{font-size:15px;color:var(--mint);letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.sub{max-width:620px;color:#a9b8cd;font-size:15px;line-height:1.55;margin:10px 0 0}
+.sub b{color:#fff}
+.badge{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:12px;color:#9fb0c7;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#7f93ad;margin:34px 0 14px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cell{background:#0c1626;border:1px solid #1c2b43;border-radius:14px;padding:8px 8px 0;overflow:hidden}
+.cell svg{display:block;width:100%;height:auto}
+.cell .cap{padding:10px 8px 12px;font-size:13px;color:#c9d6e7;border-top:1px solid #17243a;margin-top:4px}
+.cell .cap b{display:block;color:#fff;font-size:13px;margin-bottom:2px}
+.cell .cap span{color:#8ea1ba;font-size:12px}
+.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:22px}
+ul{margin:0;padding-left:18px;color:#c2d0e2;font-size:14px;line-height:1.75}
+ul li b{color:#fff}
+.pal{display:flex;gap:10px;flex-wrap:wrap}
+.sw{width:104px;border-radius:10px;overflow:hidden;border:1px solid #1c2b43}
+.sw i{display:block;height:44px}
+.sw span{display:block;font-size:11px;padding:6px 8px;color:#9fb0c7;font-family:ui-monospace,monospace}
+.never{background:#141019;border:1px solid #3a2434;border-radius:14px;padding:14px 18px;color:#e9c9c0;font-size:13.5px;line-height:1.7}
+.never b{color:#ff8a7a}
+.foot{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #1c2b43;margin-top:30px;padding-top:16px;color:#7f93ad;font-size:12.5px;flex-wrap:wrap}
+.foot b{color:#dbe6f5}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.mark{font-size:64px}.sheet{padding:22px}}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="top">
+    <div class="lock">
+      <div id="hero" style="width:132px"></div>
+      <div>
+        <div class="mark">NIA</div>
+        <div class="tag">a cadela-núcleo</div>
+      </div>
+    </div>
+    <div class="badge">Núcleo de Inteligência Artificial</div>
+  </div>
+  <p class="sub"><b>NIA</b> é a sigla do canal e o nome do bicho: <b>N</b>úcleo de <b>I</b>nteligência <b>A</b>rtificial. Três letras, uma sílaba, e um cachorro-robô que mora na mesa do estúdio, quer aparecer e vive com a bateria no vermelho.</p>
+
+  <h2>Folha de modelo</h2>
+  <div class="grid" id="poses"></div>
+
+  <h2>Paleta</h2>
+  <div class="pal">
+    <div class="sw"><i style="background:#101b30"></i><span>#101B30 corpo</span></div>
+    <div class="sw"><i style="background:#1b2a45"></i><span>#1B2A45 chapa</span></div>
+    <div class="sw"><i style="background:#5af2b4"></i><span>#5AF2B4 olhos</span></div>
+    <div class="sw"><i style="background:#efe3cb"></i><span>#EFE3CB focinho</span></div>
+    <div class="sw"><i style="background:#ff6b5a"></i><span>#FF6B5A antena</span></div>
+    <div class="sw"><i style="background:#070d18"></i><span>#070D18 contorno</span></div>
+  </div>
+
+  <h2>Quem ela é</h2>
+  <div class="cols">
+    <ul>
+      <li><b>É um bicho de estimação, não uma assistente.</b> Ela não ajuda: ela atrapalha com boa intenção.</li>
+      <li><b>Quer ser filmada.</b> Em toda cena ela procura a câmera. Se não tem câmera, ela acha que tem.</li>
+      <li><b>Vicia em bateria.</b> O nível no peito cai a cada episódio. É o relógio da história.</li>
+      <li><b>Não fala.</b> Bipa, grunhe e faz servo. A narração é do narrador; a piada é do corpo dela.</li>
+      <li><b>Nunca perde o orgulho.</b> Mesmo esmagada, ela levanta o queixo antes de desmaiar.</li>
+      <li><b>Medo de aspirador.</b> Arma secreta de qualquer episódio.</li>
+    </ul>
+    <div>
+      <div class="never"><b>Nunca:</b> falar frase, explicar tecnologia, usar roupa humana, ser fofa sem defeito, voar sem motivo. <br><br><b>Sempre:</b> antecipação de 3 frames, squash de 20%, pausa de 4 frames na piada, um som por ação, e um bip de assinatura no fim.</div>
+      <div style="margin-top:14px;color:#a9b8cd;font-size:13.5px;line-height:1.7"><b style="color:#fff">Som da NIA:</b> três bips (mi-lá-sol), servo curto quando anda, estalo de plug na cauda, e um apito descendente quando a bateria chega a 1 barra.</div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Próximo passo: <b>teste de 8 s</b> do plano 1 do Episódio 01 — o botão de like cai, ela é esmagada, o loop fecha.</span><span>NÚCLEO · 2026</span></div>
+</div>
+<script>
+function eyes(kind){
+  var c = 'fill="#5af2b4"', s = 'stroke="#5af2b4" stroke-width="7" stroke-linecap="round" fill="none"';
+  if(kind==="happy") return `<path d="M80 84 q10 -16 20 0" ${s}/><path d="M126 82 q10 -16 20 0" ${s}/>`;
+  if(kind==="sus") return `<rect x="82" y="64" width="18" height="24" rx="9" ${c}/><rect x="128" y="74" width="18" height="8" rx="4" ${c}/>`;
+  if(kind==="scared") return `<path d="M96 66 L80 78 L96 90" ${s}/><path d="M132 66 L148 78 L132 90" ${s}/>`;
+  if(kind==="dead") return `<path d="M84 68 L98 86 M98 68 L84 86" ${s}/><path d="M130 68 L144 86 M144 68 L130 86" ${s}/>`;
+  if(kind==="low") return `<path d="M82 82 h18" ${s}/><path d="M128 80 h18" ${s}/>`;
+  return `<rect x="82" y="66" width="18" height="24" rx="9" ${c}/><rect x="128" y="63" width="18" height="26" rx="9" ${c}/>`;
+}
+function batteries(n){
+  var out = "";
+  for(var i=0;i<3;i++){ var on = i < n; out += `<rect x="${99+i*15}" y="180" width="11" height="18" rx="3" fill="${on?"#5af2b4":"#22344e"}"/>`; }
+  return out;
+}
+function brows(kind){
+  if(kind!=="sus"&&kind!=="scared") return "";
+  var s = 'stroke="#5af2b4" stroke-width="3" stroke-linecap="round" opacity=".8"';
+  if(kind==="scared") return `<path d="M84 58 L100 62" ${s}/><path d="M144 58 L128 62" ${s}/>`;
+  if(kind==="happy") return `<path d="M84 56 L100 53" ${s}/><path d="M128 53 L144 56" ${s}/>`;
+  if(kind==="sus") return `<path d="M86 57 L100 61" ${s}/><path d="M130 51 L143 51" ${s}/>`;
+  return `<path d="M84 57 L100 55" ${s}/><path d="M128 54 L144 56" ${s}/>`;
+}
+function dog(o){
+  o = o || {};
+  var bat = o.battery==null?3:o.battery;
+  var jaw = o.mouth==="tongue"
+    ? `<path d="M104 152 q16 24 32 0 z" fill="#ff8d9a"/><path d="M101 151 l6 9 0 -9 z" fill="#efe3cb"/><path d="M139 151 l-6 9 0 -9 z" fill="#efe3cb"/>`
+    : `<rect x="102" y="150" width="36" height="5" rx="2.5" fill="#0b1424"/>`;
+  var tail = o.tail==="flat"
+    ? `<path d="M176 212 C206 216 216 236 222 248" stroke="#101b30" stroke-width="11" fill="none" stroke-linecap="round"/><rect x="216" y="244" width="17" height="12" rx="3" fill="#c9d6e7"/><rect x="228" y="247" width="6" height="5" rx="1" fill="#7f93ad"/>`
+    : `<path d="M176 198 C206 196 216 174 210 156" stroke="#070d18" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M176 198 C206 196 216 174 210 156" stroke="#2c405f" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="200" y="140" width="19" height="15" rx="4" fill="#c9d6e7" stroke="#070d18" stroke-width="3" transform="rotate(14 209 147)"/><rect x="204" y="133" width="5" height="7" rx="1.5" fill="#7f93ad" transform="rotate(14 206 136)"/><rect x="214" y="133" width="5" height="7" rx="1.5" fill="#7f93ad" transform="rotate(14 216 136)"/>`
+      + (o.spark?`<path d="M214 120 l4 -12 M224 124 l10 -8 M221 134 l14 0" stroke="#ffd166" stroke-width="4" stroke-linecap="round" fill="none"/>`:"");
+  var legs = o.legs==="run"
+    ? `<rect x="66" y="204" width="30" height="46" rx="14" fill="#101b30" transform="rotate(-26 81 227)"/><rect x="146" y="204" width="30" height="46" rx="14" fill="#101b30" transform="rotate(24 161 227)"/><rect x="58" y="234" width="36" height="13" rx="6.5" fill="#efe3cb" transform="rotate(-26 76 240)"/><rect x="148" y="234" width="36" height="13" rx="6.5" fill="#efe3cb" transform="rotate(24 166 240)"/>`
+    : `<rect x="72" y="206" width="30" height="46" rx="14" fill="#101b30"/><rect x="138" y="206" width="30" height="46" rx="14" fill="#101b30"/><rect x="68" y="236" width="38" height="14" rx="7" fill="#efe3cb"/><rect x="134" y="236" width="38" height="14" rx="7" fill="#efe3cb"/>`;
+  var earL = `<path d="M50 54 C30 58 18 86 26 108 C31 122 44 121 48 109 C51 96 52 72 54 62 Z" fill="#1b2a45" stroke="#070d18" stroke-width="6" stroke-linejoin="round"/><path d="M44 68 C34 76 30 94 34 106" stroke="#2c405f" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="38" cy="84" r="3" fill="#5af2b4" opacity=".55"/>`;
+  var earR = o.ear==="down"
+    ? `<path d="M190 56 C212 62 220 92 210 114 C204 127 192 124 189 112 C186 96 188 70 190 60 Z" fill="#1b2a45" stroke="#070d18" stroke-width="6" stroke-linejoin="round"/><path d="M196 74 C204 86 204 102 200 110" stroke="#2c405f" stroke-width="6" fill="none" stroke-linecap="round"/>`
+    : `<path d="M190 56 C210 62 214 84 206 96 C200 106 190 101 189 90 Z" fill="#1b2a45" stroke="#070d18" stroke-width="6" stroke-linejoin="round"/>`;
+  var shake = o.shake ? `<path d="M26 96 l-12 -8 M24 116 l-14 0 M28 136 l-12 8" stroke="#5af2b4" stroke-width="4" stroke-linecap="round" opacity=".7"/><path d="M214 96 l12 -8 M216 116 l14 0 M212 136 l12 8" stroke="#5af2b4" stroke-width="4" stroke-linecap="round" opacity=".7"/>` : "";
+  var speed = o.legs==="run" ? `<path d="M30 186 h46 M20 206 h52 M36 226 h42" stroke="#5af2b4" stroke-width="5" stroke-linecap="round" opacity=".35"/>` : "";
+  var stars = o.stars ? `<path d="M38 58 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z" fill="#ffd166"/><path d="M206 42 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 z" fill="#ffd166"/>` : "";
+  return `<svg viewBox="0 0 240 292" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="120" cy="264" rx="78" ry="11" fill="#000" opacity=".35"/>
+    ${speed}${shake}
+    <g transform="${o.tf||""}">
+      ${tail}
+      <rect x="98" y="128" width="44" height="40" fill="#101b30"/>
+      <rect x="58" y="160" width="124" height="66" rx="33" fill="#101b30" stroke="#070d18" stroke-width="6"/>
+      <rect x="92" y="172" width="56" height="42" rx="12" fill="#0b1626" stroke="#22344e" stroke-width="2"/>
+      ${batteries(bat)}
+      <g fill="#efe3cb"><circle cx="64" cy="197" r="5"/><circle cx="64" cy="207" r="5"/><circle cx="84" cy="197" r="5"/><circle cx="84" cy="207" r="5"/><rect x="64" y="197" width="20" height="10"/></g>
+      ${legs}
+      ${earL}${earR}
+      <rect x="38" y="26" width="164" height="116" rx="46" fill="#101b30" stroke="#070d18" stroke-width="6"/>
+      <path d="M64 48 C74 34 96 28 112 28" stroke="#22344e" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <rect x="120" y="26" width="0" height="0"/>
+      <path d="M120 28 L120 10" stroke="#101b30" stroke-width="8" stroke-linecap="round"/><circle cx="120" cy="8" r="7" fill="#ff6b5a"/>
+      <rect x="56" y="44" width="128" height="64" rx="18" fill="#061310" stroke="#0a2a22" stroke-width="3"/>
+      <rect x="60" y="48" width="120" height="7" rx="3.5" fill="#0f4034" opacity=".9"/>
+      ${eyes(o.eyes||"normal")}${brows(o.eyes||"normal")}
+      <rect x="82" y="116" width="76" height="48" rx="22" fill="#efe3cb" stroke="#070d18" stroke-width="5"/>
+      <rect x="108" y="126" width="24" height="13" rx="6" fill="#101b30"/>
+      ${jaw}
+      <circle cx="86" cy="140" r="3.5" fill="#c9bda3"/><circle cx="154" cy="140" r="3.5" fill="#c9bda3"/>
+    </g>
+    ${stars}
+  </svg>`;
+}
+var poses = [
+ {h:"Padrão", d:"Senta, inclina a cabeça e bipa para a câmera.", o:{}},
+ {h:"Zoomies", d:"Corre de lado; as patas dianteiras somem no smear.", o:{legs:"run", ear:"down", tf:"rotate(-7 120 200)", spark:true}},
+ {h:"Esmagada", d:"O botão de like cai. Ela vira um selo de 4 cm.", o:{eyes:"dead", tf:"translate(0,140) scale(1.16,0.42)", stars:true, battery:2}},
+ {h:"Orgulho", d:"Peito estufado, queixo no alto, bateria cheia por 3 segundos.", o:{eyes:"happy", mouth:"tongue", tf:"translate(0,-6) rotate(-3 120 150)"}},
+ {h:"Pânico", d:"Aspirador ligado. Olhos em > <, orelha no chão.", o:{eyes:"scared", ear:"down", shake:true, battery:2}},
+ {h:"1 barra", d:"Bateria no fim: olhar baixo, cauda no chão, sem drama.", o:{eyes:"low", tail:"flat", battery:1, tf:"translate(0,8)"}}
+];
+var host = document.getElementById("poses");
+poses.forEach(function(p){
+  var d = document.createElement("div"); d.className = "cell";
+  d.innerHTML = dog(p.o) + "<div class=\"cap\"><b>" + p.h + "</b><span>" + p.d + "</span></div>";
+  host.appendChild(d);
+});
+var hero = document.getElementById("hero"); hero.innerHTML = dog({eyes:"happy", mouth:"tongue"});
+</script>
+</body>
+</html>
