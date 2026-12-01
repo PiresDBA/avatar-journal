@@ -6,7 +6,7 @@ const countEl = $("#count");
 const qEl = $("#q");
 const dlg = $("#dlg");
 
-const state = { tab: "opus", q: "", cat: null, tech: null, family: null, kind: null };
+const state = { tab: "opus", q: "", cat: null, tech: null, family: null, kind: null, lcat: null };
 
 const SECTIONS = {
   opus: {
@@ -15,11 +15,23 @@ const SECTIONS = {
     sub: (o) => "@" + o.author + " - " + (CAT_PT[o.cat] || o.cat),
     badge: (o) => o.techs.map((t) => TECH_PT[t] || t).join(" / "),
   },
+  lemo: {
+    items: () => DATA.lemo,
+    title: (l) => l.name,
+    sub: (l) => l.catPt + " - #" + l.num,
+    badge: (l) => l.dur + " s",
+  },
   styles: {
     items: () => DATA.styles,
     title: (s) => s.name,
     sub: (s) => s.family,
     badge: (s) => "#" + s.nn,
+  },
+  stick: {
+    items: () => DATA.stick,
+    title: (s) => s.title,
+    sub: (s) => (s.kind === "film" ? "filme" : s.kind === "look" ? "estilos" : s.kind === "scene" ? "cenário" : "personagem") + (s.dur ? " - " + s.dur + " s" : ""),
+    badge: (s) => (s.kind === "film" ? "palito" : s.kind === "look" ? "4 looks" : "kit"),
   },
   local: {
     items: () => DATA.local,
@@ -43,10 +55,12 @@ function matches(o) {
     if (state.cat && o.cat !== state.cat) return false;
     if (state.tech && !o.techs.includes(state.tech)) return false;
   }
+  if (state.tab === "lemo" && state.lcat && o.cat !== state.lcat) return false;
+  if (state.tab === "stick" && state.kind && o.kind !== state.kind) return false;
   if (state.tab === "styles" && state.family && o.family !== state.family) return false;
   if (state.tab === "local" && state.kind && o.kind !== state.kind) return false;
   if (!q) return true;
-  const hay = [o.slug, o.author, o.cat, o.name, o.family, o.look, o.prompt, o.title, o.date, o.folder, (o.techs || []).join(" ")]
+  const hay = [o.slug, o.author, o.cat, o.catPt, o.cn, o.name, o.family, o.look, o.prompt, o.title, o.date, o.folder, o.film, o.line, o.note, (o.uses || []).join(" "), (o.lines || []).join(" "), (o.techs || []).join(" ")]
     .filter(Boolean).join(" ").toLowerCase();
   return hay.includes(q);
 }
@@ -90,6 +104,24 @@ function renderChips() {
     for (const [t, n] of [...techs].sort((a, b) => b[1] - a[1])) {
       chipsBox.appendChild(chip(TECH_PT[t] || t, n, state.tech === t, () => {
         state.tech = state.tech === t ? null : t; render();
+      }));
+    }
+  } else if (state.tab === "lemo") {
+    const cats = countBy(items, (l) => l.catPt);
+    chipsBox.appendChild(chip("Todas", items.length, !state.lcat, () => { state.lcat = null; render(); }));
+    for (const [c, n] of [...cats].sort((a, b) => b[1] - a[1])) {
+      chipsBox.appendChild(chip(c, n, state.lcat === c, () => {
+        state.lcat = state.lcat === c ? null : c; render();
+      }));
+    }
+  } else if (state.tab === "stick") {
+    const ks = [["film", "Filmes prontos"], ["look", "Estilos do motor"], ["scene", "Cenas"], ["char", "Personagens"]];
+    chipsBox.appendChild(chip("Todos", items.length, !state.kind, () => { state.kind = null; render(); }));
+    for (const [k, label] of ks) {
+      const n = items.filter((o) => o.kind === k).length;
+      if (!n) continue;
+      chipsBox.appendChild(chip(label, n, state.kind === k, () => {
+        state.kind = state.kind === k ? null : k; render();
       }));
     }
   } else if (state.tab === "styles") {
@@ -192,6 +224,7 @@ function render() {
 
   for (const b of document.querySelectorAll("#tabs button")) b.classList.toggle("on", b.dataset.tab === state.tab);
   document.body.dataset.tab = state.tab;
+  grid.className = state.tab === "styles" ? "grid art" : (state.tab === "lemo" || state.tab === "stick") ? "grid wide" : "grid";
   renderChips();
 
   countEl.textContent = shown.length + " de " + all.length;
@@ -230,40 +263,72 @@ addEventListener("scroll", schedule, { passive: true });
 addEventListener("resize", schedule);
 document.addEventListener("visibilitychange", schedule);
 
+function cardText(it) {
+  const out = [];
+  if (it.note) out.push(it.note);
+  if (it.line) out.push("Logline (original): " + it.line);
+  if (it.film) out.push("Filme de demonstração: " + it.film + (it.dur ? " (" + it.dur + " s)" : ""));
+  if (it.uses && it.uses.length) out.push("Usos: " + it.uses.join(", "));
+  if (it.cn) out.push("Nome em chinês: " + it.cn);
+  if (it.lines && it.lines.length) out.push("Narração:\n" + it.lines.map((l, i) => (i + 1) + ". " + l).join("\n"));
+  if (it.slug && it.cat && !it.note) out.push("Estilo #" + it.num + " da biblioteca Lemo-Opuscar.");
+  return out.join("\n\n");
+}
+
 function openDialog(it, sec) {
   $("#d-title").textContent = sec.title(it);
   const sub = [];
   if (it.author) sub.push("@" + it.author);
-  if (it.cat) sub.push(CAT_PT[it.cat] || it.cat);
+  if (it.catPt) sub.push(it.catPt);
+  else if (it.cat) sub.push(CAT_PT[it.cat] || it.cat);
+  if (it.num) sub.push("#" + it.num + " da Lemo-Opuscar");
+  if (it.kind === "film") sub.push("filme de boneco palito");
+  if (it.kind === "look") sub.push("estilos que o motor desenha");
+  if (it.kind === "scene") sub.push("cenário pintado + palito 2D");
+  if (it.kind === "char") sub.push("personagem do kit");
+  if (it.dur && it.kind !== "look") sub.push(it.dur + " s");
+  if (it.kind === "film") sub.push("1920x1080 com som");
   if (it.family) sub.push(it.family);
   if (it.date) sub.push(it.date);
   if (it.techs && it.techs.length) sub.push(it.techs.map((t) => TECH_PT[t] || t).join(" / "));
   $("#d-sub").textContent = sub.join("  -  ");
 
   const v = $("#d-video");
-  if (it.video) {
-    v.src = encodeURI(it.video);
+  const poster = $("#d-poster");
+  const src = it.full || it.video;
+  if (src) {
+    if (it.poster) v.poster = encodeURI(it.poster);
+    v.src = encodeURI(src);
     v.style.display = "block";
+    poster.style.display = "none";
     v.play().catch(() => {});
   } else {
     v.removeAttribute("src");
     v.style.display = "none";
+    if (it.poster) {
+      poster.src = encodeURI(it.poster);
+      poster.style.display = "block";
+    } else {
+      poster.removeAttribute("src");
+      poster.style.display = "none";
+    }
   }
 
-  $("#d-prompt").textContent = it.prompt || it.look || "Sem prompt registrado para este item.";
+  const body = it.prompt || it.look || cardText(it) || "Sem descrição registrada para este item.";
+  $("#d-prompt").textContent = body;
 
   const acts = $("#d-actions");
   acts.textContent = "";
-  if (it.prompt) {
+  if (body) {
     const copy = document.createElement("button");
-    copy.textContent = "copiar prompt";
+    copy.textContent = it.prompt ? "copiar prompt" : "copiar ficha";
     copy.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(it.prompt); copy.textContent = "copiado"; }
+      try { await navigator.clipboard.writeText(body); copy.textContent = "copiado"; }
       catch (e) { copy.textContent = "selecione e copie"; }
     });
     acts.appendChild(copy);
   }
-  const links = [["post no X", it.post], ["abrir no Skillry", it.skillry]];
+  const links = [["post no X", it.post], ["abrir no Skillry", it.skillry], ["estilo no GitHub", it.cat && !it.prompt ? "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/" + it.slug : ""]];
   for (const pair of links) {
     if (!pair[1]) continue;
     const a = document.createElement("a");
@@ -288,7 +353,7 @@ dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 for (const b of document.querySelectorAll("#tabs button")) {
   b.addEventListener("click", () => {
     state.tab = b.dataset.tab;
-    state.cat = null; state.tech = null; state.family = null; state.kind = null;
+    state.cat = null; state.tech = null; state.family = null; state.kind = null; state.lcat = null;
     render();
   });
 }
@@ -309,7 +374,16 @@ render();
 
 const wantCard = hashParams.get("card") || params.get("card");
 if (wantCard) {
-  const sec = SECTIONS[state.tab];
-  const it = sec.items().find((o) => o.slug === wantCard || o.id === wantCard);
-  if (it) openDialog(it, sec);
+  const explicit = hashParams.get("tab") || params.get("tab");
+  const order = explicit ? [state.tab] : [];
+  for (const k of Object.keys(SECTIONS)) if (order.indexOf(k) < 0) order.push(k);
+  for (const k of order) {
+    const sec = SECTIONS[k];
+    if (!sec) continue;
+    const it = sec.items().find((o) => o.slug === wantCard || o.id === wantCard);
+    if (!it) continue;
+    if (state.tab !== k) { state.tab = k; render(); }
+    openDialog(it, sec);
+    break;
+  }
 }

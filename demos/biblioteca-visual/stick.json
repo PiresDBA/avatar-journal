@@ -1,0 +1,121 @@
+[
+ {
+  "slug": "casa-bagunca",
+  "id": "stick-casa-bagunca",
+  "kind": "film",
+  "title": "Bagunça na Sala",
+  "note": "Dois cachorros contra a casa: a Frida derruba tudo, a Luna acha o saco de ração. 5 falas em PT-BR, 30 s.",
+  "dur": 30,
+  "voice": "pt-BR-Thalita",
+  "lines": [
+   "Todo dia é a mesma história: a Luna e a Frida contra a casa.",
+   "A Frida corre pela sala como um foguete laranja e derruba tudo.",
+   "A Luna, mais esperta, acha o saco de ração e faz a maior festa.",
+   "Depois da bagunça, as duas sentam e fingem que não foi nada.",
+   "Quem fez isso? Ninguém. Nunca é ninguém."
+  ],
+  "video": "media/stick/casa-bagunca.mp4",
+  "full": "media/stick/full/casa-bagunca.mp4",
+  "poster": "media/stick/posters/casa-bagunca.jpg",
+  "w": 480,
+  "h": 270
+ },
+ {
+  "slug": "frida-dog",
+  "id": "stick-frida-dog",
+  "kind": "film",
+  "title": "Frida Dog",
+  "note": "Apresentação de personagem em 7 s: a Frida se apresenta em uma frase, com fanfarra. Serve como cartão de visita.",
+  "dur": 7,
+  "voice": "pf_dora",
+  "lines": [
+   "Oi! Eu sou a Frida, uma cachorrinha muito curiosa e brincalhona."
+  ],
+  "video": "media/stick/frida-dog.mp4",
+  "full": "media/stick/full/frida-dog.mp4",
+  "poster": "media/stick/posters/frida-dog.jpg",
+  "w": 480,
+  "h": 270
+ },
+ {
+  "slug": "fridoca-luna",
+  "id": "stick-fridoca-luna",
+  "kind": "film",
+  "title": "A Fridoca e a Luna",
+  "note": "O filme completo: 8 cenas, 4 cenários (sala, cozinha, parque, cidade), 2 min, narração PT-BR e trilha.",
+  "dur": 120,
+  "voice": "pt-BR-Thalita",
+  "lines": [
+   "Conheçam a Fridoca, uma bulldog chique de colar de pérolas, e a Luna, a salsicha mais curiosa do pedaço. Juntas, elas transformam qualquer dia comum numa grande aventura.",
+   "Primeiro, a dupla ataca a cozinha. Cupcake, pizza, maçã, banana, melancia... nada escapa do faro da Fridoca nem do apetite da Luna.",
+   "Depois é hora de brincar. A bola rola, a caixa vira esconderijo, e a Luna encontra os lugares mais improváveis para se enfiar.",
+   "Elas saem para passear. Passam pela casa, pela árvore, e sonham em viajar de carro até um castelo bem distante.",
+   "À tarde tem festa! Pipoca, bolo e muita diversão. A Fridoca, claro, é sempre a estrela da comemoração.",
+   "Quando a música começa, ninguém segura. A Fridoca dança, a Luna pula, e a sala inteira vira um baile.",
+   "Depois de tanta bagunça, o cansaço chega. As duas se jogam no chão e dormem como pedras, sonhando com o dia de amanhã.",
+   "E amanhã? Amanhã elas acordam e começam tudo de novo. Porque a vida com uma amiga é sempre uma nova aventura."
+  ],
+  "video": "media/stick/fridoca-luna.mp4",
+  "full": "media/stick/full/fridoca-luna.mp4",
+  "poster": "media/stick/posters/fridoca-luna.jpg",
+  "w": 480,
+  "h": 270
+ },
+ {
+  "slug": "luna-frida",
+  "id": "stick-luna-frida",
+  "kind": "film",
+  "title": "Luna e Frida",
+  "note": "Dupla em 10 s, com troca de cenário e piada final. O formato mais curto do kit.",
+  "dur": 10,
+  "voice": "pt-BR-Thalita",
+  "lines": [
+   "Essa é a Luna, uma salsicha muito esperta e brincalhona.",
+   "E essa é a Frida, a bulldog mais curiosa da turma."
+  ],
+  "video": "media/stick/luna-frida.mp4",
+  "full": "media/stick/full/luna-frida.mp4",
+  "poster": "media/stick/posters/luna-frida.jpg",
+  "w": 480,
+  "h": 270
+ },
+ {
+  "slug": "estilos",
+  "id": "stick-estilos",
+  "kind": "look",
+  "title": "Os 4 estilos que o motor desenha",
+  "note": "Linha, silhueta, esboço e chapado: o mesmo rig, quatro acabamentos. O estilo escolhido vale para o filme inteiro.",
+  "lines": [],
+  "video": null,
+  "full": null,
+  "poster": "media/stick/chars/estilos.jpg",
+  "w": 1200,
+  "h": 675
+ },
+ {
+  "slug": "fridoca",
+  "id": "stick-char-fridoca",
+  "kind": "char",
+  "title": "Fridoca",
+  "note": "Bulldog chique de colar de pérolas: a imagem-mestra em que o rig é medido. As poses (31 linhas) saem de uma folha separada e o motor interpola entre elas.",
+  "lines": [],
+  "video": null,
+  "full": null,
+  "poster": "media/stick/chars/fridoca.jpg",
+  "w": 900,
+  "h": 900
+ },
+ {
+  "slug": "cenas",
+  "id": "stick-cenas",
+  "kind": "scene",
+  "title": "Palito 2D em cena 3D",
+  "note": "O personagem é desenhado em 2D (linha, silhueta, esboço ou chapado), mas entra num cenário com perspectiva, câmera que anda e sombra no chão: sala, cozinha, parque e cidade. O resultado lê como 3D sem perder o traço de boneco palito.",
+  "lines": [],
+  "video": null,
+  "full": null,
+  "poster": "media/stick/chars/cenas.jpg",
+  "w": 1280,
+  "h": 720
+ }
+]
