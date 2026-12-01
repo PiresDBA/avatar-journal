@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amostras de estilo — 39 opções em 9:16</title>
+<style>:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0b0d;color:#ececf1;font:15px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{max-width:1500px;margin:0 auto;padding:34px 26px 8px}
+h1{margin:0 0 10px;font-size:clamp(24px,3vw,34px);letter-spacing:-.02em}
+h1 b{color:#ffd166;font-weight:600}
+header p{margin:0 0 8px;color:#a7a7b2;max-width:74ch;font-size:14px}
+header p.small{font-size:12.5px;color:#7d7d89}
+.controls{position:sticky;top:0;z-index:20;background:rgba(11,11,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid #1c1c22;margin-top:16px}
+.controls>div{max-width:1500px;margin:0 auto;padding:12px 26px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.seg{display:flex;border:1px solid #2a2a33;border-radius:999px;overflow:hidden}
+.seg button{background:none;border:0;color:#a7a7b2;padding:7px 14px;font:inherit;font-size:13px;cursor:pointer}
+.seg button.on{background:#ffd166;color:#141414;font-weight:600}
+#q{background:#141419;border:1px solid #2a2a33;color:#ececf1;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;min-width:210px}
+.chip{background:#141419;border:1px solid #2a2a33;color:#a7a7b2;border-radius:999px;padding:6px 12px;font:inherit;font-size:12px;cursor:pointer}
+.chip.on{background:#23232b;color:#ececf1;border-color:#3a3a46}
+.count{margin-left:auto;font-size:12px;color:#7d7d89;font-variant-numeric:tabular-nums}
+main{max-width:1500px;margin:0 auto;padding:26px}
+.shortlist{border:1px solid #23232b;border-radius:16px;padding:16px 18px 6px;margin-bottom:26px;background:#0f0f13}
+.shortlist h2{margin:0 0 4px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#ffd166}
+.shortlist p{margin:0 0 12px;font-size:13px;color:#8b8b96}
+.shortlist ul{list-style:none;margin:0;padding:0;display:grid;gap:10px 22px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.shortlist li{display:flex;gap:10px;align-items:baseline;font-size:12.5px;color:#b9b9c4;padding-bottom:10px;line-height:1.45}
+.shortlist button{background:none;border:0;color:#ececf1;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;text-decoration:underline;text-decoration-color:#3a3a46;text-underline-offset:3px;padding:0;white-space:nowrap}
+.grid{display:grid;gap:22px 16px;grid-template-columns:repeat(auto-fill,minmax(238px,1fr))}
+body[data-mode=art] .grid{grid-template-columns:repeat(auto-fill,minmax(205px,1fr))}
+.card{display:flex;flex-direction:column;gap:9px}
+.frame{position:relative;border-radius:14px;overflow:hidden;background:#000;border:1px solid #23232b;aspect-ratio:9/16;cursor:pointer;transition:transform .18s ease,border-color .18s ease}
+.card:hover .frame{transform:translateY(-3px);border-color:#45454f}
+body[data-mode=art] .frame{aspect-ratio:4/5}
+.bgs{position:absolute;inset:-8%;background-position:center;background-size:cover;filter:blur(18px) saturate(.95) brightness(.5);display:none}
+body[data-mode=fit] .bgs{display:block}
+.frame video{position:relative;width:100%;height:100%;object-fit:cover;display:block}
+body[data-mode=fit] .frame video{object-fit:contain}
+body[data-mode=fit] .frame{aspect-ratio:9/16}
+.novideo{width:100%;height:100%;background:repeating-linear-gradient(45deg,#141419,#141419 8px,#17171d 8px,#17171d 16px)}
+.num{position:absolute;top:9px;left:9px;background:rgba(8,8,10,.72);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:2px 7px;font:600 12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em}
+.bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.14)}
+.bar i{display:block;height:100%;width:0;background:#ffd166}
+.meta h3{margin:0;font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+.meta p{margin:1px 0 0;font-size:11.5px;color:#7d7d89}
+dialog{border:1px solid #2a2a33;border-radius:18px;background:#0f0f13;color:#ececf1;padding:0;max-width:min(94vw,900px);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.78)}
+.dlg-in{display:grid;grid-template-columns:minmax(200px,36%) 1fr}
+.dlg-in video{width:100%;height:100%;max-height:88vh;object-fit:contain;background:#000;display:block}
+.dlg-body{padding:22px 24px}
+.dlg-body h2{margin:0 0 2px;font-size:21px}
+.dlg-body .fam{margin:0 0 14px;color:#ffd166;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.dlg-body .look{color:#b9b9c4;font-size:14px;margin:0 0 4px;max-width:46ch}
+.dlg-body code{display:block;background:#15151b;border:1px solid #262630;border-radius:10px;padding:10px 12px;font:12px/1.6 ui-monospace,Menlo,monospace;color:#d6d6e0;overflow-x:auto;margin:16px 0}
+.dlg-body .close{background:#ffd166;color:#141414;border:0;border-radius:999px;padding:10px 18px;font:600 13px/1 inherit;cursor:pointer}
+footer{max-width:1500px;margin:0 auto;padding:8px 26px 44px;color:#6f6f7a;font-size:12px;line-height:1.7}
+footer code{background:#15151b;border:1px solid #262630;border-radius:6px;padding:1px 5px}
+@media(max-width:640px){header{padding:22px 16px 6px}main{padding:18px 14px}.controls>div{padding:10px 14px}.grid{grid-template-columns:repeat(2,1fr);gap:16px 10px}.dlg-in{grid-template-columns:1fr}.count{width:100%;margin-left:0}}</style></head>
+<body data-mode="shorts">
+<header>
+  <h1>Amostras de estilo: <b>39 opções</b> para a história animada</h1>
+  <p>Cada cartão é a mesma cena de 5 s (chaleira servindo chai) desenhada por um estilo diferente. Toca sozinho, em loop, no formato vertical do Shorts. Clique para ver grande.</p>
+  <p class="small">Skill <b>animation-styles</b> · 39 de 39 com vídeo renderizado · a arte nasce em 1080×1350 (4:5) e aqui aparece em três vistas: <b>9:16 corte</b> (preenche a tela como um Short), <b>9:16 inteiro</b> (arte completa sobre fundo desfocado) e <b>4:5 arte</b>. O enquadramento final será recomposto estilo por estilo.</p>
+  <div class="controls"><div>
+    <div class="seg"><button class="on" data-mode="shorts">9:16 corte</button><button data-mode="fit">9:16 inteiro</button><button data-mode="art">4:5 arte</button></div>
+    <input id="q" type="search" placeholder="buscar estilo…" aria-label="buscar estilo">
+    <button class="chip on" data-family="*">Todas</button><button class="chip" data-family="Drawn on a board">Drawn on a board</button><button class="chip" data-family="Hand-drawn and painted">Hand-drawn and painted</button><button class="chip" data-family="Cartoon">Cartoon</button><button class="chip" data-family="Paper and puppets">Paper and puppets</button><button class="chip" data-family="Print and craft">Print and craft</button><button class="chip" data-family="Graphic and explainer">Graphic and explainer</button><button class="chip" data-family="3D look">3D look</button><button class="chip" data-family="Cinema eras">Cinema eras</button><button class="chip" data-family="Screens and science">Screens and science</button><button class="chip" data-family="Abstract">Abstract</button>
+    <span class="count" id="count"></span>
+  </div></div>
+</header>
+<main>
+  <section class="shortlist">
+    <h2>Seis candidatos para a história animada</h2>
+    <p>Escolhidos por aguentar narração longa, texto na tela e sonoplastia sem cansar — clique para ver o loop.</p>
+    <ul id="shortlist"></ul>
+  </section>
+  <div class="grid" id="grid"></div>
+</main>
+<dialog id="dlg"><div class="dlg-in">
+  <video muted loop playsinline></video>
+  <div class="dlg-body">
+    <h2></h2>
+    <p class="fam"></p>
+    <p class="look"></p>
+    <code></code>
+    <button class="close" id="close">fechar</button>
+  </div>
+</div></dialog>
+<footer>Gerado por <code>demos/shorts-amostras/build.mjs</code> a partir de <code>skills/animation-styles/src/catalog.ts</code>. Para atualizar, rode <code>node build.mjs</code> nesta pasta. Os vídeos são prévias de 720×900 (5 s, 30 fps, sem áudio); o final sai em 2160×2700 com <code>npm run render -- 33 --final</code>.</footer>
+<script>
+const DATA = [{"nn":"01","slug":"whiteboard","id":"01-whiteboard","name":"Whiteboard","family":"Drawn on a board","look":"A marker hand draws black lines on a white board, then fills the cup with colour.","video":"media/01_whiteboard.mp4","poster":"media/posters/01_whiteboard.jpg"},{"nn":"02","slug":"chalkboard","id":"02-chalkboard","name":"Chalkboard","family":"Drawn on a board","look":"Dusty coloured chalk on a green-black board in a wooden frame.","video":"media/02_chalkboard.mp4","poster":"media/posters/02_chalkboard.jpg"},{"nn":"05","slug":"notepad-doodle","id":"05-notepad-doodle","name":"Notepad doodle","family":"Drawn on a board","look":"Blue and red ballpoint doodles on lined, spiral-bound notebook paper.","video":"media/05_notepad_doodle.mp4","poster":"media/posters/05_notepad_doodle.jpg"},{"nn":"06","slug":"blueprint","id":"06-blueprint","name":"Blueprint","family":"Drawn on a board","look":"White technical drawing on blueprint blue, with grid, dimensions and a title block.","video":"media/06_blueprint.mp4","poster":"media/posters/06_blueprint.jpg"},{"nn":"08","slug":"hand-drawn","id":"08-hand-drawn","name":"Hand-drawn pencil sketch","family":"Hand-drawn and painted","look":"Wobbly graphite lines and soft shading on warm paper, drawn on twos.","video":"media/08_hand_drawn.mp4","poster":"media/posters/08_hand_drawn.jpg"},{"nn":"09","slug":"urban-sketch","id":"09-urban-sketch","name":"Urban sketch","family":"Hand-drawn and painted","look":"Loose ink lines with watercolour washes and a street in the background.","video":"media/09_urban_sketch.mp4","poster":"media/posters/09_urban_sketch.jpg"},{"nn":"10","slug":"crayon-book","id":"10-crayon-book","name":"Crayon book","family":"Hand-drawn and painted","look":"Waxy crayon strokes like a child's colouring book, with a sun and crayons.","video":"media/10_crayon_book.mp4","poster":"media/posters/10_crayon_book.jpg"},{"nn":"11","slug":"watercolour","id":"11-watercolour","name":"Watercolour","family":"Hand-drawn and painted","look":"Soft wet-edged washes and blooms on textured paper.","video":"media/11_watercolour.mp4","poster":"media/posters/11_watercolour.jpg"},{"nn":"13","slug":"one-line","id":"13-one-line","name":"One line","family":"Hand-drawn and painted","look":"A single unbroken white line draws everything on a bold flat colour.","video":"media/13_one_line.mp4","poster":"media/posters/13_one_line.jpg"},{"nn":"16","slug":"cel-line-boil","id":"16-cel-line-boil","name":"Cel line boil","family":"Hand-drawn and painted","look":"Classic frame-by-frame cel look: ink outlines that jitter (boil) every few frames.","video":"media/16_cel_line_boil.mp4","poster":"media/posters/16_cel_line_boil.jpg"},{"nn":"17","slug":"flat-vector","id":"17-flat-vector","name":"Flat vector","family":"Cartoon","look":"Clean 2D flat shapes, bright colours and no outlines, like an explainer app.","video":"media/17_flat_vector.mp4","poster":"media/posters/17_flat_vector.jpg"},{"nn":"21","slug":"cel-anime-80s","id":"21-cel-anime-80s","name":"80s cel anime","family":"Cartoon","look":"Hard cel shading, a sunset sky and a city skyline, like an 80s anime still.","video":"media/21_cel_anime_80s.mp4","poster":"media/posters/21_cel_anime_80s.jpg"},{"nn":"22","slug":"stick-figure","id":"22-stick-figure","name":"Stick figure","family":"Cartoon","look":"A white round-head stick figure pours the chai under one hanging lamp.","video":"media/22_stick_figure.mp4","poster":"media/posters/22_stick_figure.jpg"},{"nn":"23","slug":"cut-out","id":"23-cut-out","name":"Cut-out collage","family":"Paper and puppets","look":"Paper shapes with torn edges and drop shadows, moved like a cut-out puppet.","video":"media/23_cut_out.mp4","poster":"media/posters/23_cut_out.jpg"},{"nn":"24","slug":"red-papercut","id":"24-red-papercut","name":"Red papercut","family":"Paper and puppets","look":"Red cut paper with lacy patterns and flowers on a warm background.","video":"media/24_red_papercut.mp4","poster":"media/posters/24_red_papercut.jpg"},{"nn":"25","slug":"paper-pop-up","id":"25-paper-pop-up","name":"Paper pop-up","family":"Paper and puppets","look":"A pop-up book page: layered card that stands up with folds and shadows.","video":"media/25_paper_pop_up.mp4","poster":"media/posters/25_paper_pop_up.jpg"},{"nn":"27","slug":"shadow-puppet","id":"27-shadow-puppet","name":"Shadow puppet","family":"Paper and puppets","look":"Black puppets with cut-out holes on rods, lit from behind on a glowing screen.","video":"media/27_shadow_puppet.mp4","poster":"media/posters/27_shadow_puppet.jpg"},{"nn":"28","slug":"woodcut","id":"28-woodcut","name":"Woodcut","family":"Print and craft","look":"Black and white relief print with gouged lines and rough edges.","video":"media/28_woodcut.mp4","poster":"media/posters/28_woodcut.jpg"},{"nn":"29","slug":"engraving","id":"29-engraving","name":"Engraving","family":"Print and craft","look":"Fine hatched lines like an old banknote, in a green ornamental frame.","video":"media/29_engraving.mp4","poster":"media/posters/29_engraving.jpg"},{"nn":"31","slug":"silkscreen-poster","id":"31-silkscreen-poster","name":"Silkscreen poster","family":"Print and craft","look":"Flat ink layers, sunburst rays and slight misregistration, like a screen-printed poster.","video":"media/31_silkscreen_poster.mp4","poster":"media/posters/31_silkscreen_poster.jpg"},{"nn":"33","slug":"ukiyo-e","id":"33-ukiyo-e","name":"Ukiyo-e","family":"Print and craft","look":"Flat colour and ink outlines like a Japanese woodblock print, with clouds and blossom.","video":"media/33_ukiyo_e.mp4","poster":"media/posters/33_ukiyo_e.jpg"},{"nn":"34","slug":"art-deco","id":"34-art-deco","name":"Art deco","family":"Print and craft","look":"Gold lines, stepped frames and sunrays on deep teal, like a 1920s poster.","video":"media/34_art_deco.mp4","poster":"media/posters/34_art_deco.jpg"},{"nn":"35","slug":"stained-glass","id":"35-stained-glass","name":"Stained glass","family":"Print and craft","look":"Coloured glass panes and black lead lines in an arched window.","video":"media/35_stained_glass.mp4","poster":"media/posters/35_stained_glass.jpg"},{"nn":"39","slug":"memphis-diorama","id":"39-memphis-diorama","name":"Memphis diorama","family":"Graphic and explainer","look":"80s Memphis design: loud patterns, squiggles and a checkered floor in a little room.","video":"media/39_memphis_diorama.mp4","poster":"media/posters/39_memphis_diorama.jpg"},{"nn":"51","slug":"sticker-explainer","id":"51-sticker-explainer","name":"Sticker explainer","family":"Graphic and explainer","look":"Die-cut stickers with white borders that pop in, with bold word stickers.","video":"media/51_sticker_explainer.mp4","poster":"media/posters/51_sticker_explainer.jpg"},{"nn":"52","slug":"math-diagram","id":"52-math-diagram","name":"Math diagram","family":"Graphic and explainer","look":"A chalk-on-navy maths explainer: angles, points, a dotted pour path and a fill graph.","video":"media/52_math_diagram.mp4","poster":"media/posters/52_math_diagram.jpg"},{"nn":"57","slug":"low-poly-island","id":"57-low-poly-island","name":"Low-poly island","family":"3D look","look":"Faceted low-poly 3D: the cup sits on a tiny island with palm trees in a polygon sea.","video":"media/57_low_poly_island.mp4","poster":"media/posters/57_low_poly_island.jpg"},{"nn":"58","slug":"brick-toy","id":"58-brick-toy","name":"Brick toy","family":"3D look","look":"Everything built from toy bricks and studs on a green baseplate.","video":"media/58_brick_toy.mp4","poster":"media/posters/58_brick_toy.jpg"},{"nn":"59","slug":"glass-product","id":"59-glass-product","name":"Glass product","family":"3D look","look":"A clear glass kettle and cup lit like a product shot, with refraction and glow.","video":"media/59_glass_product.mp4","poster":"media/posters/59_glass_product.jpg"},{"nn":"62","slug":"claymation","id":"62-claymation","name":"Claymation","family":"3D look","look":"Lumpy plasticine shapes with fingerprints, stepped like stop-motion.","video":"media/62_claymation.mp4","poster":"media/posters/62_claymation.jpg"},{"nn":"80","slug":"lidar-survey","id":"80-lidar-survey","name":"Lidar survey","family":"3D look","look":"A glowing 3D point cloud, like a laser scan, in blue and gold.","video":"media/80_lidar_survey.mp4","poster":"media/posters/80_lidar_survey.jpg"},{"nn":"70","slug":"silent-film","id":"70-silent-film","name":"Silent film","family":"Cinema eras","look":"Black and white 1920s film: grain, flicker, scratches and a stage curtain.","video":"media/70_silent_film.mp4","poster":"media/posters/70_silent_film.jpg"},{"nn":"71","slug":"newsreel","id":"71-newsreel","name":"Newsreel","family":"Cinema eras","look":"Sepia 1940s newsreel with a slanted headline banner and film damage.","video":"media/71_newsreel.mp4","poster":"media/posters/71_newsreel.jpg"},{"nn":"64","slug":"pixel-art-rpg","id":"64-pixel-art-rpg","name":"Pixel art RPG","family":"Screens and science","look":"Chunky pixel sprites and stepped motion in a cosy room, with a game dialogue box.","video":"media/64_pixel_art_rpg.mp4","poster":"media/posters/64_pixel_art_rpg.jpg"},{"nn":"81","slug":"microscope","id":"81-microscope","name":"Microscope","family":"Screens and science","look":"The chai seen through a microscope: a round lens view of bubbles and specks.","video":"media/81_microscope.mp4","poster":"media/posters/81_microscope.jpg"},{"nn":"84","slug":"hologram-hud","id":"84-hologram-hud","name":"Hologram HUD","family":"Screens and science","look":"A cyan sci-fi hologram with wireframes, readouts and a fill gauge.","video":"media/84_hologram_hud.mp4","poster":"media/posters/84_hologram_hud.jpg"},{"nn":"85","slug":"circuit-board","id":"85-circuit-board","name":"Circuit board","family":"Screens and science","look":"A green circuit board where the chai flows along glowing copper traces.","video":"media/85_circuit_board.mp4","poster":"media/posters/85_circuit_board.jpg"},{"nn":"87","slug":"liquid-motion","id":"87-liquid-motion","name":"Liquid motion","family":"Abstract","look":"Smooth, bouncy, glossy shapes that stretch and settle like liquid.","video":"media/87_liquid_motion.mp4","poster":"media/posters/87_liquid_motion.jpg"},{"nn":"89","slug":"generative-abstract","id":"89-generative-abstract","name":"Generative abstract","family":"Abstract","look":"Thousands of tiny strokes in a flow field that form the kettle, pour and cup.","video":"media/89_generative_abstract.mp4","poster":"media/posters/89_generative_abstract.jpg"}];
+const SHORT = [["17-flat-vector","Lê como desenho animado de app: fundo limpo, personagem chapado, texto entra sem brigar."],["23-cut-out","Papel recortado com sombra: o mais próximo de história em quadrinhos animada e o mais barato de produzir."],["62-claymation","Massa com impressão digital em passo de stop-motion: dá calor e humor de bichinho falante."],["33-ukiyo-e","Gravura japonesa: envelhece bem, aceita narração séria e vira identidade forte de canal."],["21-cel-anime-80s","Anime dos anos 80: céu de fim de tarde e cidade ao fundo, bom para história episódica."],["52-math-diagram","Giz em fundo azul-marinho: a melhor opção quando a história precisa explicar modelo, número ou processo."]];
+const grid = document.getElementById("grid");
+const countEl = document.getElementById("count");
+const dlg = document.getElementById("dlg");
+const dlgVideo = dlg.querySelector("video");
+let fam = "*", q = "";
+
+function openStyle(s) {
+  dlgVideo.src = s.video || "";
+  if (s.poster) dlgVideo.poster = s.poster;
+  dlg.querySelector("h2").textContent = s.nn + "  " + s.name;
+  dlg.querySelector(".fam").textContent = s.family;
+  dlg.querySelector(".look").textContent = s.look;
+  dlg.querySelector("code").textContent = "npm run render -- " + s.nn + " --final";
+  dlg.showModal();
+  const p = dlgVideo.play(); if (p) p.catch(() => {});
+}
+
+function card(s) {
+  const el = document.createElement("article");
+  el.className = "card";
+  el.dataset.family = s.family;
+  el.dataset.id = s.id;
+  const frame = document.createElement("div");
+  frame.className = "frame";
+  if (s.poster) {
+    const bg = document.createElement("div");
+    bg.className = "bgs";
+    bg.style.backgroundImage = "url(" + s.poster + ")";
+    frame.appendChild(bg);
+  }
+  if (s.video) {
+    const v = document.createElement("video");
+    v.muted = true; v.loop = true; v.playsInline = true; v.preload = "none";
+    if (s.poster) v.poster = s.poster;
+    v.src = s.video;
+    v.addEventListener("timeupdate", () => {
+      const i = frame.querySelector(".bar i");
+      if (i && v.duration) i.style.width = (100 * v.currentTime / v.duration).toFixed(1) + "%";
+    });
+    frame.appendChild(v);
+  } else {
+    const ph = document.createElement("div");
+    ph.className = "novideo";
+    frame.appendChild(ph);
+  }
+  const num = document.createElement("span");
+  num.className = "num";
+  num.textContent = s.nn;
+  const bar = document.createElement("div");
+  bar.className = "bar";
+  bar.appendChild(document.createElement("i"));
+  frame.append(num, bar);
+  frame.addEventListener("click", () => openStyle(s));
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  const h3 = document.createElement("h3");
+  h3.textContent = s.name;
+  const p = document.createElement("p");
+  p.textContent = s.family;
+  meta.append(h3, p);
+  el.append(frame, meta);
+  return el;
+}
+
+// Toca só o que está perto da tela (39 vídeos no total seriam pesados).
+function tick() {
+  const h = window.innerHeight;
+  grid.querySelectorAll(".card").forEach((c) => {
+    const v = c.querySelector("video");
+    if (!v) return;
+    const r = c.getBoundingClientRect();
+    const near = r.bottom > -240 && r.top < h + 240;
+    if (near) {
+      if (v.paused) { const p = v.play(); if (p) p.catch(() => {}); }
+    } else if (!v.paused) {
+      v.pause();
+    }
+  });
+}
+let raf = 0;
+function schedule() {
+  if (raf) return;
+  raf = requestAnimationFrame(() => { raf = 0; tick(); });
+}
+window.addEventListener("scroll", schedule, { passive: true });
+window.addEventListener("resize", schedule);
+document.addEventListener("visibilitychange", schedule);
+
+function render() {
+  grid.textContent = "";
+  const list = DATA.filter((s) => (fam === "*" || s.family === fam) && (!q || (s.name + " " + s.nn + " " + s.look).toLowerCase().includes(q)));
+  const frag = document.createDocumentFragment();
+  list.forEach((s) => frag.appendChild(card(s)));
+  grid.appendChild(frag);
+  countEl.textContent = list.length + " de " + DATA.length + " estilos";
+  schedule();
+}
+
+document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach((x) => x.classList.remove("on"));
+  b.classList.add("on");
+  document.body.dataset.mode = b.dataset.mode;
+}));
+document.querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => {
+  document.querySelectorAll(".chip").forEach((x) => x.classList.remove("on"));
+  c.classList.add("on");
+  fam = c.dataset.family;
+  render();
+}));
+document.getElementById("q").addEventListener("input", (e) => { q = e.target.value.toLowerCase().trim(); render(); });
+document.getElementById("close").addEventListener("click", () => { dlgVideo.pause(); dlg.close(); });
+dlg.addEventListener("close", () => { dlgVideo.pause(); });
+document.getElementById("shortlist").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const s = DATA.find((x) => x.id === b.dataset.go);
+  if (s) openStyle(s);
+});
+
+SHORT.forEach((pair) => {
+  const s = DATA.find((x) => x.id === pair[0]);
+  if (!s) return;
+  const li = document.createElement("li");
+  const b = document.createElement("button");
+  b.dataset.go = s.id;
+  b.textContent = s.nn + " " + s.name;
+  const span = document.createElement("span");
+  span.textContent = pair[1];
+  li.append(b, span);
+  document.getElementById("shortlist").appendChild(li);
+});
+
+const initialMode = new URLSearchParams(location.search).get("mode");
+if (initialMode) {
+  const b = document.querySelector(".seg button[data-mode=" + JSON.stringify(initialMode) + "]");
+  if (b) b.click();
+}
+
+render();
+</script>
+</body></html>

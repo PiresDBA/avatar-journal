@@ -1,0 +1,692 @@
+[
+  {
+    "id": "blender-short-ia-que-faz-chrome-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_ia_que_faz_chrome",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-ia-que-faz-chrome-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-ia-que-faz-chrome-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-ia-que-faz-chrome-blender-out-b3d-02-gpt-researcher-mp4",
+    "kind": "blender",
+    "title": "02 gpt researcher",
+    "date": "short_ia_que_faz_chrome",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\blender_out\\b3d_02_gpt_researcher.mp4",
+    "video": "media/local/blender-short-ia-que-faz-chrome-blender-out-b3d-02-gpt-researcher-mp4.mp4",
+    "poster": "media/local/posters/blender-short-ia-que-faz-chrome-blender-out-b3d-02-gpt-researcher-mp4.jpg"
+  },
+  {
+    "id": "blender-short-ia-que-faz-chrome-blender-out-b3d-03-skyvern-mp4",
+    "kind": "blender",
+    "title": "03 skyvern",
+    "date": "short_ia_que_faz_chrome",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\blender_out\\b3d_03_skyvern.mp4",
+    "video": "media/local/blender-short-ia-que-faz-chrome-blender-out-b3d-03-skyvern-mp4.mp4",
+    "poster": "media/local/posters/blender-short-ia-que-faz-chrome-blender-out-b3d-03-skyvern-mp4.jpg"
+  },
+  {
+    "id": "blender-short-ia-que-faz-chrome-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_ia_que_faz_chrome",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-ia-que-faz-chrome-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-ia-que-faz-chrome-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-short-github-10-v2-blender-out-b3d-02-graphify-mp4",
+    "kind": "blender",
+    "title": "02 graphify",
+    "date": "short_github_10_v2",
+    "folder": "blender_out",
+    "file": "2026-11-25\\short_github_10_v2\\blender_out\\b3d_02_graphify.mp4",
+    "video": "media/local/blender-short-github-10-v2-blender-out-b3d-02-graphify-mp4.mp4",
+    "poster": "media/local/posters/blender-short-github-10-v2-blender-out-b3d-02-graphify-mp4.jpg"
+  },
+  {
+    "id": "blender-short-github-10-v2-blender-out-b3d-04-agent-desktop-mp4",
+    "kind": "blender",
+    "title": "04 agent desktop",
+    "date": "short_github_10_v2",
+    "folder": "blender_out",
+    "file": "2026-11-25\\short_github_10_v2\\blender_out\\b3d_04_agent_desktop.mp4",
+    "video": "media/local/blender-short-github-10-v2-blender-out-b3d-04-agent-desktop-mp4.mp4",
+    "poster": "media/local/posters/blender-short-github-10-v2-blender-out-b3d-04-agent-desktop-mp4.jpg"
+  },
+  {
+    "id": "blender-short-github-10-v2-blender-out-b3d-07-bumblebee-mp4",
+    "kind": "blender",
+    "title": "07 bumblebee",
+    "date": "short_github_10_v2",
+    "folder": "blender_out",
+    "file": "2026-11-25\\short_github_10_v2\\blender_out\\b3d_07_bumblebee.mp4",
+    "video": "media/local/blender-short-github-10-v2-blender-out-b3d-07-bumblebee-mp4.mp4",
+    "poster": "media/local/posters/blender-short-github-10-v2-blender-out-b3d-07-bumblebee-mp4.jpg"
+  },
+  {
+    "id": "blender-short-github-10-v2-blender-out-b3d-08-bughunter-mp4",
+    "kind": "blender",
+    "title": "08 bughunter",
+    "date": "short_github_10_v2",
+    "folder": "blender_out",
+    "file": "2026-11-25\\short_github_10_v2\\blender_out\\b3d_08_bughunter.mp4",
+    "video": "media/local/blender-short-github-10-v2-blender-out-b3d-08-bughunter-mp4.mp4",
+    "poster": "media/local/posters/blender-short-github-10-v2-blender-out-b3d-08-bughunter-mp4.jpg"
+  },
+  {
+    "id": "blender-short-github-10-v2-blender-out-b3d-10-minimind-mp4",
+    "kind": "blender",
+    "title": "10 minimind",
+    "date": "short_github_10_v2",
+    "folder": "blender_out",
+    "file": "2026-11-25\\short_github_10_v2\\blender_out\\b3d_10_minimind.mp4",
+    "video": "media/local/blender-short-github-10-v2-blender-out-b3d-10-minimind-mp4.mp4",
+    "poster": "media/local/posters/blender-short-github-10-v2-blender-out-b3d-10-minimind-mp4.jpg"
+  },
+  {
+    "id": "blender-short-06-dom-world-models-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_06_dom_world_models",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_06_dom_world_models\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-06-dom-world-models-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-06-dom-world-models-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-06-dom-world-models-blender-out-b3d-02-bloco-a-mp4",
+    "kind": "blender",
+    "title": "02 bloco a",
+    "date": "short_06_dom_world_models",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_06_dom_world_models\\blender_out\\b3d_02_bloco_a.mp4",
+    "video": "media/local/blender-short-06-dom-world-models-blender-out-b3d-02-bloco-a-mp4.mp4",
+    "poster": "media/local/posters/blender-short-06-dom-world-models-blender-out-b3d-02-bloco-a-mp4.jpg"
+  },
+  {
+    "id": "blender-short-06-dom-world-models-blender-out-b3d-03-bloco-b-mp4",
+    "kind": "blender",
+    "title": "03 bloco b",
+    "date": "short_06_dom_world_models",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_06_dom_world_models\\blender_out\\b3d_03_bloco_b.mp4",
+    "video": "media/local/blender-short-06-dom-world-models-blender-out-b3d-03-bloco-b-mp4.mp4",
+    "poster": "media/local/posters/blender-short-06-dom-world-models-blender-out-b3d-03-bloco-b-mp4.jpg"
+  },
+  {
+    "id": "blender-short-06-dom-world-models-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_06_dom_world_models",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_06_dom_world_models\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-06-dom-world-models-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-06-dom-world-models-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-short-05-sab-lado-b-mcp-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_05_sab_lado_b_mcp",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_05_sab_lado_b_mcp\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-05-sab-lado-b-mcp-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-05-sab-lado-b-mcp-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-05-sab-lado-b-mcp-blender-out-b3d-02-bloco-a-mp4",
+    "kind": "blender",
+    "title": "02 bloco a",
+    "date": "short_05_sab_lado_b_mcp",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_05_sab_lado_b_mcp\\blender_out\\b3d_02_bloco_a.mp4",
+    "video": "media/local/blender-short-05-sab-lado-b-mcp-blender-out-b3d-02-bloco-a-mp4.mp4",
+    "poster": "media/local/posters/blender-short-05-sab-lado-b-mcp-blender-out-b3d-02-bloco-a-mp4.jpg"
+  },
+  {
+    "id": "blender-short-05-sab-lado-b-mcp-blender-out-b3d-03-bloco-b-mp4",
+    "kind": "blender",
+    "title": "03 bloco b",
+    "date": "short_05_sab_lado_b_mcp",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_05_sab_lado_b_mcp\\blender_out\\b3d_03_bloco_b.mp4",
+    "video": "media/local/blender-short-05-sab-lado-b-mcp-blender-out-b3d-03-bloco-b-mp4.mp4",
+    "poster": "media/local/posters/blender-short-05-sab-lado-b-mcp-blender-out-b3d-03-bloco-b-mp4.jpg"
+  },
+  {
+    "id": "blender-short-05-sab-lado-b-mcp-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_05_sab_lado_b_mcp",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_05_sab_lado_b_mcp\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-05-sab-lado-b-mcp-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-05-sab-lado-b-mcp-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-short-04-sex-anthropic-scion-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_04_sex_anthropic_scion",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_04_sex_anthropic_scion\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-04-sex-anthropic-scion-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-04-sex-anthropic-scion-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-04-sex-anthropic-scion-blender-out-b3d-02-bloco-a-mp4",
+    "kind": "blender",
+    "title": "02 bloco a",
+    "date": "short_04_sex_anthropic_scion",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_04_sex_anthropic_scion\\blender_out\\b3d_02_bloco_a.mp4",
+    "video": "media/local/blender-short-04-sex-anthropic-scion-blender-out-b3d-02-bloco-a-mp4.mp4",
+    "poster": "media/local/posters/blender-short-04-sex-anthropic-scion-blender-out-b3d-02-bloco-a-mp4.jpg"
+  },
+  {
+    "id": "blender-short-04-sex-anthropic-scion-blender-out-b3d-03-bloco-b-mp4",
+    "kind": "blender",
+    "title": "03 bloco b",
+    "date": "short_04_sex_anthropic_scion",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_04_sex_anthropic_scion\\blender_out\\b3d_03_bloco_b.mp4",
+    "video": "media/local/blender-short-04-sex-anthropic-scion-blender-out-b3d-03-bloco-b-mp4.mp4",
+    "poster": "media/local/posters/blender-short-04-sex-anthropic-scion-blender-out-b3d-03-bloco-b-mp4.jpg"
+  },
+  {
+    "id": "blender-short-04-sex-anthropic-scion-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_04_sex_anthropic_scion",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_04_sex_anthropic_scion\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-04-sex-anthropic-scion-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-04-sex-anthropic-scion-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-short-03-qua-batalha-local-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_03_qua_batalha_local",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_03_qua_batalha_local\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-03-qua-batalha-local-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-03-qua-batalha-local-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-03-qua-batalha-local-blender-out-b3d-02-bloco-a-mp4",
+    "kind": "blender",
+    "title": "02 bloco a",
+    "date": "short_03_qua_batalha_local",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_03_qua_batalha_local\\blender_out\\b3d_02_bloco_a.mp4",
+    "video": "media/local/blender-short-03-qua-batalha-local-blender-out-b3d-02-bloco-a-mp4.mp4",
+    "poster": "media/local/posters/blender-short-03-qua-batalha-local-blender-out-b3d-02-bloco-a-mp4.jpg"
+  },
+  {
+    "id": "blender-short-03-qua-batalha-local-blender-out-b3d-03-bloco-b-mp4",
+    "kind": "blender",
+    "title": "03 bloco b",
+    "date": "short_03_qua_batalha_local",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_03_qua_batalha_local\\blender_out\\b3d_03_bloco_b.mp4",
+    "video": "media/local/blender-short-03-qua-batalha-local-blender-out-b3d-03-bloco-b-mp4.mp4",
+    "poster": "media/local/posters/blender-short-03-qua-batalha-local-blender-out-b3d-03-bloco-b-mp4.jpg"
+  },
+  {
+    "id": "blender-short-03-qua-batalha-local-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_03_qua_batalha_local",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_03_qua_batalha_local\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-03-qua-batalha-local-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-03-qua-batalha-local-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-short-02-ter-visual-reasoning-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_02_ter_visual_reasoning",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_02_ter_visual_reasoning\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-02-ter-visual-reasoning-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-02-ter-visual-reasoning-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-02-ter-visual-reasoning-blender-out-b3d-02-bloco-a-mp4",
+    "kind": "blender",
+    "title": "02 bloco a",
+    "date": "short_02_ter_visual_reasoning",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_02_ter_visual_reasoning\\blender_out\\b3d_02_bloco_a.mp4",
+    "video": "media/local/blender-short-02-ter-visual-reasoning-blender-out-b3d-02-bloco-a-mp4.mp4",
+    "poster": "media/local/posters/blender-short-02-ter-visual-reasoning-blender-out-b3d-02-bloco-a-mp4.jpg"
+  },
+  {
+    "id": "blender-short-02-ter-visual-reasoning-blender-out-b3d-03-bloco-b-mp4",
+    "kind": "blender",
+    "title": "03 bloco b",
+    "date": "short_02_ter_visual_reasoning",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_02_ter_visual_reasoning\\blender_out\\b3d_03_bloco_b.mp4",
+    "video": "media/local/blender-short-02-ter-visual-reasoning-blender-out-b3d-03-bloco-b-mp4.mp4",
+    "poster": "media/local/posters/blender-short-02-ter-visual-reasoning-blender-out-b3d-03-bloco-b-mp4.jpg"
+  },
+  {
+    "id": "blender-short-02-ter-visual-reasoning-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_02_ter_visual_reasoning",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_02_ter_visual_reasoning\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-02-ter-visual-reasoning-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-02-ter-visual-reasoning-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-short-01-seg-ltx25-blender-out-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "short_01_seg_ltx25",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_01_seg_ltx25\\blender_out\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-short-01-seg-ltx25-blender-out-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-short-01-seg-ltx25-blender-out-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-short-01-seg-ltx25-blender-out-b3d-02-bloco-a-mp4",
+    "kind": "blender",
+    "title": "02 bloco a",
+    "date": "short_01_seg_ltx25",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_01_seg_ltx25\\blender_out\\b3d_02_bloco_a.mp4",
+    "video": "media/local/blender-short-01-seg-ltx25-blender-out-b3d-02-bloco-a-mp4.mp4",
+    "poster": "media/local/posters/blender-short-01-seg-ltx25-blender-out-b3d-02-bloco-a-mp4.jpg"
+  },
+  {
+    "id": "blender-short-01-seg-ltx25-blender-out-b3d-03-bloco-b-mp4",
+    "kind": "blender",
+    "title": "03 bloco b",
+    "date": "short_01_seg_ltx25",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_01_seg_ltx25\\blender_out\\b3d_03_bloco_b.mp4",
+    "video": "media/local/blender-short-01-seg-ltx25-blender-out-b3d-03-bloco-b-mp4.mp4",
+    "poster": "media/local/posters/blender-short-01-seg-ltx25-blender-out-b3d-03-bloco-b-mp4.jpg"
+  },
+  {
+    "id": "blender-short-01-seg-ltx25-blender-out-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "short_01_seg_ltx25",
+    "folder": "blender_out",
+    "file": "2026-11-26\\short_01_seg_ltx25\\blender_out\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-short-01-seg-ltx25-blender-out-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-short-01-seg-ltx25-blender-out-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-01-abertura-mp4",
+    "kind": "blender",
+    "title": "01 abertura",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\hyperframes\\assets\\b3d_01_abertura.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-01-abertura-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-01-abertura-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-02-gpt-researcher-mp4",
+    "kind": "blender",
+    "title": "02 gpt researcher",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\hyperframes\\assets\\b3d_02_gpt_researcher.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-02-gpt-researcher-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-02-gpt-researcher-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-02-graphify-mp4",
+    "kind": "blender",
+    "title": "02 graphify",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-25\\short_github_10_v2\\hyperframes\\assets\\b3d_02_graphify.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-02-graphify-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-02-graphify-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-03-skyvern-mp4",
+    "kind": "blender",
+    "title": "03 skyvern",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\hyperframes\\assets\\b3d_03_skyvern.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-03-skyvern-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-03-skyvern-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-04-agent-desktop-mp4",
+    "kind": "blender",
+    "title": "04 agent desktop",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-25\\short_github_10_v2\\hyperframes\\assets\\b3d_04_agent_desktop.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-04-agent-desktop-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-04-agent-desktop-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-04-fechamento-mp4",
+    "kind": "blender",
+    "title": "04 fechamento",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\hyperframes\\assets\\b3d_04_fechamento.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-04-fechamento-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-04-fechamento-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-07-bumblebee-mp4",
+    "kind": "blender",
+    "title": "07 bumblebee",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-25\\short_github_10_v2\\hyperframes\\assets\\b3d_07_bumblebee.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-07-bumblebee-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-07-bumblebee-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-08-bughunter-mp4",
+    "kind": "blender",
+    "title": "08 bughunter",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-25\\short_github_10_v2\\hyperframes\\assets\\b3d_08_bughunter.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-08-bughunter-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-08-bughunter-mp4.jpg"
+  },
+  {
+    "id": "blender-hyperframes-assets-b3d-10-minimind-mp4",
+    "kind": "blender",
+    "title": "10 minimind",
+    "date": "hyperframes",
+    "folder": "assets",
+    "file": "2026-11-25\\short_github_10_v2\\hyperframes\\assets\\b3d_10_minimind.mp4",
+    "video": "media/local/blender-hyperframes-assets-b3d-10-minimind-mp4.mp4",
+    "poster": "media/local/posters/blender-hyperframes-assets-b3d-10-minimind-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-29-short-top5-semana-final-short-top5-semana-mp4",
+    "kind": "final",
+    "title": "Short top5 semana",
+    "date": "2026-11-29",
+    "folder": "short_top5_semana",
+    "file": "2026-11-29\\short_top5_semana\\final_short_top5_semana.mp4",
+    "video": "media/local/final-2026-11-29-short-top5-semana-final-short-top5-semana-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-29-short-top5-semana-final-short-top5-semana-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-29-short-top5-semana-final-short-top5-semana-720p-proxy-mp4",
+    "kind": "final",
+    "title": "Short top5 semana",
+    "date": "2026-11-29",
+    "folder": "short_top5_semana",
+    "file": "2026-11-29\\short_top5_semana\\final_short_top5_semana_720p_proxy.mp4",
+    "video": "media/local/final-2026-11-29-short-top5-semana-final-short-top5-semana-720p-proxy-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-29-short-top5-semana-final-short-top5-semana-720p-proxy-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-29-short-top5-semana-final-short-top5-semana-faststart-mp4",
+    "kind": "final",
+    "title": "Short top5 semana",
+    "date": "2026-11-29",
+    "folder": "short_top5_semana",
+    "file": "2026-11-29\\short_top5_semana\\final_short_top5_semana_faststart.mp4",
+    "video": "media/local/final-2026-11-29-short-top5-semana-final-short-top5-semana-faststart-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-29-short-top5-semana-final-short-top5-semana-faststart-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-29-short-top5-semana-final-short-top5-semana-preview60s-mp4",
+    "kind": "final",
+    "title": "Short top5 semana",
+    "date": "2026-11-29",
+    "folder": "short_top5_semana",
+    "file": "2026-11-29\\short_top5_semana\\final_short_top5_semana_preview60s.mp4",
+    "video": "media/local/final-2026-11-29-short-top5-semana-final-short-top5-semana-preview60s-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-29-short-top5-semana-final-short-top5-semana-preview60s-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-29-short-top5-semana-final-short-top5-semana-v5-mp4",
+    "kind": "final",
+    "title": "Short top5 semana",
+    "date": "2026-11-29",
+    "folder": "short_top5_semana",
+    "file": "2026-11-29\\short_top5_semana\\final_short_top5_semana_v5.mp4",
+    "video": "media/local/final-2026-11-29-short-top5-semana-final-short-top5-semana-v5-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-29-short-top5-semana-final-short-top5-semana-v5-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-29-short-top5-semana-final-short-top5-semana-x140s-mp4",
+    "kind": "final",
+    "title": "Short top5 semana",
+    "date": "2026-11-29",
+    "folder": "short_top5_semana",
+    "file": "2026-11-29\\short_top5_semana\\final_short_top5_semana_x140s.mp4",
+    "video": "media/local/final-2026-11-29-short-top5-semana-final-short-top5-semana-x140s-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-29-short-top5-semana-final-short-top5-semana-x140s-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-28-howto-02-magi2-final-howto-02-magi2-mp4",
+    "kind": "final",
+    "title": "Howto 02 magi2",
+    "date": "2026-11-28",
+    "folder": "howto_02_magi2",
+    "file": "2026-11-28\\howto_02_magi2\\final_howto_02_magi2.mp4",
+    "video": "media/local/final-2026-11-28-howto-02-magi2-final-howto-02-magi2-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-28-howto-02-magi2-final-howto-02-magi2-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-28-howto-02-magi2-final-howto-02-magi2-faststart-mp4",
+    "kind": "final",
+    "title": "Howto 02 magi2",
+    "date": "2026-11-28",
+    "folder": "howto_02_magi2",
+    "file": "2026-11-28\\howto_02_magi2\\final_howto_02_magi2_faststart.mp4",
+    "video": "media/local/final-2026-11-28-howto-02-magi2-final-howto-02-magi2-faststart-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-28-howto-02-magi2-final-howto-02-magi2-faststart-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-28-howto-02-magi2-final-howto-02-magi2-x140s-mp4",
+    "kind": "final",
+    "title": "Howto 02 magi2",
+    "date": "2026-11-28",
+    "folder": "howto_02_magi2",
+    "file": "2026-11-28\\howto_02_magi2\\final_howto_02_magi2_x140s.mp4",
+    "video": "media/local/final-2026-11-28-howto-02-magi2-final-howto-02-magi2-x140s-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-28-howto-02-magi2-final-howto-02-magi2-x140s-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-27-howto-01-browseros-neo-final-howto-01-browseros-neo-mp4",
+    "kind": "final",
+    "title": "Howto 01 browseros neo",
+    "date": "2026-11-27",
+    "folder": "howto_01_browseros_neo",
+    "file": "2026-11-27\\howto_01_browseros_neo\\final_howto_01_browseros_neo.mp4",
+    "video": "media/local/final-2026-11-27-howto-01-browseros-neo-final-howto-01-browseros-neo-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-27-howto-01-browseros-neo-final-howto-01-browseros-neo-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-01-seg-ltx25-final-short-01-seg-ltx25-mp4",
+    "kind": "final",
+    "title": "Short 01 seg ltx25",
+    "date": "2026-11-26",
+    "folder": "short_01_seg_ltx25",
+    "file": "2026-11-26\\short_01_seg_ltx25\\final_short_01_seg_ltx25.mp4",
+    "video": "media/local/final-2026-11-26-short-01-seg-ltx25-final-short-01-seg-ltx25-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-01-seg-ltx25-final-short-01-seg-ltx25-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-02-ter-visual-reasoning-final-short-02-ter-visual-reasoning-mp4",
+    "kind": "final",
+    "title": "Short 02 ter visual reasoning",
+    "date": "2026-11-26",
+    "folder": "short_02_ter_visual_reasoning",
+    "file": "2026-11-26\\short_02_ter_visual_reasoning\\final_short_02_ter_visual_reasoning.mp4",
+    "video": "media/local/final-2026-11-26-short-02-ter-visual-reasoning-final-short-02-ter-visual-reasoning-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-02-ter-visual-reasoning-final-short-02-ter-visual-reasoning-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-03-qua-batalha-local-final-short-03-qua-batalha-local-mp4",
+    "kind": "final",
+    "title": "Short 03 qua batalha local",
+    "date": "2026-11-26",
+    "folder": "short_03_qua_batalha_local",
+    "file": "2026-11-26\\short_03_qua_batalha_local\\final_short_03_qua_batalha_local.mp4",
+    "video": "media/local/final-2026-11-26-short-03-qua-batalha-local-final-short-03-qua-batalha-local-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-03-qua-batalha-local-final-short-03-qua-batalha-local-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-04-sex-anthropic-scion-final-short-04-sex-anthropic-scion-mp4",
+    "kind": "final",
+    "title": "Short 04 sex anthropic scion",
+    "date": "2026-11-26",
+    "folder": "short_04_sex_anthropic_scion",
+    "file": "2026-11-26\\short_04_sex_anthropic_scion\\final_short_04_sex_anthropic_scion.mp4",
+    "video": "media/local/final-2026-11-26-short-04-sex-anthropic-scion-final-short-04-sex-anthropic-scion-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-04-sex-anthropic-scion-final-short-04-sex-anthropic-scion-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-05-sab-lado-b-mcp-final-short-05-sab-lado-b-mcp-mp4",
+    "kind": "final",
+    "title": "Short 05 sab lado b mcp",
+    "date": "2026-11-26",
+    "folder": "short_05_sab_lado_b_mcp",
+    "file": "2026-11-26\\short_05_sab_lado_b_mcp\\final_short_05_sab_lado_b_mcp.mp4",
+    "video": "media/local/final-2026-11-26-short-05-sab-lado-b-mcp-final-short-05-sab-lado-b-mcp-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-05-sab-lado-b-mcp-final-short-05-sab-lado-b-mcp-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-06-dom-world-models-final-short-06-dom-world-models-mp4",
+    "kind": "final",
+    "title": "Short 06 dom world models",
+    "date": "2026-11-26",
+    "folder": "short_06_dom_world_models",
+    "file": "2026-11-26\\short_06_dom_world_models\\final_short_06_dom_world_models.mp4",
+    "video": "media/local/final-2026-11-26-short-06-dom-world-models-final-short-06-dom-world-models-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-06-dom-world-models-final-short-06-dom-world-models-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-26-short-ia-que-faz-chrome-final-short-ia-que-faz-chrome-mp4",
+    "kind": "final",
+    "title": "Short ia que faz chrome",
+    "date": "2026-11-26",
+    "folder": "short_ia_que_faz_chrome",
+    "file": "2026-11-26\\short_ia_que_faz_chrome\\final_short_ia_que_faz_chrome.mp4",
+    "video": "media/local/final-2026-11-26-short-ia-que-faz-chrome-final-short-ia-que-faz-chrome-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-26-short-ia-que-faz-chrome-final-short-ia-que-faz-chrome-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-01-final-short-01-mp4",
+    "kind": "final",
+    "title": "Short 01",
+    "date": "2026-11-25",
+    "folder": "short_01",
+    "file": "2026-11-25\\short_01\\final_short_01.mp4",
+    "video": "media/local/final-2026-11-25-short-01-final-short-01-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-01-final-short-01-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-02-final-short-02-mp4",
+    "kind": "final",
+    "title": "Short 02",
+    "date": "2026-11-25",
+    "folder": "short_02",
+    "file": "2026-11-25\\short_02\\final_short_02.mp4",
+    "video": "media/local/final-2026-11-25-short-02-final-short-02-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-02-final-short-02-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-03-final-short-03-mp4",
+    "kind": "final",
+    "title": "Short 03",
+    "date": "2026-11-25",
+    "folder": "short_03",
+    "file": "2026-11-25\\short_03\\final_short_03.mp4",
+    "video": "media/local/final-2026-11-25-short-03-final-short-03-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-03-final-short-03-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-giro-60s-final-short-giro-60s-mp4",
+    "kind": "final",
+    "title": "Short giro 60s",
+    "date": "2026-11-25",
+    "folder": "short_giro_60s",
+    "file": "2026-11-25\\short_giro_60s\\final_short_giro_60s.mp4",
+    "video": "media/local/final-2026-11-25-short-giro-60s-final-short-giro-60s-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-giro-60s-final-short-giro-60s-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-giro-60s-atelier-final-short-giro-60s-atelier-mp4",
+    "kind": "final",
+    "title": "Short giro 60s atelier",
+    "date": "2026-11-25",
+    "folder": "short_giro_60s_atelier",
+    "file": "2026-11-25\\short_giro_60s_atelier\\final_short_giro_60s_atelier.mp4",
+    "video": "media/local/final-2026-11-25-short-giro-60s-atelier-final-short-giro-60s-atelier-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-giro-60s-atelier-final-short-giro-60s-atelier-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-github-10-final-short-github-10-mp4",
+    "kind": "final",
+    "title": "Short github 10",
+    "date": "2026-11-25",
+    "folder": "short_github_10",
+    "file": "2026-11-25\\short_github_10\\final_short_github_10.mp4",
+    "video": "media/local/final-2026-11-25-short-github-10-final-short-github-10-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-github-10-final-short-github-10-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-25-short-github-10-v2-final-short-github-10-v2-mp4",
+    "kind": "final",
+    "title": "Short github 10 v2",
+    "date": "2026-11-25",
+    "folder": "short_github_10_v2",
+    "file": "2026-11-25\\short_github_10_v2\\final_short_github_10_v2.mp4",
+    "video": "media/local/final-2026-11-25-short-github-10-v2-final-short-github-10-v2-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-25-short-github-10-v2-final-short-github-10-v2-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-24-short-01-final-short-01-mp4",
+    "kind": "final",
+    "title": "Short 01",
+    "date": "2026-11-24",
+    "folder": "short_01",
+    "file": "2026-11-24\\short_01\\final_short_01.mp4",
+    "video": "media/local/final-2026-11-24-short-01-final-short-01-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-24-short-01-final-short-01-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-24-short-02-final-short-02-mp4",
+    "kind": "final",
+    "title": "Short 02",
+    "date": "2026-11-24",
+    "folder": "short_02",
+    "file": "2026-11-24\\short_02\\final_short_02.mp4",
+    "video": "media/local/final-2026-11-24-short-02-final-short-02-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-24-short-02-final-short-02-mp4.jpg"
+  },
+  {
+    "id": "final-2026-11-24-short-03-final-short-03-mp4",
+    "kind": "final",
+    "title": "Short 03",
+    "date": "2026-11-24",
+    "folder": "short_03",
+    "file": "2026-11-24\\short_03\\final_short_03.mp4",
+    "video": "media/local/final-2026-11-24-short-03-final-short-03-mp4.mp4",
+    "poster": "media/local/posters/final-2026-11-24-short-03-final-short-03-mp4.jpg"
+  }
+]
